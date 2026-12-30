@@ -13,6 +13,9 @@ Versteht die App und entwickelt für sie eine eigene Design DNA. Für iOS, iPadO
 ## Bedienen
 Einfach sagen, was du entwickeln willst, oder `/mobile-design:design`. Vor jeder Änderung kommen Konzeptbilder, gebaut wird erst nach deiner Zustimmung.
 
+## Art Direction und Kritik
+Vor jedem Entwurf entsteht eine kreative Vision; mehrere Richtungen werden geprüft. Der Agent `design-critic` bewertet unabhängig, danach wird in höchstens zwei Runden verbessert, bevor ein Quality Gate den Abschluss prüft. Referenzen (Screenshots, Websites, Apps, Markenmaterial) werden als Inspiration analysiert, nicht kopiert.
+
 ## Befehle
 | Befehl | Funktion |
 | --- | --- |

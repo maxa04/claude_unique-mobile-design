@@ -6,7 +6,7 @@ from pathlib import Path
 import dna
 
 BEISPIEL = {
-    "projekt": "Test", "modus": "professional",
+    "projekt": "Test", "modus": "professional", "vision": "Werkbank", "referenzen": [],
     "analyse": {k: "x" for k in dna.ANALYSE}, "plattformen": ["android"], "charakter": "ruhig",
     "farben": {"hell": {"grund": "#ffffff", "text": "#111111", "akzent": "#0b5cad"},
                "dunkel": {"grund": "#000000", "text": "#eeeeee", "akzent": "#7ab8ff"}},
@@ -96,6 +96,7 @@ class Export(Basis):
         tokens = json.loads((ziel / "tokens.json").read_text())
         self.assertEqual("#000000", tokens["farbe"]["dunkel"]["grund"]["$value"])
         self.assertIn("Blatt", (ziel / "design-dna.md").read_text())
+        self.assertIn("Werkbank", (ziel / "design-dna.md").read_text())
 
     def test_ohne_dna_und_falscher_aufruf(self):
         self.assertEqual(2, dna.main(["export", str(self.p)]))

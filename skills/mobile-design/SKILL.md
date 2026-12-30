@@ -15,6 +15,8 @@ Gilt für jede Änderung an der Oberfläche, auch für kleine.
 | Datei in `${CLAUDE_SKILL_DIR}/references/` | Lesen, wenn |
 | --- | --- |
 | `memory.md` | immer: Design DNA lesen und pflegen, Export, automatische Prüfung |
+| `art-direction.md` | vor jedem Entwurf und jeder Umsetzung: Vision, Layout, Komponenten, Effekte, Iteration, Quality Gate |
+| `referenzen.md` | Screenshots, Websites, Apps oder Markenmaterial als Referenz vorliegen |
 | `setup.md` | ein neues Projekt beginnt oder `design-setup` läuft |
 | `modi.md` | ein Modus verlangt wird oder in der DNA steht |
 | `vergleich-evolution.md` | Konzepte verglichen oder ein Design weiterentwickelt wird |
@@ -117,7 +119,7 @@ Alle Screens wirken wie Bestandteile derselben Anwendung.
 - Designkonsistenz
 - funktionale Vollständigkeit
 
-Erkenne generische Designmuster und entwickle bei Bedarf bessere Alternativen.
+Erkenne generische Designmuster und entwickle bei Bedarf bessere Alternativen. Lass dafür den Agenten `design-critic` bewerten; steht er nicht zur Verfügung, prüfe nach seiner Liste selbst und sage, dass der unabhängige Blick fehlt.
 
 ## 11. Kontextabhängige Designentscheidungen
 Gestalte nicht jede Anwendung futuristisch, minimalistisch oder geometrisch. Eine medizinische Anwendung braucht andere Entscheidungen als eine Gaming-App, eine Finanzanwendung andere visuelle Prioritäten als eine kreative Social-App. Das Design entsteht immer aus dem Nutzungskontext.

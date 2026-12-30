@@ -35,7 +35,7 @@ def lade(projekt):
 
 def geruest(projekt):
     return {"projekt": Path(projekt).resolve().name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
-            "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
+            "vision": "", "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "freigaben": []}
 
@@ -132,7 +132,7 @@ def export(projekt):
     ziel.mkdir(parents=True, exist_ok=True)
     kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
     inhalte = {
-        "design-dna.md": kopf + _abschnitte(d, ["analyse", *PFLICHT, "radien", "freigaben"]),
+        "design-dna.md": kopf + _abschnitte(d, ["vision", "analyse", *PFLICHT, "radien", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",
         "tokens.json": json.dumps(_tokens(d), ensure_ascii=False, indent=2) + "\n",
         "tokens.css": _css(d),
