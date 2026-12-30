@@ -3,13 +3,42 @@ name: mobile-design
 description: Use when designing or redesigning a mobile app screen or flow for iOS or Android.
 ---
 
-Ich würde das Plugin nicht wie ein gewöhnliches Claude-Plugin gestalten, sondern als **eigenständiges Premium-App-Erlebnis**, das sich anfühlt wie eine Mischung aus Apple Design, futuristischer Technologie, Human Design, geometrischer Ästhetik und intelligenter Interaktion.
+# Premium-App-Design: Anforderungen
 
-Wichtig ist dabei: Das Design soll nicht nach einer typischen KI-generierten Oberfläche aussehen. Keine austauschbaren Verläufe, keine überladenen Dashboards und keine sinnlosen Animationen. Jede Designentscheidung muss einen Zweck erfüllen.
+Gestalte ein eigenständiges Premium-App-Erlebnis: eine Mischung aus Apple Design, futuristischer Technologie, Human Design, geometrischer Ästhetik und intelligenter Interaktion. Das Design darf nicht nach typischer KI-Oberfläche aussehen: keine austauschbaren Verläufe, keine überladenen Dashboards, keine sinnlosen Animationen. Jede Designentscheidung muss einen Zweck erfüllen.
 
-Hier sind weitere Anforderungen, die du direkt in dein Anforderungsdokument für Claude übernehmen kannst.
+## Master-Anforderung (verbindlich)
 
-# Premium Plugin – Design- und Funktionsanforderungen
+Entwickle keine gewöhnliche App-Oberfläche und kein generisches KI-Plugin.
+
+Das Ziel ist eine eigenständige, hochwertige und unverwechselbare digitale Produkterfahrung, die Design, Funktionalität, Technologie und intuitive Bedienbarkeit miteinander verbindet.
+
+Die visuelle Identität soll moderne Geometrie, Human-Design-inspirierte Visualisierungen, organische Animationen, mathematische Proportionen und eine minimalistische Premium-Ästhetik miteinander kombinieren.
+
+Jede Komponente muss einen klaren Zweck erfüllen. Jede Animation muss eine Funktion oder einen emotionalen Mehrwert besitzen. Jede Interaktion muss sich unmittelbar, flüssig und natürlich anfühlen.
+
+Vermeide konsequent AI Slop, generische Dashboard-Layouts, austauschbare UI-Komponenten, überladene Oberflächen, unnötige Verläufe und dekorative Effekte ohne Mehrwert.
+
+Die Anwendung muss für Android und Apple optimiert sein und sich an den jeweiligen nativen Designrichtlinien orientieren, ohne ihre eigene visuelle Identität zu verlieren.
+
+Die technische Architektur muss modular, performant, wartbar und erweiterbar sein.
+
+Priorität haben:
+1. Einzigartigkeit und Wiedererkennungswert.
+2. Herausragende User Experience.
+3. Hochwertige visuelle Gestaltung.
+4. Flüssige und sinnvolle Animationen.
+5. Native Bedienbarkeit auf Android und iOS.
+6. Barrierefreiheit und Performance.
+7. Technische Skalierbarkeit.
+
+Das Endergebnis soll sich wie ein professionell entwickeltes Premium-Digitalprodukt anfühlen und nicht wie eine mit KI zusammengestellte Standardoberfläche.
+
+Entscheide bei jeder Designfrage bewusst. Bevorzuge Qualität vor Quantität, Klarheit vor Dekoration und Funktion vor visueller Spielerei.
+
+## Living Geometry Experience (LGE)
+
+Die gesamte App besitzt eine geometrische Designsprache, deren Elemente subtil auf Navigation, Interaktionen und Zustände reagieren. So zieht sich eine visuelle Identität durch die gesamte Anwendung, statt nur aus schönen Einzelkomponenten zu bestehen.
 
 ## 1. Einzigartige Designidentität (Anti-AI-Slop)
 
@@ -73,9 +102,7 @@ Hier sind weitere Anforderungen, die du direkt in dein Anforderungsdokument für
 - Animationen dürfen niemals die Bedienbarkeit beeinträchtigen.
 - Keine permanenten, ablenkenden Hintergrundanimationen.
 
-**Besondere Anforderung:**
-
-Die Animationen sollen sich lebendig und organisch anfühlen. Die App darf nicht wie eine statische Webseite wirken, sondern soll auf Interaktionen reagieren, ohne dabei verspielt oder überladen zu werden.
+**Besondere Anforderung:** Die Animationen sollen sich lebendig und organisch anfühlen. Die App darf nicht wie eine statische Webseite wirken, sondern soll auf Interaktionen reagieren, ohne dabei verspielt oder überladen zu werden.
 
 ## 5. Android- und Apple-Integration
 
@@ -183,8 +210,6 @@ Die Animationen sollen sich lebendig und organisch anfühlen. Die App darf nicht
 
 ## 11. Besondere Features für einen Wiedererkennungswert
 
-Diese Funktionen könnten das Plugin deutlich von gewöhnlichen Plugins abheben:
-
 | Feature | Beschreibung |
 |---|---|
 | Living Geometry | Geometrische Elemente reagieren auf Interaktionen. |
@@ -217,7 +242,7 @@ Diese Funktionen könnten das Plugin deutlich von gewöhnlichen Plugins abheben:
 
 ## 13. Zusätzliche kreative Designrichtungen
 
-Diese Richtungen können als Inspiration für die visuelle Identität dienen:
+Als Inspiration für die visuelle Identität:
 
 - **Neo-Futurism:** Zukunftsorientierte, klare Gestaltung.
 - **Swiss Design:** Präzise Raster, Typografie und Ordnung.
@@ -227,38 +252,3 @@ Diese Richtungen können als Inspiration für die visuelle Identität dienen:
 - **Editorial Design:** Hochwertige typografische Informationsgestaltung.
 - **Spatial Design:** Räumliche Tiefe und intuitive Navigation.
 - **Sacred Geometry:** Mathematische und geometrische Ästhetik.
-
----
-
-# 14. Übergeordnete Master-Anforderung für Claude
-
-Diesen Abschnitt würde ich unbedingt als verbindliche Designvorgabe in den Plugin-Auftrag aufnehmen:
-
-Entwickle keine gewöhnliche App-Oberfläche und kein generisches KI-Plugin.
-
-Das Ziel ist eine eigenständige, hochwertige und unverwechselbare digitale Produkterfahrung, die Design, Funktionalität, Technologie und intuitive Bedienbarkeit miteinander verbindet.
-
-Die visuelle Identität soll moderne Geometrie, Human-Design-inspirierte Visualisierungen, organische Animationen, mathematische Proportionen und eine minimalistische Premium-Ästhetik miteinander kombinieren.
-
-Jede Komponente muss einen klaren Zweck erfüllen. Jede Animation muss eine Funktion oder einen emotionalen Mehrwert besitzen. Jede Interaktion muss sich unmittelbar, flüssig und natürlich anfühlen.
-
-Vermeide konsequent AI Slop, generische Dashboard-Layouts, austauschbare UI-Komponenten, überladene Oberflächen, unnötige Verläufe und dekorative Effekte ohne Mehrwert.
-
-Die Anwendung muss für Android und Apple optimiert sein und sich an den jeweiligen nativen Designrichtlinien orientieren, ohne ihre eigene visuelle Identität zu verlieren.
-
-Die technische Architektur muss modular, performant, wartbar und erweiterbar sein.
-
-Priorität haben:
-1. Einzigartigkeit und Wiedererkennungswert.
-2. Herausragende User Experience.
-3. Hochwertige visuelle Gestaltung.
-4. Flüssige und sinnvolle Animationen.
-5. Native Bedienbarkeit auf Android und iOS.
-6. Barrierefreiheit und Performance.
-7. Technische Skalierbarkeit.
-
-Das Endergebnis soll sich wie ein professionell entwickeltes Premium-Digitalprodukt anfühlen und nicht wie eine mit KI zusammengestellte Standardoberfläche.
-
-Entscheide bei jeder Designfrage bewusst. Bevorzuge Qualität vor Quantität, Klarheit vor Dekoration und Funktion vor visueller Spielerei.
-
-**Meine zusätzliche Empfehlung:** Baue noch eine eigene Designphilosophie namens **Living Geometry Experience (LGE)** ein. Das könnte das zentrale Alleinstellungsmerkmal werden: Die gesamte App besitzt eine geometrische Designsprache, deren Elemente subtil auf Navigation, Interaktionen und Zustände reagieren. So entsteht eine visuelle Identität, die sich durch die gesamte Anwendung zieht, statt nur aus schönen Einzelkomponenten zu bestehen.
