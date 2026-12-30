@@ -82,3 +82,9 @@ Vor der Vorschau und noch einmal vor der Abgabe:
 3. **Nachbar-App:** eine App mit derselben Gestalt aus einem anderen Fachgebiet benennen (die härtere Probe). Mindestens drei Achsen, darunter Aufbau oder Signatur, müssen sich unterscheiden; sonst trägt nur die Gestalt den Entwurf und die Welt der Funktion fehlt: zurück zu Abschnitt 2.
 4. **Nullentwurf:** Tabs unten, Liste aus Karten, Systemschrift, ein Akzent, breiter Knopf am unteren Rand. Jede Übereinstimmung damit braucht in der Tabelle einen Grund aus dem Profil; sonst ändern.
 5. **Blindprobe:** Lässt sich aus Aufbau, Dichte und Form allein, ohne App-Namen und Texte, auf Gestalt, Ort und Häufigkeit schließen? Diese Probe macht der Agent `design-kritiker`.
+
+## 8. Eigene Zeichen, Tiefe, Zustandsbilder
+- **Icons:** Für Fachobjekte und die Signatur eigene SVG-Zeichen aus der Welt der Funktion, ein Strich- und Radiusmaß. Systemhandlungen (Zurück, Teilen, Suchen) behalten die Plattform-Icons.
+- **Tiefe:** Wenn Ebenen etwas bedeuten (liegt darüber, ist greifbar, ist vergangen), mit Überlappung, Größe, Licht oder Textur zeigen; sonst flach. Jede Richtung sagt, wie sie Ebenen trennt.
+- **Zustandsbilder:** Leer, Laden und Fehler verwenden die Signaturform in diesem Zustand, keinen Standard-Spinner und keine austauschbare Illustration.
+- **Kontext:** Verändert ein Zustand die Aufgabe (läuft gerade, unterwegs, fällig), darf sich die Hauptansicht sichtbar umbauen, nicht nur ein Etikett ändern.

@@ -93,3 +93,7 @@ Nicht alles abschalten: Verschiebung, Zoom und Parallaxe durch Überblenden erse
 
 ## Prüfen
 Auf einem Gerät oder in der Vorschau: jede Zeile des Bewegungsplans auslösen, mitten in der Bewegung erneut auslösen (kein Sprung), mit reduzierter Bewegung wiederholen. Nicht Gesehenes als ungeprüft nennen.
+
+## Sinne: Haptik und Ton
+Haptik ist Teil des Bewegungsplans, in drei Stufen und zeitgleich mit dem sichtbaren Ereignis: **leicht** (Auswahl, Raste) · **mittel** (Handlung ausgeführt, Einrasten) · **kräftig** (abgeschlossen, Warnung). iOS `.sensoryFeedback(.selection/.impact/.success)`, Android `HapticFeedbackType` bzw. `HapticFeedbackConstants`.
+Ton ist ein Vorschlag, nie Voraussetzung: höchstens zwei oder drei eigene kurze Klänge für Schlüsselmomente, passend zur Welt der Funktion, abschaltbar, achtet Stummschaltung; keine Töne bei Routine-Tipps.

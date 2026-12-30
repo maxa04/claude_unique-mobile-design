@@ -50,8 +50,12 @@ Gibt es für die Ansicht schon Oberflächencode oder einen Screenshot, gilt **Ü
 ## Überarbeitung
 1. **Bestand aufnehmen:** gerenderte Ansicht oder Screenshots, Code, und eine Liste aller Funktionen, Felder, Aktionen und Zustände. Diese Liste ist der Vertrag: nichts geht verloren, nichts kommt ungefragt hinzu.
 2. **Befund:** Nutzungsprofil aufstellen, die Gegenprobe auf den Bestand anwenden, `check.py` laufen lassen. Nach Wirkung sortiert: Problem, Folge für die Nutzer, Korrektur. Nennen, was gut ist und bleibt.
-3. **Stufe vorschlagen:** *Politur* (Raster, Schrift, Farbe, Zustände; Aufbau bleibt) · *Umbau* (Aufbau, Dichte, Signatur, Bewegung nach Herleitung) · *Neuentwurf* (Ablauf Entwurf ab Schritt 3, mit Ziehung der Variante). Ohne Vorgabe: Umbau, wenn die Gegenprobe scheitert, sonst Politur.
-4. **Vorschlag** nach dem Tor mit Vorher/Nachher-Bildern, Befund und Vertrag in `vorschlag.md`. **Aufhören und fragen.**
+3. **Variante ziehen** wie im Entwurf, Schritt 4. Auch hier immer.
+4. **Vorschlag** nach dem Tor mit Vorher/Nachher-Bildern, Befund und Vertrag in `vorschlag.md`. Er enthält immer mindestens:
+   - eine **freie Richtung** (die erste und größte): neues Gerüst aus Herleitung und Variante, als gäbe es die alte Oberfläche nicht. Bindend sind nur der Funktionsvertrag, Name und Logo, sowie was der Nutzer selbst als fest nennt. Vorhandene `DESIGN.md`, Farben, Schrift, Navigation und Komponenten beschreiben den Ist-Zustand und binden diese Richtung nicht; was sie davon aufgibt, steht im Vorschlag zur Entscheidung.
+   - eine **nahe Richtung**: Marke und Navigation bleiben, Aufbau und Signatur nach Herleitung.
+
+   **Gerüstprobe** für die freie Richtung, Vorher und Nachher nebeneinander, Texte und Farben weggedacht: Ordnung der Hauptansicht **oder** Navigation ist anders, und mindestens vier von Ordnung, Navigation, Formsprache, Trennung, Schrift, Farbstrategie weichen ab. Sieht man noch denselben Kopf, dieselbe Leiste, denselben Knopf an derselben Stelle, ist sie durchgefallen und wird neu entworfen. Nur wenn der Nutzer ausdrücklich Politur verlangt, entfällt die freie Richtung. **Aufhören und fragen.**
 5. Nach Zustimmung ansichtsweise umsetzen. Logik, Datenmodell und Feldnamen bleiben.
 6. **Gegen den Vertrag prüfen** und belegen.
 
