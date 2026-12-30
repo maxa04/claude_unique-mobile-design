@@ -7,6 +7,14 @@ description: Use when designing or redesigning a mobile app screen or flow for i
 
 Gestalte ein eigenständiges Premium-App-Erlebnis: eine Mischung aus Apple Design, futuristischer Technologie, Human Design, geometrischer Ästhetik und intelligenter Interaktion. Das Design darf nicht nach typischer KI-Oberfläche aussehen: keine austauschbaren Verläufe, keine überladenen Dashboards, keine sinnlosen Animationen. Jede Designentscheidung muss einen Zweck erfüllen.
 
+## Ablauf: erst Konzeptbilder, dann bauen (verbindlich)
+
+Gilt für jede Änderung an der Oberfläche, auch für kleine.
+
+1. Lies zuerst, was die App macht, und schneide Stil, Aufbau und alles Weitere darauf zu. Stilwünsche darfst du freiwillig abfragen.
+2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
+3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
+
 ## Master-Anforderung (verbindlich)
 
 Entwickle keine gewöhnliche App-Oberfläche und kein generisches KI-Plugin.
