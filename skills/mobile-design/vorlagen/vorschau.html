@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design-Vorschau</title>
+<style>
+  /* Die Vorlage liefert nur Rahmen, Sicherheitsränder und Prüfschalter. Aufbau, Navigation, Farben,
+     Schrift und Form kommen aus der Herleitung. Schrift in rem (1rem = 16 px), Abstände in px. */
+  /* VORLAGE: Farbrollen aus dem Nutzungsprofil einsetzen (hell und dunkel), weitere Rollen nur für Zustände, die die App hat */
+  .telefon { --grund:#ffffff; --flaeche:#f2f2f2; --text:#111111; --leise:#5c5c5c; --linie:#d9d9d9; --akzent:#111111; --auf-akzent:#ffffff; }
+  .dunkel .telefon { --grund:#000000; --flaeche:#1c1c1c; --text:#f2f2f2; --leise:#a3a3a3; --linie:#333333; --akzent:#f2f2f2; --auf-akzent:#000000; }
+
+  /* Rahmen und Schalter: nicht ändern */
+  * { box-sizing: border-box; margin: 0; }
+  [hidden] { display: none !important; }
+  html.vs-gross { font-size: 200%; }
+  body { font: 16px/1.4 system-ui, sans-serif; background: #8b8b86; padding: 24px; }
+  .vs-leiste { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; margin-bottom: 16px; font-size: 16px; }
+  .vs-leiste button, .vs-leiste select { min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; font: inherit; background: #fff; color: #161616; cursor: pointer; }
+  .vs-leiste button[aria-pressed="true"] { background: #161616; color: #fff; }
+  .vs-bericht { display: block; text-align: center; font-size: 16px; white-space: pre-line; margin-bottom: 16px; }
+  .vs-buehne { display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; align-items: flex-start; }
+  .vs-buehne figcaption { text-align: center; margin-top: 8px; font-size: 16px; }
+  .telefon { position: relative; box-sizing: content-box; overflow: hidden; background: var(--grund); color: var(--text); border: 8px solid #161616; }
+  .ios { width: 393px; height: 852px; border-radius: 56px; --oben: 59px; --unten: 34px; font-family: -apple-system, system-ui, sans-serif; font-size: 1.0625rem; }
+  .android { width: 412px; height: 892px; border-radius: 40px; --oben: 36px; --unten: 24px; font-family: Roboto, system-ui, sans-serif; font-size: 1rem; }
+  .vs-schmal .telefon { width: 320px; height: 568px; border-radius: 32px; --oben: 24px; --unten: 16px; }
+  /* .schirm gehört dem Entwurf. Randlose Inhalte (Karte, Bild, Kamera): padding hier auf 0 und --oben/--unten selbst einrechnen. */
+  .schirm { position: absolute; inset: 0; display: flex; flex-direction: column; padding: var(--oben) 0 var(--unten); overflow: hidden; }
+  .telefon::before { content: ""; position: absolute; z-index: 9; left: 50%; bottom: 8px; width: 36%; height: 4px; margin-left: -18%; border-radius: 2px; background: var(--text); opacity: .4; pointer-events: none; }
+  .vs-raster .telefon::after { content: ""; position: absolute; z-index: 9; inset: 0; pointer-events: none; background: repeating-linear-gradient(90deg, rgba(255,0,80,.14) 0 1px, transparent 1px 8px), repeating-linear-gradient(rgba(255,0,80,.14) 0 1px, transparent 1px 8px); }
+  .vs-bild .vs-leiste, .vs-bild .vs-bericht { display: none; }
+  .vs-zu-klein { outline: 2px solid #e00050 !important; outline-offset: 2px; }
+  /* Reduzierte Bewegung: Verschiebung springt, Überblenden bleibt. */
+  .vs-ruhig .telefon * { transition-property: opacity, color, background-color !important; animation: none !important; scroll-behavior: auto !important; }
+
+  /* Entwurf: ab hier */
+</style>
+</head>
+<body>
+<div class="vs-leiste">
+  <button data-k="dunkel" aria-pressed="false">Dunkel</button>
+  <button data-k="vs-schmal" aria-pressed="false">320 breit</button>
+  <button data-k="vs-gross" aria-pressed="false">Schrift 200 %</button>
+  <button data-k="vs-ruhig" aria-pressed="false">Reduzierte Bewegung</button>
+  <button data-k="vs-raster" aria-pressed="false">8er-Raster</button>
+  <button data-k="vs-messen" aria-pressed="false">Messen</button>
+</div>
+<output class="vs-bericht"></output>
+<div class="vs-buehne">
+  <!-- Je Ansicht und Zustand ein Element mit data-ansicht="…" bzw. data-zustand="…" in .schirm; die Leiste bekommt dazu Umschalter.
+       Web/PWA: ein Rahmen genügt, den zweiten löschen. -->
+  <figure><div class="telefon ios"><div class="schirm"></div></div><figcaption>iOS</figcaption></figure>
+  <figure><div class="telefon android"><div class="schirm"></div></div><figcaption>Android</figcaption></figure>
+</div>
+<script>
+(() => {
+  const wurzel = document.documentElement, leiste = document.querySelector('.vs-leiste'), bericht = document.querySelector('.vs-bericht');
+  const sichtbar = el => el.getClientRects().length > 0;
+  // Zustand auch über die Adresse: ?k=dunkel,vs-schmal,vs-bild&ansicht=…&zustand=… (so rendert schau.py)
+  const adresse = new URLSearchParams(location.search);
+
+  // Ergebnis je Telefon: Touchflächen unter 44 (iOS) bzw. 48 (Android), linke Textkanten, Überlauf rechts, unten abgeschnittene Bedienelemente.
+  window.messen = () => [...document.querySelectorAll('.telefon')].map(tel => {
+    const rahmen = tel.getBoundingClientRect(), links = rahmen.left + tel.clientLeft, min = tel.classList.contains('android') ? 48 : 44;
+    const bedienbar = [...tel.querySelectorAll('button, a[href], input, select, textarea, summary, [role=button], [role=tab], [role=switch], [tabindex]')].filter(el => sichtbar(el) && !el.disabled);
+    const klein = bedienbar.filter(el => (r => r.width < min || r.height < min)(el.getBoundingClientRect()));
+    const rollt = el => { for (let e = el.parentElement; e && e !== tel; e = e.parentElement) if (/auto|scroll/.test(getComputedStyle(e).overflowY)) return true; };
+    const unten = bedienbar.filter(el => el.getBoundingClientRect().bottom > rahmen.top + tel.clientTop + tel.clientHeight + 1 && !rollt(el));
+    const kanten = new Set(), lauf = document.createTreeWalker(tel, NodeFilter.SHOW_TEXT);
+    for (let k; (k = lauf.nextNode());) {
+      if (!k.data.trim() || !sichtbar(k.parentElement) || !/^(start|left)$/.test(getComputedStyle(k.parentElement).textAlign)) continue;
+      const b = document.createRange(); b.selectNodeContents(k);
+      const r = b.getClientRects()[0]; if (r && r.width) kanten.add(Math.round((r.left - links) / 2) * 2);
+    }
+    const ueber = [...tel.querySelectorAll('.schirm *')].filter(el => sichtbar(el) && el.getBoundingClientRect().right > links + tel.clientWidth + 1 && !el.closest('[data-rollt-quer]'));
+    return { telefon: tel.classList.contains('android') ? 'Android' : 'iOS', min, klein, kanten: [...kanten].sort((a, b) => a - b), ueber, unten };
+  });
+
+  const zeigen = () => {
+    document.querySelectorAll('.vs-zu-klein').forEach(el => el.classList.remove('vs-zu-klein'));
+    if (!wurzel.classList.contains('vs-messen')) { bericht.textContent = ''; return; }
+    const werte = messen();
+    bericht.dataset.werte = JSON.stringify(werte.map(m => ({ telefon: m.telefon, min: m.min, klein: m.klein.length, kanten: m.kanten, ueber: m.ueber.length, unten: m.unten.length })));
+    bericht.textContent = werte.map(m => {
+      m.klein.forEach(el => el.classList.add('vs-zu-klein'));
+      return `${m.telefon}: ${m.klein.length} Touchflächen unter ${m.min} · ${m.kanten.length} linke Textkanten (${m.kanten.join(', ')}) · ${m.ueber.length} Elemente laufen rechts über · ${m.unten.length} Bedienelemente unten abgeschnitten`;
+    }).join('\n');
+  };
+
+  for (const b of leiste.querySelectorAll('button')) {
+    b.onclick = () => { b.setAttribute('aria-pressed', wurzel.classList.toggle(b.dataset.k)); zeigen(); };
+  }
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) leiste.querySelector('[data-k="vs-ruhig"]').click();
+  for (const k of (adresse.get('k') || '').split(',').filter(Boolean)) {
+    const b = leiste.querySelector(`[data-k="${k}"]`);
+    if (b) { if (b.getAttribute('aria-pressed') !== 'true') b.click(); } else wurzel.classList.add(k);
+  }
+
+  // Umschalter für Ansichten und Zustände
+  for (const art of ['ansicht', 'zustand']) {
+    const teile = [...document.querySelectorAll(`.schirm [data-${art}]`)], namen = [...new Set(teile.map(t => t.dataset[art]))];
+    if (namen.length < 2) continue;
+    const wahl = leiste.appendChild(document.createElement('select'));
+    wahl.setAttribute('aria-label', art);
+    wahl.append(...namen.map(n => new Option(n)));
+    if (namen.includes(adresse.get(art))) wahl.value = adresse.get(art);
+    (wahl.onchange = () => { teile.forEach(t => t.hidden = t.dataset[art] !== wahl.value); zeigen(); })();
+  }
+  zeigen();
+})();
+</script>
+</body>
+</html>

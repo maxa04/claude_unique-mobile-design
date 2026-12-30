@@ -1,0 +1,13 @@
+{
+  "name": "mobile-design-local",
+  "owner": {
+    "name": "mobile-design"
+  },
+  "plugins": [
+    {
+      "name": "mobile-design",
+      "source": "./",
+      "description": "Auf die App zugeschnittene Mobile-Designs für iOS, Android und mobiles Web"
+    }
+  ]
+}

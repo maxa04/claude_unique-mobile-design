@@ -1,0 +1,15 @@
+{
+  "name": "mobile-design",
+  "version": "1.2.0",
+  "description": "Auf die App zugeschnittene Mobile-Designs für iOS, Android und mobiles Web: Herleitung aus dem Nutzungsprofil, Gegenprobe gegen Austauschbarkeit, Redesign, Animationen, Geometrie-Prüfung, Anti-Slop.",
+  "keywords": [
+    "mobile",
+    "design",
+    "ios",
+    "android",
+    "swiftui",
+    "compose",
+    "animation",
+    "redesign"
+  ]
+}
