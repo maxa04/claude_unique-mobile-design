@@ -5,6 +5,12 @@ description: Use when designing, redesigning or reviewing the user interface of 
 
 # Universal Design Intelligence
 
+## Ablauf: erst Konzeptbilder, dann bauen (verbindlich)
+Gilt für jede Änderung an der Oberfläche, auch für kleine.
+1. Lies zuerst, was die App macht, und schneide die Designsprache darauf zu. Stilwünsche darfst du freiwillig abfragen.
+2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
+3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
+
 ## 1. Universal Design Intelligence
 Übertrage niemals ein festes Design auf eine Anwendung. Verstehe zuerst, welche Art von Anwendung entwickelt wird. Analysiere:
 - Zweck der Anwendung
