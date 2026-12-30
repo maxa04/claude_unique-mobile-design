@@ -1,0 +1,10 @@
+---
+description: Neues Designkonzept entwickeln
+argument-hint: "[app|screen|komponente]"
+---
+
+Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+
+Neues Konzept für das Ziel. Gibt es eine DNA, gilt sie.
+
+Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

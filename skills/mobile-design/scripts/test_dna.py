@@ -1,0 +1,106 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import dna
+
+BEISPIEL = {
+    "projekt": "Test", "modus": "professional",
+    "analyse": {k: "x" for k in dna.ANALYSE}, "plattformen": ["android"], "charakter": "ruhig",
+    "farben": {"hell": {"grund": "#ffffff", "text": "#111111", "akzent": "#0b5cad"},
+               "dunkel": {"grund": "#000000", "text": "#eeeeee", "akzent": "#7ab8ff"}},
+    "typografie": {"text": {"familie": "System", "groesse": 16, "gewicht": 400}},
+    "abstaende": [4, 8, 12, 20, 32], "radien": {"karte": 12}, "geometrie": "Raster", "icons": "eigene Linien 2 px",
+    "navigation": "Blatt", "komponenten": [{"name": "Zeile", "zweck": "Eintrag"}],
+    "animationen": [{"name": "oeffnen", "dauer_ms": 250, "kurve": "ease-out", "zweck": "Herkunft"}],
+    "interaktionen": ["Wischen"], "freigaben": [],
+}
+
+
+class Basis(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.p = Path(self.tmp.name)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def schreibe(self, daten):
+        (self.p / ".design").mkdir(exist_ok=True)
+        (self.p / ".design" / "dna.json").write_text(json.dumps(daten), encoding="utf-8")
+
+
+class Memory(Basis):
+    def test_init_legt_geruest_an_und_ueberschreibt_nie(self):
+        self.assertEqual(0, dna.main(["init", str(self.p)]))
+        datei = self.p / ".design" / "dna.json"
+        self.assertEqual(self.p.name, json.loads(datei.read_text())["projekt"])
+        self.schreibe(BEISPIEL)
+        dna.main(["init", str(self.p)])
+        self.assertEqual("Test", json.loads(datei.read_text())["projekt"])
+
+    def test_projekte_bleiben_getrennt(self):
+        with tempfile.TemporaryDirectory() as anderes:
+            self.schreibe(BEISPIEL)
+            dna.main(["init", anderes])
+            self.assertNotEqual("Test", dna.lade(anderes)["projekt"])
+
+    def test_reset_archiviert_statt_zu_loeschen(self):
+        self.schreibe(BEISPIEL)
+        self.assertEqual(0, dna.main(["reset", str(self.p)]))
+        self.assertFalse((self.p / ".design" / "dna.json").exists())
+        self.schreibe(BEISPIEL)
+        dna.main(["reset", str(self.p)])
+        self.assertEqual(2, len(list((self.p / ".design" / "archiv").glob("dna-*.json"))))
+
+
+class Pruefung(Basis):
+    def test_vollstaendig_ist_sauber(self):
+        self.assertEqual([], dna.pruefe(BEISPIEL))
+
+    def test_fehlende_felder_und_schwacher_kontrast(self):
+        d = json.loads(json.dumps(BEISPIEL))
+        d["navigation"] = ""
+        d["farben"]["hell"]["text"] = "#bbbbbb"
+        meldungen = " ".join(dna.pruefe(d))
+        self.assertIn("navigation", meldungen)
+        self.assertIn("Kontrast", meldungen)
+
+    def test_abweichungen_im_code(self):
+        self.schreibe(BEISPIEL)
+        code = self.p / "src"
+        code.mkdir()
+        (code / "a.css").write_text(".a{color:#FFF;margin:8px 13px;background:#ff00aa}\n", encoding="utf-8")
+        (code / "B.kt").write_text("Modifier.padding(20.dp); Color(0xFF0B5CAD)\n", encoding="utf-8")
+        funde = dna.abweichungen(dna.lade(self.p), code)
+        text = " ".join(funde)
+        self.assertIn("#ff00aa", text)
+        self.assertIn("13", text)
+        self.assertNotIn("#ffffff", text)
+        self.assertNotIn("B.kt", text)
+        self.assertEqual(1, dna.main(["abgleich", str(self.p), str(code)]))
+
+
+class Export(Basis):
+    def test_alle_formate(self):
+        self.schreibe(BEISPIEL)
+        self.assertEqual(0, dna.main(["export", str(self.p)]))
+        ziel = self.p / ".design" / "export"
+        self.assertEqual({"design-dna.md", "design-dna.json", "tokens.json", "tokens.css", "komponenten.md", "animationen.md"},
+                         {f.name for f in ziel.iterdir()})
+        css = (ziel / "tokens.css").read_text()
+        self.assertIn("--farbe-grund: #ffffff;", css)
+        self.assertIn("prefers-color-scheme: dark", css)
+        self.assertIn("--abstand-3: 12px;", css)
+        tokens = json.loads((ziel / "tokens.json").read_text())
+        self.assertEqual("#000000", tokens["farbe"]["dunkel"]["grund"]["$value"])
+        self.assertIn("Blatt", (ziel / "design-dna.md").read_text())
+
+    def test_ohne_dna_und_falscher_aufruf(self):
+        self.assertEqual(2, dna.main(["export", str(self.p)]))
+        self.assertEqual(2, dna.main([]))
+
+
+if __name__ == "__main__":
+    unittest.main()

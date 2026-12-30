@@ -1,0 +1,10 @@
+---
+description: Bestehendes Design redesignen
+argument-hint: "[datei|ordner|screenshot]"
+---
+
+Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+
+Modus `redesign`: Funktionsliste aufnehmen, Gerüst neu entwerfen, Vorher/Nachher zeigen. Keine Funktion geht verloren.
+
+Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

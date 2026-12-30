@@ -1,0 +1,10 @@
+---
+description: Designsystem erstellen
+argument-hint: "[projekt]"
+---
+
+Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+
+Vollständiges System aus der DNA: Tokens, Farben, Typografie, Spacing, Komponenten, Icons, Animationen, Interaktionen, Responsive- und Accessibility-Regeln; danach `dna.py export`.
+
+Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

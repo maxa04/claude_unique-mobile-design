@@ -1,0 +1,10 @@
+---
+description: Android-Optimierung
+argument-hint: "[screen|projekt]"
+---
+
+Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+
+Material 3, Edge-to-Edge, Systemgesten, TalkBack, Dynamic Color falls passend, Tablets, Energiesparmodus; Identität bleibt.
+
+Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

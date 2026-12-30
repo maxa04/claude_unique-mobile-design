@@ -11,6 +11,16 @@ Gilt für jede Änderung an der Oberfläche, auch für kleine.
 2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
 3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
 
+## Steuerung
+| Datei in `${CLAUDE_SKILL_DIR}/references/` | Lesen, wenn |
+| --- | --- |
+| `memory.md` | immer: Design DNA lesen und pflegen, Export, automatische Prüfung |
+| `setup.md` | ein neues Projekt beginnt oder `design-setup` läuft |
+| `modi.md` | ein Modus verlangt wird oder in der DNA steht |
+| `vergleich-evolution.md` | Konzepte verglichen oder ein Design weiterentwickelt wird |
+
+Anfänger führt der Wizard, Fortgeschrittene nutzen die Befehle direkt. Frage nur, was weder Projekt noch DNA beantworten.
+
 ## 1. Universal Design Intelligence
 Übertrage niemals ein festes Design auf eine Anwendung. Verstehe zuerst, welche Art von Anwendung entwickelt wird. Analysiere:
 - Zweck der Anwendung
