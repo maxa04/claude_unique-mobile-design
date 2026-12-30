@@ -95,15 +95,7 @@ class Bewegung(unittest.TestCase):
         self.assertIn("transition-all", regeln("a.css", ".a { transition: all .3s; }\n"))
 
 
-class Slop(unittest.TestCase):
-    def test_lila_verlauf(self):
-        self.assertIn("slop-verlauf", regeln("A.swift", "LinearGradient(colors: [.purple, .blue], startPoint: .top, endPoint: .bottom)\n"))
-        self.assertIn("slop-verlauf", regeln("a.css", "background: linear-gradient(135deg, #667eea, #764ba2);\n"))
-
-    def test_lila_verlauf_ueber_mehrere_zeilen(self):
-        code = "LinearGradient(\n    colors: [.purple, .blue],\n    startPoint: .top, endPoint: .bottom)\n"
-        self.assertIn("slop-verlauf", regeln("A.swift", code))
-
+class Schmuck(unittest.TestCase):
     def test_emoji_als_icon(self):
         self.assertIn("emoji-icon", regeln("A.swift", 'Text("\U0001F680 Los")\n'))
         self.assertIn("emoji-icon", regeln("A.swift", 'Text("\u26A0\uFE0F Achtung")\n'))

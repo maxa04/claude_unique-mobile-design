@@ -50,8 +50,6 @@ ENDLOS = re.compile(r"repeatForever|infinite|\.repeat\(", re.I)
 BEWEGT = re.compile(r"withAnimation|\.animation\(|\.transition\(|@keyframes|(?<![-\w])(?:transition|animation)\s*:|Animated\.(?:timing|spring)|behavior\s*:\s*['\"]smooth|scroll-behavior\s*:\s*smooth")
 REDUZIERT = re.compile(r"reduceMotion|prefers-reduced-motion|useReducedMotion|isReduceMotionEnabled|disableAnimations", re.I)
 TRANSITION_ALL = re.compile(r"transition\s*:\s*all\b")
-VERLAUF = re.compile(r"gradient", re.I)
-LILA = re.compile(r"\.purple|\.indigo|Purple|Indigo|\bpurple\b|\bindigo\b|violet|#667eea|#764ba2|#6366f1|#8b5cf6|#a855f7|#7c3aed", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2B55]")
 SCHRIFT = re.compile(r"\.system\(size:|fontSize\s*=\s*\d+\.sp")
 FARBE = re.compile(r"Color\(0x[0-9A-Fa-f]{6,8}\)|Color\(\s*(?:\.sRGB,\s*)?red\s*:|UIColor\(red:")
@@ -151,8 +149,6 @@ def pruefe_datei(pfad, skala=None):
             melde(nr, "reduce-motion", "Animationen ohne Variante für reduzierte Bewegung")
             motion_gemeldet = True
 
-        if VERLAUF.search(davor) and LILA.search(zeile):
-            melde(nr, "slop-verlauf", "Lila/Indigo-Verlauf: typisches Generator-Muster")
         if EMOJI.search(zeile):
             melde(nr, "emoji-icon", "Emoji oder Textzeichen als Icon (SF Symbols / Material Symbols verwenden)")
         if SCHRIFT.search(zeile) and not THEME.search(pfad.stem):

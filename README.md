@@ -64,7 +64,7 @@ python3 scripts/check.py kontrast "#777777" "#ffffff"
 python3 scripts/schau.py richtung-a.html bilder/ --pruefen
 ```
 
-`check.py` findet Werte abseits des 4er-Rasters oder der eigenen Abstandsskala, zu kleine Touchflächen, zu kleine Schrift, lineare Bewegung, fehlende reduzierte Bewegung, lila Verläufe, Emoji-Icons, feste Schriften und Farben in Ansichten sowie nicht ersetzte Platzhalter der Vorschau. Ausnahme je Zeile mit `design-ok`. Es ist eine Textsuche und ersetzt kein Ansehen.
+`check.py` findet Werte abseits des 4er-Rasters oder der eigenen Abstandsskala, zu kleine Touchflächen, zu kleine Schrift, lineare Bewegung, fehlende reduzierte Bewegung, Emoji-Icons, feste Schriften und Farben in Ansichten sowie nicht ersetzte Platzhalter der Vorschau. Ausnahme je Zeile mit `design-ok`. Es ist eine Textsuche und ersetzt kein Ansehen.
 
 `schau.py` rendert eine Vorschau je Ansicht und Zustand zu PNG-Bildern (hell und dunkel, mit `--pruefen` auch 320 breit und Schrift 200 %) und misst Touchflächen, Textkanten und Überlauf. Es braucht nur Python und einen installierten Chrome, Edge oder Chromium; ein anderer Pfad lässt sich mit `MOBILE_DESIGN_BROWSER` angeben. Ohne Browser entstehen keine Bilder (Exit 3); dann übergibt der Skill die HTML-Vorschau und sagt das.
 

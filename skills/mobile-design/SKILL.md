@@ -10,7 +10,7 @@ Zwei Apps mit verschiedener Aufgabe dürfen nach diesem Skill nicht gleich ausse
 ## Referenzen: vor dem jeweiligen Schritt lesen
 | Datei in `${CLAUDE_SKILL_DIR}/references/` | Wann |
 | --- | --- |
-| `konzept.md`, `anti-slop.md` | vor jedem Entwurf und jeder Überarbeitung |
+| `konzept.md` | vor jedem Entwurf und jeder Überarbeitung |
 | `layout-geometrie.md`, `qualitaet.md` | vor jedem Entwurf und jeder Prüfung |
 | `animation.md` | sobald sich etwas bewegt |
 | `ios.md`, `android.md`, `cross-platform.md` | nach Zielplattform |
