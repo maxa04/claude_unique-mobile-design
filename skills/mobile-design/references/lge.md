@@ -21,7 +21,7 @@ Wo dichte Listen, Tabellen oder Formulare in Eile gelesen werden, bleibt LGE auf
 
 Jeder Parameter (Anzahl, Radius, Winkel, Strichstärke, Füllung, Tempo) ist an ein Datenfeld oder einen Zustand gebunden; die Zuordnung steht als Tabelle im Vorschlag. Generatives wird aus den Daten gesät und ist wiederholbar, kein Zufall je Bild.
 
-Heilige Geometrie (Blume des Lebens, Metatron, Mandala) und der Human-Design-Körpergraph sind Bauprinzipien (Kreispackung, Verbindungsgitter, Zentren und Kanäle), keine aufgeklebten Symbole und kein Wirkversprechen. Ist ein solcher Graph selbst der Inhalt der App, ist er die Hauptansicht.
+Heilige Geometrie (Blume des Lebens, Metatron, Mandala) liefert Bauprinzipien (Kreispackung, Verbindungsgitter, Symmetrie), keine aufgeklebten Symbole und kein Wirkversprechen.
 
 **Tapetenprobe:** andere Daten einsetzen. Bleibt die Geometrie gleich, ist sie Tapete und fällt weg.
 
