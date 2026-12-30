@@ -40,7 +40,9 @@ Neben der Herleitung aus Funktion, Daten, Marke und deinen Wünschen zieht `scri
 | `/mobile-design:animation` | Bewegungscharakter, Bewegungsplan, Einbau mit Haptik und reduzierter Bewegung |
 | `/mobile-design:system` | `DESIGN.md` anlegen oder fortschreiben |
 
-Die Stilrichtung „Living Geometry Experience“ (Geometrie, die aus den Daten der App gebaut ist und auf Zustand reagiert) steht als wählbare Richtung bereit; sie wird angeboten, wenn die App sie trägt oder Sie sie verlangen.
+Die Premium-Anforderungen stehen in `skills/mobile-design/references/anforderungen.md`.
+
+Die „Living Geometry Experience“ (Geometrie, die aus den Daten der App gebaut ist und auf Zustand reagiert) gehört zu jedem Entwurf, je nach App stärker oder zurückhaltender.
 
 Der Skill greift auch ohne Befehl, etwa bei „gestalte mir die Startseite der App“. Der Agent `design-kritiker` prüft Entwürfe unabhängig: Er erschließt zuerst aus dem Entwurf allein, wofür die App da ist, und vergleicht das mit dem Nutzungsprofil.
 

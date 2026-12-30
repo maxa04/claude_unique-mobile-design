@@ -10,11 +10,11 @@ Zwei Apps mit verschiedener Aufgabe dürfen nach diesem Skill nicht gleich ausse
 ## Referenzen: vor dem jeweiligen Schritt lesen
 | Datei in `${CLAUDE_SKILL_DIR}/references/` | Wann |
 | --- | --- |
-| `konzept.md` | vor jedem Entwurf und jeder Überarbeitung |
+| `anforderungen.md` (verbindliche Premium-Anforderungen), `konzept.md` | vor jedem Entwurf und jeder Überarbeitung |
 | `layout-geometrie.md`, `qualitaet.md` | vor jedem Entwurf und jeder Prüfung |
 | `animation.md` | sobald sich etwas bewegt |
 | `ios.md`, `android.md`, `cross-platform.md` | nach Zielplattform |
-| `lge.md` (Stilrichtung „Living Geometry Experience“) | nur wenn der Nutzer sie verlangt oder die Bedingungen in der Datei erfüllt sind; dann als eine Richtung neben anderen anbieten, nie als Standard |
+| `lge.md` (Living Geometry Experience) | vor jedem Entwurf: die geometrische Designsprache aus `anforderungen.md` wird nach dieser Datei aus den Daten der App gebaut |
 
 ## Tor: erst Vorschlag mit Konzeptbildern, gebaut wird nach Zustimmung
 Gilt für jede Anfrage, die etwas an der Oberfläche ändern würde: neu, Überarbeitung, Animation, `DESIGN.md`, „mach das schöner“, auch die kleinste Politur. Nur reines Prüfen ändert nichts und braucht kein Tor.

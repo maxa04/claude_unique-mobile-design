@@ -1,12 +1,10 @@
 # Living Geometry Experience (LGE)
 
-Eine wählbare Stilrichtung: organische und mathematische Geometrie, die aus den Daten der App gebaut ist und auf Zustand und Berührung reagiert; ruhige, gesammelte Stimmung. Nie Standard. Sie durchläuft Herleitung und Gegenprobe wie jede Richtung.
+Organische und mathematische Geometrie, die aus den Daten der App gebaut ist und auf Zustand und Berührung reagiert; ruhige, gesammelte Stimmung. Sie ist Teil jedes Entwurfs, ihre Stärke richtet sich nach der App und durchläuft Herleitung und Gegenprobe.
 
-## Wann sie trägt
-- Der Nutzer verlangt sie, oder
-- die Daten haben selbst eine geometrische Ordnung (Kreislauf, Fluss, Beziehungsnetz, Teile eines Ganzen, Wachstum) **und** der Charakter im Profil ist ruhig und gesammelt.
-
-Wo dichte Listen, Tabellen oder Formulare in Eile gelesen werden, bleibt LGE auf Signatur, Ladebewegung und Übergänge beschränkt, auch auf Wunsch; das im Vorschlag sagen.
+## Wie stark
+- Haben die Daten selbst eine geometrische Ordnung (Kreislauf, Fluss, Beziehungsnetz, Teile eines Ganzen, Wachstum), prägt sie die Hauptansicht.
+- Werden dichte Listen, Tabellen oder Formulare in Eile gelesen, bleibt sie auf Signatur, Ladebewegung und Übergänge beschränkt; das im Vorschlag sagen.
 
 ## Form aus Daten
 | Ordnung der Daten | Form |
