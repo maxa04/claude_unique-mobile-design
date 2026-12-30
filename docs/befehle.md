@@ -1,0 +1,45 @@
+# Befehle und Modi
+
+Jeder Befehl lässt sich einzeln verwenden, alle lesen dieselbe Design DNA des Projekts.
+
+| Befehl | Funktion |
+| --- | --- |
+| `/unique-mobile-design:design` | Designprojekt starten |
+| `/unique-mobile-design:design-setup` | Geführtes Setup starten |
+| `/unique-mobile-design:design-analyze` | Bestehendes Design analysieren |
+| `/unique-mobile-design:design-dna` | Design DNA erstellen oder anzeigen |
+| `/unique-mobile-design:design-create` | Neues Designkonzept entwickeln |
+| `/unique-mobile-design:design-redesign` | Bestehendes Design redesignen |
+| `/unique-mobile-design:design-system` | Designsystem erstellen |
+| `/unique-mobile-design:design-motion` | Animationssystem entwickeln |
+| `/unique-mobile-design:design-geometry` | Geometrische Gestaltung entwickeln |
+| `/unique-mobile-design:design-icons` | Icon-System erstellen |
+| `/unique-mobile-design:design-responsive` | Responsive Optimierung |
+| `/unique-mobile-design:design-ios` | iOS-Optimierung |
+| `/unique-mobile-design:design-android` | Android-Optimierung |
+| `/unique-mobile-design:design-audit` | Qualitätsprüfung |
+| `/unique-mobile-design:design-improve` | Design verbessern |
+| `/unique-mobile-design:design-consistency` | Designkonsistenz prüfen |
+| `/unique-mobile-design:design-accessibility` | Barrierefreiheit prüfen |
+| `/unique-mobile-design:design-performance` | UI-Performance prüfen |
+| `/unique-mobile-design:design-preview` | Designkonzept vorbereiten |
+| `/unique-mobile-design:design-reset` | Designkonfiguration zurücksetzen |
+
+## Arbeitsmodi
+
+| Modus | Vorrang |
+| --- | --- |
+| `creative` | Identität, mehrere bebilderte Richtungen |
+| `professional` (Standard) | Nutzbarkeit und Konsistenz |
+| `minimal` | Hierarchie und Übersicht |
+| `experimental` | neue Navigation, Geometrie und Interaktion |
+| `redesign` | Funktionserhalt |
+| `pixel-perfect` | Präzision |
+| `native` | Konventionen von iOS und Android |
+| `anti-slop` | Eigenständigkeit |
+
+Den Modus nennst du im Befehl, zum Beispiel `/unique-mobile-design:design-create Startseite modus: experimental`.
+
+## Guided Setup
+
+`/unique-mobile-design:design-setup` führt durch Projekttyp, Analyse, Plattform, Charakter, Animationen, Design DNA und Freigabe. Was das Projekt schon beantwortet, wird nicht erneut gefragt.

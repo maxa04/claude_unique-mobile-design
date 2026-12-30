@@ -3,7 +3,7 @@ description: Geometrische Gestaltung entwickeln
 argument-hint: "[screen|element]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
 Geometrisches Konzept aus den Daten und dem Kontext der App; wenn Geometrie nicht passt, das sagen statt sie zu erzwingen. In der DNA unter `geometrie`.
 

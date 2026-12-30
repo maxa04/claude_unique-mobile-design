@@ -103,5 +103,37 @@ class Export(Basis):
         self.assertEqual(2, dna.main([]))
 
 
+class Befunde(Basis):
+    def test_nicht_hex_farben_sind_ein_befund_kein_absturz(self):
+        self.schreibe({**BEISPIEL, "farben": {"hell": {"grund": "rgb(0,0,0)", "text": ["#111"], "akzent": "#0b5cad"}}})
+        (self.p / "a.css").write_text("a{color:#123456}")
+        self.assertEqual(1, dna.main(["pruefen", str(self.p)]))
+        self.assertTrue(any("kein Hex-Wert" in m for m in dna.pruefe(dna.lade(self.p))))
+        self.assertEqual(1, dna.main(["abgleich", str(self.p), str(self.p / "a.css")]))
+
+    def test_entwurf_als_dateipfad(self):
+        entwurf = self.p / "design-vorschlag" / "dna.json"
+        self.assertEqual(0, dna.main(["init", str(entwurf)]))
+        self.assertEqual(self.p.name, json.loads(entwurf.read_text())["projekt"])
+        entwurf.write_text(json.dumps(BEISPIEL))
+        self.assertEqual(0, dna.main(["pruefen", str(entwurf)]))
+        self.assertEqual(0, dna.main(["export", str(entwurf)]))
+        self.assertTrue((entwurf.parent / "export" / "tokens.css").is_file())
+        self.assertFalse((self.p / ".design").exists())
+
+    def test_namen_mit_leerzeichen_geben_gueltiges_css(self):
+        css = dna._css({**BEISPIEL, "animationen": [{"name": "sanft ein", "dauer_ms": 200}]})
+        self.assertIn("--dauer-sanft-ein: 200ms;", css)
+
+    def test_reset_ueberschreibt_kein_archiv(self):
+        archiv = self.p / ".design" / "archiv"
+        archiv.mkdir(parents=True)
+        (archiv / "dna-2.json").write_text("alt")
+        self.schreibe(BEISPIEL)
+        self.assertEqual(0, dna.main(["reset", str(self.p)]))
+        self.assertEqual("alt", (archiv / "dna-2.json").read_text())
+        self.assertTrue((archiv / "dna-3.json").is_file())
+
+
 if __name__ == "__main__":
     unittest.main()

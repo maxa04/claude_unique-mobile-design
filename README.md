@@ -1,63 +1,115 @@
-# mobile-design · Universal Design Engine
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/logo-light.svg">
+    <img alt="unique mobile design" src=".github/logo-light.svg" width="460">
+  </picture>
+</div>
 
-Versteht die App und entwickelt für sie eine eigene Design DNA. Für iOS, iPadOS, Android, Tablets, Web, Desktop und PWA.
+<div align="center">
 
-## Installieren
+[![Version][version-shield]][version-url]
+[![Claude Code Plugin][plugin-shield]][plugin-url]
+
+</div>
+
+<div align="center">
+  <a href="#quick-start">Quick Start</a> &middot;
+  <a href="#install">Install</a> &middot;
+  <a href="docs/befehle.md">Befehle</a> &middot;
+  <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
+</div>
+
+> Ein eigenes Design für jede App, als Bild gezeigt, bevor eine Zeile Code entsteht.
+
+---
+
+<table>
+  <tr>
+    <td width="25%"><img src="docs/bilder/giessplan-start.png" alt="Gießplaner: Pflanzen entlang einer Linie nach Standort"></td>
+    <td width="25%"><img src="docs/bilder/giessplan-detail.png" alt="Gießplaner: Detailansicht einer Pflanze"></td>
+    <td width="25%"><img src="docs/bilder/theke-start.png" alt="Schichtübergabe einer Bar als Bon"></td>
+    <td width="25%"><img src="docs/bilder/theke-detail.png" alt="Schichtübergabe: Kasse zählen"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">Gießplaner: 25 Pflanzen am Morgen</td>
+    <td colspan="2" align="center">Thekenübergabe: Schichtwechsel in der Nacht</td>
+  </tr>
+</table>
+
+Konzeptbilder aus einem Testlauf des Plugins zu zwei kurzen App-Beschreibungen. Es sind Entwürfe mit Beispieldaten, keine fertigen Apps, und deine Ergebnisse sehen anders aus.
+
+## Warum
+
+KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Wenn deine App ein eigenes Gesicht haben soll und du die Richtung sehen willst, bevor gebaut wird, ist dieses Plugin für dich.
+
+## Funktionen
+
+- **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
+- **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
+- **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
+- **Kritischer Zweitblick:** Ein eigener Prüfer bewertet den Entwurf, ohne ihn selbst gemacht zu haben.
+- **Neu oder Redesign:** Bestehende Apps werden neu gedacht, ohne Funktionen zu verlieren.
+- **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
+- **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
+
+## Wann nicht
+
+Für eine einzelne Farbe oder einen Abstand ist es zu viel. Es ersetzt auch keinen Test mit echten Nutzern und keine Prüfung auf echten Geräten.
+
+## Quick Start
+
+```text
+/unique-mobile-design:design            neue App oder neuer Screen: Konzept mit Bildern
+/unique-mobile-design:design-redesign   bestehende App: Vorher und Nachher
+/unique-mobile-design:design-audit      Design prüfen, ohne etwas zu ändern
 ```
+
+## Install
+
+In Claude Code:
+
+```text
 /plugin marketplace add maxa04/claude_unique-mobile-design
 ```
+
+```text
+/plugin install unique-mobile-design@unique-mobile-design-local
 ```
-/plugin install mobile-design@mobile-design-local
+
+Voraussetzungen: Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
+
+## Beispiel
+
+```text
+/unique-mobile-design:design Eine App, mit der eine Bar nachts die Schicht übergibt
 ```
 
-## Bedienen
-Einfach sagen, was du entwickeln willst, oder `/mobile-design:design`. Vor jeder Änderung kommen Konzeptbilder, gebaut wird erst nach deiner Zustimmung.
+Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entscheidung.
 
-## Prioritäten
-Projektverständnis und Art Direction wiegen am schwersten (je 15 %), dann UX und Visual Excellence (je 13 %), Eigenständigkeit (12 %), Kritik (10 %), Native/Responsive (8 %), Komponenten (6 %), Motion (5 %), Performance und Accessibility (3 %). Mindestanforderungen an Barrierefreiheit, Flüssigkeit und Funktion müssen unabhängig davon bestehen.
+## Mehr
 
-## Art Direction und Kritik
-Vor jedem Entwurf entsteht eine kreative Vision; mehrere Richtungen werden geprüft. Der Agent `design-critic` bewertet unabhängig, danach wird in höchstens zwei Runden verbessert, bevor ein Quality Gate den Abschluss prüft. Referenzen (Screenshots, Websites, Apps, Markenmaterial) werden als Inspiration analysiert, nicht kopiert.
+Es gibt 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
 
-## Befehle
-| Befehl | Funktion |
-| --- | --- |
-| `/mobile-design:design` | Designprojekt starten |
-| `/mobile-design:design-setup` | Geführtes Setup starten |
-| `/mobile-design:design-analyze` | Bestehendes Design analysieren |
-| `/mobile-design:design-dna` | Design DNA erstellen oder anzeigen |
-| `/mobile-design:design-create` | Neues Designkonzept entwickeln |
-| `/mobile-design:design-redesign` | Bestehendes Design redesignen |
-| `/mobile-design:design-system` | Designsystem erstellen |
-| `/mobile-design:design-motion` | Animationssystem entwickeln |
-| `/mobile-design:design-geometry` | Geometrische Gestaltung entwickeln |
-| `/mobile-design:design-icons` | Icon-System erstellen |
-| `/mobile-design:design-responsive` | Responsive Optimierung |
-| `/mobile-design:design-ios` | iOS-Optimierung |
-| `/mobile-design:design-android` | Android-Optimierung |
-| `/mobile-design:design-audit` | Qualitätsprüfung |
-| `/mobile-design:design-improve` | Design verbessern |
-| `/mobile-design:design-consistency` | Designkonsistenz prüfen |
-| `/mobile-design:design-accessibility` | Barrierefreiheit prüfen |
-| `/mobile-design:design-performance` | UI-Performance prüfen |
-| `/mobile-design:design-preview` | Designkonzept vorbereiten |
-| `/mobile-design:design-reset` | Designkonfiguration zurücksetzen |
+→ [Alle Befehle, Modi und das Guided Setup](docs/befehle.md)
 
-## Modi
-`creative`, `professional` (Standard), `minimal`, `experimental`, `redesign`, `pixel-perfect`, `native`, `anti-slop`. Angabe im Befehl, z. B. `/mobile-design:design-create Startseite modus: experimental`.
+Ablauf, Prioritäten, Design Memory und die technischen Grenzen sind gesondert beschrieben.
 
-## Guided Setup
-Projekttyp → Analyse → Plattform → Charakter → Animationen → Design DNA → Freigabe. Bekanntes wird nicht erneut gefragt.
+→ [Wie das Plugin arbeitet](docs/wie-es-arbeitet.md)
 
-## Design Memory
-`<projekt>/.design/dna.json`, je Projekt getrennt. Sie enthält Analyse, Farben, Typografie, Abstände, Komponenten, Icons, Animationen, Navigation und Freigaben. Neue Screens richten sich danach.
+## Mitmachen
 
-## Export
-`dna.py export` schreibt Markdown, JSON, Design Tokens, CSS-Variablen, Komponenten- und Animationsübersicht nach `.design/export/`.
+Fehler und Ideen als Issue. Ob das Plugin Entwürfe wirklich verbessert, lässt sich mit dem [Blindvergleich](vergleichstest/README.md) selbst prüfen.
 
-## Technische Einschränkungen
-- Plugin-Befehle tragen den Namen des Plugins (`/mobile-design:…`).
-- Das Gedächtnis ist eine Datei im Projekt; außerhalb des Projekts wird nichts gespeichert.
-- „Erst Konzeptbilder“ ist eine Anweisung an Claude, keine technische Schreibsperre.
-- Konzeptbilder brauchen einen Browser oder ein Bildwerkzeug; sonst gibt es die HTML-Vorschau.
-- `dna.py` braucht Python 3; seine Prüfungen sind Textsuchen und Rechenregeln, kein Ersatz fürs Ansehen.
+## Lizenz
+
+Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
+
+---
+
+Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
+
+[version-shield]: https://img.shields.io/badge/version-5.0.0-355cff
+[version-url]: .claude-plugin/plugin.json
+[plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
+[plugin-url]: #install

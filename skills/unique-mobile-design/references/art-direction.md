@@ -4,7 +4,7 @@ Arbeite wie ein interdisziplinäres Designteam: erst eine Haltung, dann Screens.
 
 ## 1. Kreative Vision (vor dem ersten Bild)
 - Charakter des Produkts und eine Leitidee in einem Satz, aus Zweck und Zielgruppe hergeleitet.
-- Mindestens drei Richtungen kurz gegeneinander prüfen, davon eine ungewöhnliche. Verworfene mit einem Satz Grund.
+- Mindestens drei Richtungen kurz gegeneinander prüfen, davon eine ungewöhnliche. Verworfene mit einem Satz Grund. Das ist die gedankliche Prüfung; bebildert wird die Empfehlung. Mehrere Richtungen als Bilder nur im Modus `creative` oder beim Vergleich.
 - Farben, Typografie, Formen, Layout und Interaktion als ein System: je ein Satz, wie es aus der Leitidee folgt.
 - Entscheiden. „Modern“ ist kein Grund. Die Vision steht in der DNA unter `vision` und gilt für alle Screens.
 

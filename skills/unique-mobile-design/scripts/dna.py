@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Design Memory eines Projekts: <projekt>/.design/dna.json
 
+Statt <projekt> geht auch ein Pfad zu einer .json-Datei (Entwurf, z. B. design-vorschlag/dna.json).
+
   python3 dna.py init <projekt>               Gerüst anlegen (überschreibt nie)
   python3 dna.py pruefen <projekt>            Vollständigkeit und Kontraste
   python3 dna.py abgleich <projekt> <code>    Farben und Abstände im Code, die nicht zur DNA gehören
@@ -20,13 +22,21 @@ PFLICHT = ["plattformen", "charakter", "farben", "typografie", "abstaende", "geo
            "komponenten", "animationen", "interaktionen"]
 ENDUNGEN = {".css", ".scss", ".html", ".vue", ".jsx", ".tsx", ".js", ".ts", ".kt", ".swift", ".dart", ".php", ".xml"}
 IGNORIERT = {"node_modules", "vendor", "build", "dist", ".git", ".design", "design-vorschlag", "Pods", "DerivedData"}
+NUR_HEX = re.compile(r"#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})")
+
+
+def ist_hex(wert):
+    return isinstance(wert, str) and NUR_HEX.fullmatch(wert) is not None
+
+
 HEX = re.compile(r"(?<![\w&])(?:#|0x[Ff][Ff])([0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![\w])")
 CSS_ABSTAND = re.compile(r"(?<![-\w])(?:padding|margin|gap)(?:-[a-z]+)?\s*:\s*([^;}\"']+)")
 DP_ABSTAND = re.compile(r"(?:padding|spacedBy)\([^)]*?(\d+)\.dp|\bspacing\s*:\s*(\d+)|\.padding\(\s*(?:\.\w+\s*,\s*)?(\d+)\s*\)")
 
 
 def datei(projekt):
-    return Path(projekt) / ".design" / "dna.json"
+    p = Path(projekt)
+    return p if p.suffix == ".json" else p / ".design" / "dna.json"
 
 
 def lade(projekt):
@@ -34,7 +44,8 @@ def lade(projekt):
 
 
 def geruest(projekt):
-    return {"projekt": Path(projekt).resolve().name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
+    p = datei(projekt).resolve()
+    return {"projekt": p.parent.parent.name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
             "vision": "", "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "freigaben": []}
@@ -59,8 +70,9 @@ def pruefe(d):
     meldungen = [f"analyse.{k} fehlt" for k in ANALYSE if not d.get("analyse", {}).get(k)]
     meldungen += [f"{k} fehlt" for k in PFLICHT if not d.get(k)]
     for modus, farben in (d.get("farben") or {}).items():
+        meldungen += [f"Farbe {modus}.{r} ist kein Hex-Wert: {w}" for r, w in farben.items() if not ist_hex(w)]
         for rolle, minimum in (("text", 4.5), ("akzent", 3.0)):
-            if "grund" in farben and rolle in farben:
+            if ist_hex(farben.get("grund")) and ist_hex(farben.get(rolle)):
                 k = kontrast(farben[rolle], farben["grund"])
                 if k < minimum:
                     meldungen.append(f"Kontrast {modus}: {rolle} auf grund {k:.2f}:1, nötig {minimum}:1")
@@ -80,7 +92,7 @@ def _dateien(wurzel):
 
 
 def abweichungen(d, code):
-    farben = {_sechs(w) for m in d.get("farben", {}).values() for w in m.values()}
+    farben = {_sechs(w) for m in d.get("farben", {}).values() for w in m.values() if ist_hex(w)}
     skala = {float(x) for x in d.get("abstaende", [])} | {0.0, 1.0, 2.0}
     funde = []
     for f in _dateien(code):
@@ -96,6 +108,11 @@ def abweichungen(d, code):
     return funde
 
 
+def _name(name):
+    """Als CSS-Bezeichner verwendbar."""
+    return re.sub(r"[^\w-]+", "-", str(name).strip()).strip("-")
+
+
 def _tokens(d):
     t = {"farbe": {m: {r: {"$type": "color", "$value": w} for r, w in f.items()} for m, f in d.get("farben", {}).items()},
          "abstand": {str(i): {"$type": "dimension", "$value": f"{w}px"} for i, w in enumerate(d.get("abstaende", []), 1)},
@@ -106,10 +123,10 @@ def _tokens(d):
 
 def _css(d):
     def farben(m, einzug="  "):
-        return "".join(f"{einzug}--farbe-{r}: {w};\n" for r, w in d.get("farben", {}).get(m, {}).items())
+        return "".join(f"{einzug}--farbe-{_name(r)}: {w};\n" for r, w in d.get("farben", {}).get(m, {}).items())
     rest = "".join(f"  --abstand-{i}: {w}px;\n" for i, w in enumerate(d.get("abstaende", []), 1))
-    rest += "".join(f"  --radius-{n}: {w}px;\n" for n, w in d.get("radien", {}).items())
-    rest += "".join(f"  --dauer-{a['name']}: {a['dauer_ms']}ms;\n" for a in d.get("animationen", []) if "dauer_ms" in a)
+    rest += "".join(f"  --radius-{_name(n)}: {w}px;\n" for n, w in d.get("radien", {}).items())
+    rest += "".join(f"  --dauer-{_name(a['name'])}: {a['dauer_ms']}ms;\n" for a in d.get("animationen", []) if "dauer_ms" in a)
     return f":root {{\n{farben('hell')}{rest}}}\n@media (prefers-color-scheme: dark) {{\n  :root {{\n{farben('dunkel', '    ')}  }}\n}}\n"
 
 
@@ -128,7 +145,7 @@ def _abschnitte(d, schluessel):
 
 def export(projekt):
     d = lade(projekt)
-    ziel = Path(projekt) / ".design" / "export"
+    ziel = datei(projekt).parent / "export"
     ziel.mkdir(parents=True, exist_ok=True)
     kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
     inhalte = {
@@ -145,13 +162,13 @@ def export(projekt):
 
 
 def main(argv):
-    if len(argv) < 2 or argv[0] not in {"init", "pruefen", "abgleich", "export", "reset"} or not Path(argv[1]).is_dir():
+    if len(argv) < 2 or argv[0] not in {"init", "pruefen", "abgleich", "export", "reset"} or not (Path(argv[1]).is_dir() or argv[1].endswith(".json")):
         print(__doc__, file=sys.stderr)
         return 2
     befehl, projekt = argv[0], argv[1]
     if befehl == "init":
         if not datei(projekt).is_file():
-            datei(projekt).parent.mkdir(exist_ok=True)
+            datei(projekt).parent.mkdir(parents=True, exist_ok=True)
             datei(projekt).write_text(json.dumps(geruest(projekt), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(datei(projekt))
         return 0
@@ -161,7 +178,8 @@ def main(argv):
     if befehl == "reset":
         archiv = datei(projekt).parent / "archiv"
         archiv.mkdir(exist_ok=True)
-        nach = archiv / f"dna-{len(list(archiv.glob('dna-*.json'))) + 1}.json"
+        nummern = [int(m.group(1)) for f in archiv.glob("dna-*.json") if (m := re.fullmatch(r"dna-(\d+)\.json", f.name))]
+        nach = archiv / f"dna-{max(nummern, default=0) + 1}.json"
         datei(projekt).rename(nach)
         print(nach)
         return 0

@@ -3,7 +3,7 @@ description: Design verbessern
 argument-hint: "[datei|ordner] [schwerpunkt]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
 Gezielte Verbesserungen nach `vergleich-evolution.md`; Identität bleibt, keine Neugestaltung.
 

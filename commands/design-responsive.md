@@ -3,7 +3,7 @@ description: Responsive Optimierung
 argument-hint: "[screen|projekt]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
 Schmal, Telefon, Tablet, Desktop, große Schrift: Umbruchregeln festlegen und zeigen.
 

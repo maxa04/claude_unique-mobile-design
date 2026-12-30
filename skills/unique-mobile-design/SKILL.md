@@ -1,5 +1,5 @@
 ---
-name: mobile-design
+name: unique-mobile-design
 description: Use when designing, redesigning or reviewing the user interface of an app - iOS, iPadOS, Android, tablets, web, desktop, responsive web apps and PWAs.
 ---
 

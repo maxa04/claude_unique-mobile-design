@@ -5,10 +5,10 @@ Zwei sehr verschiedene App-Ideen, je einmal mit und ohne Plugin, blind bewertet.
 ## Prompt je Lauf
 Inhalt der Aufgabendatei aus `aufgaben/`, darunter:
 
-> Entwirf die Startansicht und die wichtigste zweite Ansicht. Liefere genau zwei PNG, `start.png` und `detail.png`, 390 × 844, hell, nur die Ansicht ohne Geräterahmen und ohne erklärenden Text im Bild. Baue keinen Produktcode. Ich kann nicht antworten.
+> Entwirf die Startansicht und die wichtigste zweite Ansicht. Liefere genau zwei PNG, `start.png` und `detail.png`, 390 × 844, nur die Ansicht ohne Geräterahmen und ohne erklärenden Text im Bild. Baue keinen Produktcode. Ich kann nicht antworten.
 
-- **mit:** davor `/mobile-design:design-preview`.
-- **ohne:** Plugin deaktiviert (`claude plugin disable mobile-design@mobile-design-local`), kein anderes Design-Skill nutzen. Danach wieder aktivieren.
+- **mit:** davor `/unique-mobile-design:design-preview`.
+- **ohne:** Plugin deaktiviert (`claude plugin disable unique-mobile-design@unique-mobile-design-local`), kein anderes Design-Skill nutzen. Danach wieder aktivieren.
 - Gleiches Modell (Opus) in allen Läufen.
 
 ## Ablage
@@ -27,6 +27,7 @@ python3 blind.py mischen ergebnisse
 ```bash
 python3 blind.py auswerten ergebnisse
 ```
+Ausgegeben werden Gesamtschnitt und Schnitt je Idee.
 
 ## Lesen des Ergebnisses
 - Festlegen **vorher**: Das Plugin gilt als nützlich, wenn es im Schnitt mindestens 0,5 Punkte vorn liegt und bei keiner Idee hinten.

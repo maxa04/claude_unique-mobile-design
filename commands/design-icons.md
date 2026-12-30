@@ -3,7 +3,7 @@ description: Icon-System erstellen
 argument-hint: "[projekt]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
 Eigene SVG-Icons aus der Welt der App: Raster, Strichstärke, Radien, Zustände; Systemhandlungen nach Plattform.
 

@@ -46,6 +46,7 @@ class Blind(unittest.TestCase):
         pfad.write_text("\n".join(neu), encoding="utf-8")
         summe = blind.werte_aus(self.w)
         self.assertEqual((5.0, 2.0), (summe["mit"], summe["ohne"]))
+        self.assertEqual({"mit": 5.0, "ohne": 2.0}, summe["ideen"]["zwei"])
 
     def test_unausgefuellt_ist_ein_fehler(self):
         blind.mische(self.w, seed=3)

@@ -3,7 +3,7 @@ description: Designkonfiguration zurücksetzen
 argument-hint: "[projekt]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Dieser Befehl ändert keinen Produktcode.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Dieser Befehl ändert keinen Produktcode.
 
 Erst nachfragen und auf ein Ja warten. Dann `dna.py reset <projekt>` (archiviert nach `.design/archiv/`, löscht nichts, Code bleibt).
 

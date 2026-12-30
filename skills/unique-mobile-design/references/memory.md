@@ -4,7 +4,7 @@ Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DN
 
 ## Regeln
 - Vor jeder Gestaltung `dna.json` lesen, falls vorhanden. Neue Screens benutzen ihre Tokens, Komponenten, Icons, Bewegungen und Navigation.
-- Fehlt sie: `dna.py init <projekt>` und aus Analyse bzw. Code füllen. Bis zur Freigabe ist sie ein Entwurf in `design-vorschlag/dna.json`; erst nach Zustimmung nach `.design/dna.json`, mit Zitat in `freigaben`.
+- Fehlt sie: `dna.py init <projekt>` und aus Analyse bzw. Code füllen. Bis zur Freigabe ist sie ein Entwurf in `design-vorschlag/dna.json`; `init`, `pruefen`, `abgleich` und `export` nehmen statt `<projekt>` auch diesen Dateipfad. Erst nach Zustimmung nach `.design/dna.json`, mit Zitat in `freigaben`.
 - Widerspricht ein Wunsch der DNA: den Widerspruch nennen und fragen, ob die DNA geändert werden soll. Nach Zustimmung DNA und Designsystem zusammen aktualisieren.
 
 ## Felder

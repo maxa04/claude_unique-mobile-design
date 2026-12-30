@@ -50,6 +50,7 @@ def werte_aus(wurzel):
     wurzel = Path(wurzel)
     schluessel = json.loads((wurzel / "schluessel.json").read_text(encoding="utf-8"))
     noten = {"mit": [], "ohne": []}
+    ideen = {}
     with open(wurzel / "blind" / "bewertung.csv", encoding="utf-8-sig", newline="") as f:
         for zeile in csv.DictReader(f, delimiter=";"):
             for buchstabe, arm in schluessel[zeile["idee"]].items():
@@ -57,7 +58,11 @@ def werte_aus(wurzel):
                 if not 1 <= note <= 5:
                     raise ValueError("Noten von 1 bis 5")
                 noten[arm].append(note)
-    return {arm: round(sum(n) / len(n), 2) for arm, n in noten.items()}
+                ideen.setdefault(zeile["idee"], {"mit": [], "ohne": []})[arm].append(note)
+
+    def schnitt(werte):
+        return {arm: round(sum(n) / len(n), 2) for arm, n in werte.items()}
+    return {**schnitt(noten), "ideen": {i: schnitt(w) for i, w in ideen.items()}}
 
 
 def main(argv):
@@ -70,6 +75,8 @@ def main(argv):
             print(f"Bilder und bewertung.csv liegen in {Path(argv[1]) / 'blind'}. schluessel.json erst nach dem Bewerten öffnen.")
         else:
             s = werte_aus(argv[1])
+            for idee, w in s["ideen"].items():
+                print(f"{idee}: mit {w['mit']}  ohne {w['ohne']}")
             print(f"Mit Plugin: {s['mit']}  Ohne Plugin: {s['ohne']}  Unterschied: {s['mit'] - s['ohne']:+.2f}")
     except (ValueError, OSError, KeyError, TypeError) as e:
         print(f"Abbruch: {e}", file=sys.stderr)

@@ -3,7 +3,7 @@ description: Android-Optimierung
 argument-hint: "[screen|projekt]"
 ---
 
-Nutze den Skill `mobile-design:mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
 Material 3, Edge-to-Edge, Systemgesten, TalkBack, Dynamic Color falls passend, Tablets, Energiesparmodus; Identität bleibt.
 
