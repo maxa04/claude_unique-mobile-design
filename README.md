@@ -13,6 +13,9 @@ Versteht die App und entwickelt für sie eine eigene Design DNA. Für iOS, iPadO
 ## Bedienen
 Einfach sagen, was du entwickeln willst, oder `/mobile-design:design`. Vor jeder Änderung kommen Konzeptbilder, gebaut wird erst nach deiner Zustimmung.
 
+## Prioritäten
+Projektverständnis und Art Direction wiegen am schwersten (je 15 %), dann UX und Visual Excellence (je 13 %), Eigenständigkeit (12 %), Kritik (10 %), Native/Responsive (8 %), Komponenten (6 %), Motion (5 %), Performance und Accessibility (3 %). Mindestanforderungen an Barrierefreiheit, Flüssigkeit und Funktion müssen unabhängig davon bestehen.
+
 ## Art Direction und Kritik
 Vor jedem Entwurf entsteht eine kreative Vision; mehrere Richtungen werden geprüft. Der Agent `design-critic` bewertet unabhängig, danach wird in höchstens zwei Runden verbessert, bevor ein Quality Gate den Abschluss prüft. Referenzen (Screenshots, Websites, Apps, Markenmaterial) werden als Inspiration analysiert, nicht kopiert.
 

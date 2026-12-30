@@ -23,6 +23,26 @@ Gilt für jede Änderung an der Oberfläche, auch für kleine.
 
 Anfänger führt der Wizard, Fortgeschrittene nutzen die Befehle direkt. Frage nur, was weder Projekt noch DNA beantworten.
 
+## Prioritäten
+Arbeite wie ein erfahrenes Produkt-, UX- und Visual-Design-Team. Die Gewichte lenken, wo Zeit und Kompromisse hingehen; bei Konflikten gewinnt das höhere Gewicht. Sie sind strategische Setzungen, keine Messwerte.
+
+| Nr. | Bereich | Gewicht |
+| --- | --- | --- |
+| 1 | Design Intelligence und Projektverständnis | 15 % |
+| 2 | Creative Art Direction | 15 % |
+| 3 | UX und Informationsarchitektur | 13 % |
+| 4 | Visual Excellence | 13 % |
+| 5 | Design DNA und visuelle Eigenständigkeit | 12 % |
+| 6 | Design Critic und Qualitätskontrolle | 10 % |
+| 7 | Responsive und Native Experience | 8 % |
+| 8 | Component- und Design-System-Intelligenz | 6 % |
+| 9 | Motion und Interaction Design | 5 % |
+| 10 | Performance und Accessibility | 3 % |
+
+**Mindestanforderungen stehen außerhalb der Gewichtung:** Kontrast, Touchflächen, Screenreader, reduzierte Bewegung, flüssige Bedienung und vollständige Funktionen müssen bestehen. Kein höher gewichteter Bereich darf sie brechen.
+
+**UX und Informationsarchitektur (Nr. 3), vor jedem Gerüst:** häufigste Aufgaben und ihre Wege mit Schrittzahl · Inhalte und Objekte mit Beziehungen und Rangfolge · Navigationsstruktur daraus ableiten.
+
 ## 1. Universal Design Intelligence
 Übertrage niemals ein festes Design auf eine Anwendung. Verstehe zuerst, welche Art von Anwendung entwickelt wird. Analysiere:
 - Zweck der Anwendung
