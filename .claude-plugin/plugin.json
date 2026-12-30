@@ -1,7 +1,7 @@
 {
   "name": "mobile-design",
-  "version": "2.1.0",
-  "description": "Premium Design- und Funktionsanforderungen für mobile Apps auf iOS und Android.",
+  "version": "3.0.0",
+  "description": "Universelle Design-Engine: versteht die Anwendung und entwickelt eine eigenständige Designsprache für Mobile, Tablet, Web und Desktop.",
   "keywords": [
     "mobile",
     "design",

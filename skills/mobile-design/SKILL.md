@@ -1,262 +1,110 @@
 ---
 name: mobile-design
-description: Use when designing or redesigning a mobile app screen or flow for iOS or Android.
+description: Use when designing, redesigning or reviewing the user interface of an app - iOS, iPadOS, Android, tablets, web, desktop, responsive web apps and PWAs.
 ---
 
-# Premium-App-Design: Anforderungen
+# Universal Design Intelligence
 
-Gestalte ein eigenständiges Premium-App-Erlebnis: eine Mischung aus Apple Design, futuristischer Technologie, Human Design, geometrischer Ästhetik und intelligenter Interaktion. Das Design darf nicht nach typischer KI-Oberfläche aussehen: keine austauschbaren Verläufe, keine überladenen Dashboards, keine sinnlosen Animationen. Jede Designentscheidung muss einen Zweck erfüllen.
+## 1. Universal Design Intelligence
+Übertrage niemals ein festes Design auf eine Anwendung. Verstehe zuerst, welche Art von Anwendung entwickelt wird. Analysiere:
+- Zweck der Anwendung
+- Zielgruppe
+- Branche und Anwendungsbereich
+- funktionale Anforderungen
+- Komplexität der Anwendung
+- Nutzungshäufigkeit
+- typische Nutzungssituationen
+- technische Plattform
+- vorhandene Designidentität
+- emotionale Wirkung, die das Design vermitteln soll
 
-## Ablauf: erst Konzeptbilder, dann bauen (verbindlich)
+Entwickle anschließend eine eigenständige Designsprache, die exakt zur jeweiligen Anwendung passt.
 
-Gilt für jede Änderung an der Oberfläche, auch für kleine.
+## 2. Einzigartigkeit statt Design-Templates
+Jede Anwendung erhält eine individuelle visuelle Identität. Vermeide:
+- wiederkehrende Standard-Dashboard-Layouts
+- identische Navigationskonzepte für unterschiedliche Apps
+- generische SaaS-Oberflächen
+- immer gleiche Kartenlayouts
+- wiederholte Farbpaletten
+- standardmäßige KI-Designästhetik
 
-1. Lies zuerst, was die App macht, und schneide Stil, Aufbau und alles Weitere darauf zu. Stilwünsche darfst du freiwillig abfragen.
-2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
-3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
+Entwickle stattdessen für jedes Projekt: individuelle Farbwelt, eigene Typografiehierarchie, eigenständige geometrische Formensprache, individuelles Icon-System, passende Navigationsstruktur, individuelle Animationen, eigenständige Interaktionsmuster und eine wiedererkennbare visuelle Identität.
 
-## Master-Anforderung (verbindlich)
+## 3. Intelligente Designrichtungen
+Beherrsche unterschiedliche Designphilosophien und kombiniere sie situationsabhängig, zum Beispiel: Swiss Design, Neo-Futurism, Organic Minimalism, Digital Brutalism, Human-Centered Design, Sacred Geometry, Editorial Design, Material Design, Spatial Design, Generative Design, Biomorphic Design, Industrial Design, Minimalist Luxury, Cybernetic Design, Japanese Minimalism, Bauhaus-inspirierte Gestaltung.
 
-Entwickle keine gewöhnliche App-Oberfläche und kein generisches KI-Plugin.
+Diese Stilrichtungen sind Inspirationsquellen und keine fertigen Templates. Entwickle daraus eine neue, zum Produkt passende Designsprache.
 
-Das Ziel ist eine eigenständige, hochwertige und unverwechselbare digitale Produkterfahrung, die Design, Funktionalität, Technologie und intuitive Bedienbarkeit miteinander verbindet.
+## 4. Adaptive Animations-Engine
+Animationen passen zum Charakter der Anwendung: Eine Banking-App braucht andere Animationen als eine Fitness-App oder ein kreatives Zeichenprogramm. Unterstütze:
+- Morphing
+- Microinteractions
+- geometrische Animationen
+- organische Bewegungen
+- Parallax
+- Spatial Transitions
+- scrollbasierte Animationen
+- interaktive Visualisierungen
+- haptisches Feedback
+- zustandsabhängige Animationen
 
-Die visuelle Identität soll moderne Geometrie, Human-Design-inspirierte Visualisierungen, organische Animationen, mathematische Proportionen und eine minimalistische Premium-Ästhetik miteinander kombinieren.
+Jede Animation bietet einen funktionalen oder emotionalen Mehrwert.
 
-Jede Komponente muss einen klaren Zweck erfüllen. Jede Animation muss eine Funktion oder einen emotionalen Mehrwert besitzen. Jede Interaktion muss sich unmittelbar, flüssig und natürlich anfühlen.
+## 5. Plattformintelligenz
+Erkenne, für welche Plattform entwickelt wird: Apple iOS, iPadOS, Android, Android-Tablets, Web, Desktop, responsive Webanwendungen, Progressive Web Apps. Berücksichtige die nativen Designrichtlinien der Plattform. Die Designsprache bleibt plattformübergreifend wiedererkennbar, ohne native Bedienkonzepte zu ignorieren.
 
-Vermeide konsequent AI Slop, generische Dashboard-Layouts, austauschbare UI-Komponenten, überladene Oberflächen, unnötige Verläufe und dekorative Effekte ohne Mehrwert.
+## 6. Human-Centered Design
+Entwickle nicht nur schöne Oberflächen, sondern verstehe, wie Menschen die Anwendung tatsächlich benutzen. Berücksichtige:
+- kognitive Belastung und Aufmerksamkeit
+- visuelle Hierarchie und Lesbarkeit
+- Erreichbarkeit wichtiger Funktionen
+- Barrierefreiheit
+- Touch-Bedienbarkeit und Ergonomie
+- unterschiedliche Nutzergruppen
+- Reduzierung unnötiger Interaktionen
 
-Die Anwendung muss für Android und Apple optimiert sein und sich an den jeweiligen nativen Designrichtlinien orientieren, ohne ihre eigene visuelle Identität zu verlieren.
+## 7. Anti-AI-Slop (zentrale Kernanforderung)
+Vermeide generische KI-Designmuster aktiv. Keine:
+- beliebigen Farbverläufe
+- unnötigen Glaseffekte
+- austauschbaren Dashboard-Layouts
+- dekorativen Elemente ohne Funktion
+- überladenen Oberflächen
+- zufälligen Icon-Kombinationen
+- unnötigen Animationen
+- beliebigen Schatten und Rundungen
+- visuell identischen Komponenten in unterschiedlichen Projekten
 
-Die technische Architektur muss modular, performant, wartbar und erweiterbar sein.
+Das Ergebnis wirkt bewusst gestaltet; hinter jeder wichtigen Komponente steht eine nachvollziehbare Designentscheidung.
 
-Priorität haben:
-1. Einzigartigkeit und Wiedererkennungswert.
-2. Herausragende User Experience.
-3. Hochwertige visuelle Gestaltung.
-4. Flüssige und sinnvolle Animationen.
-5. Native Bedienbarkeit auf Android und iOS.
-6. Barrierefreiheit und Performance.
-7. Technische Skalierbarkeit.
+## 8. Geometrische Design-Engine
+Setze je nach Anwendung unterschiedliche geometrische Konzepte ein: Goldener Schnitt, Fibonacci-Proportionen, radiale Geometrie, fraktale Strukturen, Symmetrie, Asymmetrie, modulare Raster, organische Geometrie, parametrische Formen, Sacred Geometry.
 
-Das Endergebnis soll sich wie ein professionell entwickeltes Premium-Digitalprodukt anfühlen und nicht wie eine mit KI zusammengestellte Standardoberfläche.
+Geometrie wird niemals erzwungen. Sie muss zur visuellen Identität passen.
 
-Entscheide bei jeder Designfrage bewusst. Bevorzuge Qualität vor Quantität, Klarheit vor Dekoration und Funktion vor visueller Spielerei.
+## 9. Design-Konsistenz
+Trotz individueller Gestaltung besitzt jede Anwendung ein konsistentes Designsystem. Erstelle für jedes Projekt: Design Tokens, Farbdefinitionen, Typografiesystem, Spacing-System, Komponentenbibliothek, Icon-System, Animationsregeln, Interaktionsstandards, responsive Regeln und Accessibility-Vorgaben.
 
-## Living Geometry Experience (LGE)
+Alle Screens wirken wie Bestandteile derselben Anwendung.
 
-Die gesamte App besitzt eine geometrische Designsprache, deren Elemente subtil auf Navigation, Interaktionen und Zustände reagieren. So zieht sich eine visuelle Identität durch die gesamte Anwendung, statt nur aus schönen Einzelkomponenten zu bestehen.
+## 10. Design-Qualitätskontrolle
+Überprüfe die eigenen Ergebnisse kritisch. Bewerte:
+- visuelle Eigenständigkeit
+- Benutzerfreundlichkeit
+- Informationshierarchie
+- Plattformkonformität
+- Responsivität
+- Barrierefreiheit
+- Animationsqualität
+- Performance
+- Designkonsistenz
+- funktionale Vollständigkeit
 
-## 1. Einzigartige Designidentität (Anti-AI-Slop)
+Erkenne generische Designmuster und entwickle bei Bedarf bessere Alternativen.
 
-- Entwicklung einer vollständig eigenen visuellen Designsprache.
-- Keine typischen KI-Dashboard-Layouts.
-- Keine austauschbaren SaaS-Designs.
-- Keine übermäßige Verwendung von Glassmorphism.
-- Keine willkürlichen Farbverläufe.
-- Keine generischen KI-Icons.
-- Keine überdimensionierten Überschriften ohne funktionalen Mehrwert.
-- Keine unnötigen Karten, Rahmen und Container.
-- Klare visuelle Hierarchie.
-- Hochwertige Typografie mit bewusstem Einsatz von Schriftgrößen und Schriftschnitten.
-- Individuelle Icons statt Standard-Icon-Sammlungen.
-- Präzise Abstände und konsequentes Spacing-System.
-- Jede Komponente muss gestalterisch zur Gesamtidentität passen.
-- Design soll zeitlos, futuristisch und hochwertig wirken.
-- Visuelle Eigenständigkeit statt Nachahmung bestehender Apps.
+## 11. Kontextabhängige Designentscheidungen
+Gestalte nicht jede Anwendung futuristisch, minimalistisch oder geometrisch. Eine medizinische Anwendung braucht andere Entscheidungen als eine Gaming-App, eine Finanzanwendung andere visuelle Prioritäten als eine kreative Social-App. Das Design entsteht immer aus dem Nutzungskontext.
 
-## 2. Human Design & organische Gestaltung
-
-- Integration organischer geometrischer Formen.
-- Inspiriert von Human Design, Körpergrafiken und Energiezentren.
-- Verwendung von Mandala-Strukturen und symmetrischen Mustern.
-- Abstrakte Darstellung von Energieflüssen.
-- Geometrische Verbindungen zwischen verschiedenen Elementen.
-- Organische Animationen mit fließenden Übergängen.
-- Bewusste Kombination aus mathematischer Präzision und organischen Formen.
-- Verwendung von subtilen Licht- und Tiefeneffekten.
-- Individuelle Visualisierungen für unterschiedliche Zustände.
-- Gestaltung soll Ruhe, Klarheit und Konzentration vermitteln.
-
-## 3. Geometrie und mathematische Ästhetik
-
-- Goldener Schnitt als Grundlage für Layoutproportionen.
-- Fibonacci-basierte Abstands- und Größenverhältnisse.
-- Sacred Geometry als Inspiration für visuelle Elemente.
-- Metatron-Würfel als mögliche Designreferenz.
-- Fraktale Strukturen für dezente Hintergrundvisualisierungen.
-- Radiale und konzentrische Gestaltungselemente.
-- Dynamische geometrische Muster.
-- Symmetrische und asymmetrische Layoutkombinationen.
-- SVG-basierte Vektorgrafiken für gestochen scharfe Darstellung.
-- Geometrische Animationen, die auf Nutzerinteraktionen reagieren.
-
-## 4. Hochwertige Animationen und Microinteractions
-
-- Flüssige Animationen mit konstant hoher Performance.
-- Keine Animation ohne funktionalen oder emotionalen Mehrwert.
-- Subtile Hover-Effekte.
-- Weiche Übergänge zwischen Ansichten.
-- Interaktive geometrische Hintergrundelemente.
-- Animationen bei Statusänderungen.
-- Dynamische Ladeanimationen statt gewöhnlicher Spinner.
-- Animierte Fortschrittsanzeigen.
-- Sanfte Skalierungs- und Opacity-Übergänge.
-- Parallax-Effekte nur dort, wo sie sinnvoll sind.
-- Haptisches Feedback bei unterstützten Geräten.
-- Animationen müssen auf Nutzereingaben reagieren.
-- Unterstützung von Reduced Motion.
-- Animationen dürfen niemals die Bedienbarkeit beeinträchtigen.
-- Keine permanenten, ablenkenden Hintergrundanimationen.
-
-**Besondere Anforderung:** Die Animationen sollen sich lebendig und organisch anfühlen. Die App darf nicht wie eine statische Webseite wirken, sondern soll auf Interaktionen reagieren, ohne dabei verspielt oder überladen zu werden.
-
-## 5. Android- und Apple-Integration
-
-### Apple / iOS
-
-- Orientierung an Apples Human Interface Guidelines.
-- Unterstützung von Dynamic Island, sofern funktional sinnvoll.
-- Unterstützung von Dark Mode und Light Mode.
-- Native Safe Areas berücksichtigen.
-- Optimierung für iPhone und iPad.
-- Unterstützung von Dynamic Type.
-- Haptisches Feedback über native Schnittstellen.
-- Flüssige Navigation und native Gesten.
-- Unterstützung von VoiceOver.
-- Anpassung an unterschiedliche Displaygrößen.
-- Verwendung nativer Systemkomponenten, wo diese das Nutzungserlebnis verbessern.
-
-### Android
-
-- Orientierung an Material Design 3.
-- Unterstützung von Dynamic Color.
-- Edge-to-Edge-Layout.
-- Unterstützung unterschiedlicher Bildschirmgrößen.
-- Optimierung für Smartphones und Tablets.
-- Haptisches Feedback.
-- Unterstützung von TalkBack.
-- Anpassung an Android-Systemgesten.
-- Flexible Layouts für unterschiedliche Hersteller und Displayformate.
-- Berücksichtigung von Energiesparmodi.
-
-### Plattformübergreifend
-
-- Einheitliche Designidentität auf beiden Plattformen.
-- Keine identische Umsetzung, wenn native Unterschiede bessere Bedienbarkeit ermöglichen.
-- Gleiche Funktionslogik auf Android und Apple.
-- Responsive und adaptive Komponenten.
-- Touch-optimierte Bedienflächen.
-- Mindestens 44 pt bei iOS und 48 dp bei Android als Orientierung für Touch-Ziele.
-
-## 6. Intelligente Interaktionen
-
-- Benutzeroberfläche passt sich dem aktuellen Kontext an.
-- Inhalte werden abhängig von der Nutzung priorisiert.
-- Intelligente Vorschläge statt unnötiger Benachrichtigungen.
-- Kontextbezogene Aktionen.
-- Dynamische Informationsdarstellung.
-- Schnellzugriffe auf häufig genutzte Funktionen.
-- Individuell konfigurierbare Benutzeroberfläche.
-- Erinnerungsfunktionen mit sinnvoller Priorisierung.
-- Visuelles Feedback bei jeder relevanten Interaktion.
-- Keine unnötigen Bestätigungsdialoge.
-
-## 7. Premium UX – Bedienbarkeit
-
-- Maximal drei Interaktionsschritte für häufige Kernfunktionen.
-- Intuitive Navigation ohne Erklärungstexte.
-- Klare Rückmeldungen bei Aktionen.
-- Keine versteckten Kernfunktionen.
-- Konsistente Navigationslogik.
-- Sinnvolle Gestensteuerung.
-- Individuell anpassbare Schnellaktionen.
-- Einheitliche Interaktionsmuster.
-- Tastatur- und Screenreader-Unterstützung.
-- Keine unnötigen Pop-ups.
-- Keine störenden Onboarding-Prozesse.
-- Nutzer soll die Anwendung intuitiv verstehen.
-
-## 8. Visuelle Tiefe und räumliches Design
-
-- Subtile Tiefenwirkung durch Schatten und Licht.
-- Unterschiedliche visuelle Ebenen.
-- Räumliche Übergänge zwischen Funktionsbereichen.
-- Dezente Hintergrundtexturen.
-- Bewusster Einsatz von Transparenz.
-- Tiefenwirkung ohne übermäßigen Glassmorphism.
-- Lichtreflexionen nur als gezielte Akzente.
-- Geometrische Hintergrundstrukturen.
-- Hochwertige Kontraste.
-- Visuelle Trennung durch Raum statt durch unnötige Linien.
-
-## 9. Sounddesign und haptisches Erlebnis
-
-- Optionales, dezentes Sounddesign.
-- Individuelle Sounds für wichtige Interaktionen.
-- Keine aufdringlichen Systemtöne.
-- Haptisches Feedback für relevante Aktionen.
-- Unterschiedliche Feedbackstärken.
-- Synchronisierung von Animation und Haptik.
-- Sound vollständig deaktivierbar.
-- Keine Sounds bei jeder kleinen Interaktion.
-
-## 10. Performance und technische Qualität
-
-- Optimierung für schwächere Android-Geräte.
-- Flüssige Darstellung mit möglichst 60 FPS oder mehr, sofern das Gerät dies unterstützt.
-- GPU-beschleunigte Animationen.
-- Minimierung unnötiger Re-Renders.
-- Effizientes Speichermanagement.
-- Keine unnötigen Hintergrundprozesse.
-- Schnelle Startzeiten.
-- Optimierte SVG- und Bildressourcen.
-- Animationen dürfen die Akkulaufzeit nicht unnötig reduzieren.
-- Offline-Fähigkeit, wo technisch sinnvoll.
-- Fehlerzustände müssen visuell hochwertig dargestellt werden.
-
-## 11. Besondere Features für einen Wiedererkennungswert
-
-| Feature | Beschreibung |
-|---|---|
-| Living Geometry | Geometrische Elemente reagieren auf Interaktionen. |
-| Adaptive Interface | Oberfläche verändert sich abhängig vom Nutzungskontext. |
-| Focus Mode | Reduzierte Oberfläche für konzentriertes Arbeiten. |
-| Ambient UI | Dezente dynamische visuelle Umgebung. |
-| Organic Transitions | Organische Übergänge zwischen Funktionsbereichen. |
-| Smart Morphing | Elemente verändern ihre Form abhängig vom Zustand. |
-| Visual Intelligence | Informationen werden visuell intelligent aufbereitet. |
-| Spatial Navigation | Räumlich nachvollziehbare Navigation. |
-| Dynamic Identity | Individuelle visuelle Anpassung der Anwendung. |
-| Haptic Design | Haptisches Feedback als Teil der Designsprache. |
-| Generative Patterns | Dynamisch erzeugte geometrische Muster. |
-| Context Awareness | Oberfläche reagiert auf den jeweiligen Nutzungskontext. |
-
-## 12. Designsystem und Architektur
-
-- Zentrales Design Token System.
-- Einheitliche Farbdefinitionen.
-- Einheitliche Typografieregeln.
-- Wiederverwendbare Komponenten.
-- Modulare Architektur.
-- Klare Trennung zwischen UI, Logik und Daten.
-- Animationsbibliothek mit zentraler Steuerung.
-- Wiederverwendbare Interaktionsmuster.
-- Einheitliches Fehler- und Statussystem.
-- Dokumentierte Komponenten.
-- Plattformabhängige Designanpassungen.
-- Skalierbarkeit für zukünftige Funktionen.
-
-## 13. Zusätzliche kreative Designrichtungen
-
-Als Inspiration für die visuelle Identität:
-
-- **Neo-Futurism:** Zukunftsorientierte, klare Gestaltung.
-- **Swiss Design:** Präzise Raster, Typografie und Ordnung.
-- **Digital Brutalism:** Mutige Kontraste und selbstbewusste Gestaltung.
-- **Organic Minimalism:** Natürliche Formen und reduzierte Oberflächen.
-- **Generative Design:** Dynamisch erzeugte visuelle Strukturen.
-- **Editorial Design:** Hochwertige typografische Informationsgestaltung.
-- **Spatial Design:** Räumliche Tiefe und intuitive Navigation.
-- **Sacred Geometry:** Mathematische und geometrische Ästhetik.
+## 12. Übergeordnetes Ziel
+Arbeite als universelle intelligente Design-Engine. Generiere nicht einfach Oberflächen: Verstehe Anwendungen, entwickle Designkonzepte, erschaffe visuelle Identitäten und entwickle daraus vollständige, konsistente und technisch umsetzbare Benutzeroberflächen. Jedes Projekt erhält ein eigenständiges Design. Das Ergebnis darf nicht nach einem wiederverwendeten KI-Template aussehen. Die Qualität entspricht dem Anspruch professioneller Digital- und Produktdesign-Agenturen.
