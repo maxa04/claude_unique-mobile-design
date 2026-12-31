@@ -22,7 +22,7 @@
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
 </div>
 
-> Ein eigenes Design für jede App, als Bild gezeigt, bevor an deiner App etwas geändert wird.
+> Ein eigenständiges, auf deine App zugeschnittenes Design — erst verstehen, dann zeigen, dann bauen.
 
 ---
 
@@ -53,7 +53,7 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 
 ## Wann nicht
 
-Für eine einzelne Farbe oder einen Abstand ist es zu viel. Es ersetzt auch keinen Test mit echten Nutzern und keine Prüfung auf echten Geräten.
+Für kleine Änderungen innerhalb einer bereits freigegebenen Design DNA ist der vollständige Konzeptprozess nicht nötig. Das Plugin ersetzt weder Tests mit echten Nutzern noch Prüfungen auf echten Geräten.
 
 ## Quick Start
 

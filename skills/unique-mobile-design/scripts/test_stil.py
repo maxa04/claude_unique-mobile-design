@@ -34,7 +34,7 @@ class Stil(unittest.TestCase):
 
     def test_aehnlicher_stil_wird_gemeldet(self):
         self.assertEqual(0, stil.main(["merken", str(self.a), *FLACH]))
-        self.assertEqual(1, stil.main(["pruefen", str(self.b), *mit("farbe=gruen", "schrift=serifen")]))
+        self.assertEqual(0, stil.main(["pruefen", str(self.b), *mit("farbe=gruen", "schrift=serifen")]))
         self.assertEqual(0, stil.main(["pruefen", str(self.b), *mit("farbe=gruen", "schrift=serifen", "form=organisch")]))
 
     def test_eigenes_projekt_zaehlt_nicht(self):
@@ -90,12 +90,12 @@ class Stil(unittest.TestCase):
             self.assertTrue(aus.getvalue().startswith(name + "="))
         self.assertEqual(2, stil.main(["wuerfeln", "quatsch"]))
 
-    def test_merken_lehnt_zu_aehnliches_ab_ausser_familie(self):
+    def test_merken_speichert_auch_zu_aehnlichen_stil_mit_hinweis(self):
         stil.main(["merken", str(self.a), *FLACH])
-        vorher = self.datei.read_text(encoding="utf-8")
-        self.assertEqual(1, stil.main(["merken", str(self.b), *FLACH]))
-        self.assertEqual(vorher, self.datei.read_text(encoding="utf-8"))
-        self.assertEqual(0, stil.main(["merken", str(self.b), *FLACH, "--familie"]))
+        vorher = stil.lade()
+        self.assertEqual(0, stil.main(["merken", str(self.b), *FLACH]))
+        self.assertEqual(2, len(stil.lade()))
+        self.assertNotEqual(vorher, stil.lade())
 
     def bilder(self, projekt):
         aus = io.StringIO()

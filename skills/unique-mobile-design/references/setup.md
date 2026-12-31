@@ -12,6 +12,8 @@ Biete den geführten Dialog an, wenn der Nutzer noch keine klare Richtung hat. E
 
 Stelle höchstens eine Frage pro Nachricht. Nutze die Bildtafeln nur als Orientierung, nicht als Vorlagen. Der Nutzer darf frei antworten, mehrere Optionen kombinieren oder „entscheide du“ sagen.
 
+Verfügbare Tafeln in beispiele/: grund.jpg, farbe.jpg, form.jpg, tiefe.jpg, material.jpg, schrift.jpg, dichte.jpg, anordnung.jpg und navigation.jpg.
+
 Frage in dieser Reihenfolge, aber nur soweit relevant:
 1. Welches Gefühl soll die App vermitteln?
 2. Eher hell, dunkel oder kontextabhängig?
