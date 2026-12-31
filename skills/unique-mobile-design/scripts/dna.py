@@ -15,7 +15,10 @@ import json
 import os
 import re
 import sys
+import uuid
 from pathlib import Path
+
+from stil import ACHSEN
 
 ANALYSE = ["zweck", "zielgruppe", "branche", "funktionen", "szenarien", "informationsarchitektur", "technik"]
 PFLICHT = ["plattformen", "charakter", "farben", "typografie", "abstaende", "geometrie", "icons", "navigation",
@@ -40,13 +43,16 @@ def datei(projekt):
 
 
 def lade(projekt):
-    return json.loads(datei(projekt).read_text(encoding="utf-8"))
+    daten = json.loads(datei(projekt).read_text(encoding="utf-8"))
+    if not isinstance(daten, dict):
+        raise ValueError("kein JSON-Objekt")
+    return daten
 
 
 def geruest(projekt):
     p = datei(projekt).resolve()
-    return {"projekt": p.parent.parent.name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
-            "vision": "", "stil": {}, "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
+    return {"projekt": p.parent.parent.name, "id": uuid.uuid4().hex, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
+            "vision": "", "gefuehl": "", "material": "", "stil": {}, "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "kontraste": [], "freigaben": []}
 
@@ -77,6 +83,29 @@ def _paare(farben):
             yield rolle, rolle[4:], 4.5
 
 
+OHNE_LESEFUNKTION = ("linie", "schatten", "material", "deko")
+
+
+def _ungeprueft(d):
+    """Rollen, für die weder der Name noch ein eigenes Paar eine Kontrastprüfung auslöst."""
+    eigene = {p.get(k) for p in d.get("kontraste") or [] if isinstance(p, dict) for k in ("vorn", "hinten")}
+    meldungen = []
+    for modus, farben in (d.get("farben") or {}).items():
+        gepaart = eigene | {r for paar in _paare(farben) for r in paar[:2]} | {"grund"}
+        meldungen += [f"Farbe {modus}.{r}: Kontrast ungeprüft, Paar unter kontraste angeben oder Rolle umbenennen"
+                      for r in farben if r not in gepaart and not r.startswith((*OHNE_LESEFUNKTION, "flaeche"))]
+    return meldungen
+
+
+def _stil(d):
+    stil = d.get("stil")
+    if not stil:
+        return []
+    if not isinstance(stil, dict):
+        return ["stil ist kein Objekt"]
+    return [f"stil.{a} fehlt oder ist unbekannt: {stil.get(a)}" for a, werte in ACHSEN.items() if stil.get(a) not in werte]
+
+
 def _kontraste(d):
     meldungen, eigene = [], []
     modi = d.get("farben") or {}
@@ -100,7 +129,7 @@ def pruefe(d):
     meldungen += [f"{k} fehlt" for k in PFLICHT if not d.get(k)]
     for modus, farben in (d.get("farben") or {}).items():
         meldungen += [f"Farbe {modus}.{r} ist kein Hex-Wert: {w}" for r, w in farben.items() if not ist_hex(w)]
-    return meldungen + _kontraste(d)
+    return meldungen + _stil(d) + _ungeprueft(d) + _kontraste(d)
 
 
 def _dateien(wurzel):
@@ -117,7 +146,7 @@ def _dateien(wurzel):
 
 def abweichungen(d, code):
     farben = {_sechs(w) for m in d.get("farben", {}).values() for w in m.values() if ist_hex(w)}
-    skala = {float(x) for x in d.get("abstaende", [])} | {0.0, 1.0, 2.0}
+    skala = {float(m.group()) for x in d.get("abstaende", []) if (m := re.match(r"\d+(\.\d+)?", str(x)))} | {0.0, 1.0, 2.0}
     funde = []
     for f in _dateien(code):
         for nr, zeile in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
@@ -137,20 +166,30 @@ def _name(name):
     return re.sub(r"[^\w-]+", "-", str(name).strip()).strip("-")
 
 
+def _bewegungen(d):
+    """Nur Animationen mit Dauer; ohne Namen durchnummeriert."""
+    return [(a.get("name") or f"animation-{i}", a["dauer_ms"]) for i, a in enumerate(d.get("animationen", []), 1)
+            if isinstance(a, dict) and "dauer_ms" in a]
+
+
+def _px(wert):
+    return wert if str(wert).endswith("px") else f"{wert}px"
+
+
 def _tokens(d):
     t = {"farbe": {m: {r: {"$type": "color", "$value": w} for r, w in f.items()} for m, f in d.get("farben", {}).items()},
-         "abstand": {str(i): {"$type": "dimension", "$value": f"{w}px"} for i, w in enumerate(d.get("abstaende", []), 1)},
-         "radius": {n: {"$type": "dimension", "$value": f"{w}px"} for n, w in d.get("radien", {}).items()},
-         "dauer": {a["name"]: {"$type": "duration", "$value": f"{a['dauer_ms']}ms"} for a in d.get("animationen", []) if "dauer_ms" in a}}
+         "abstand": {str(i): {"$type": "dimension", "$value": _px(w)} for i, w in enumerate(d.get("abstaende", []), 1)},
+         "radius": {n: {"$type": "dimension", "$value": _px(w)} for n, w in d.get("radien", {}).items()},
+         "dauer": {n: {"$type": "duration", "$value": f"{ms}ms"} for n, ms in _bewegungen(d)}}
     return t
 
 
 def _css(d):
     def farben(m, einzug="  "):
         return "".join(f"{einzug}--farbe-{_name(r)}: {w};\n" for r, w in d.get("farben", {}).get(m, {}).items())
-    rest = "".join(f"  --abstand-{i}: {w}px;\n" for i, w in enumerate(d.get("abstaende", []), 1))
-    rest += "".join(f"  --radius-{_name(n)}: {w}px;\n" for n, w in d.get("radien", {}).items())
-    rest += "".join(f"  --dauer-{_name(a['name'])}: {a['dauer_ms']}ms;\n" for a in d.get("animationen", []) if "dauer_ms" in a)
+    rest = "".join(f"  --abstand-{i}: {_px(w)};\n" for i, w in enumerate(d.get("abstaende", []), 1))
+    rest += "".join(f"  --radius-{_name(n)}: {_px(w)};\n" for n, w in d.get("radien", {}).items())
+    rest += "".join(f"  --dauer-{_name(n)}: {ms}ms;\n" for n, ms in _bewegungen(d))
     return f":root {{\n{farben('hell')}{rest}}}\n@media (prefers-color-scheme: dark) {{\n  :root {{\n{farben('dunkel', '    ')}  }}\n}}\n"
 
 
@@ -173,7 +212,7 @@ def export(projekt):
     ziel.mkdir(parents=True, exist_ok=True)
     kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
     inhalte = {
-        "design-dna.md": kopf + _abschnitte(d, ["vision", "stil", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
+        "design-dna.md": kopf + _abschnitte(d, ["vision", "gefuehl", "material", "stil", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",
         "tokens.json": json.dumps(_tokens(d), ensure_ascii=False, indent=2) + "\n",
         "tokens.css": _css(d),
@@ -207,6 +246,11 @@ def main(argv):
         datei(projekt).rename(nach)
         print(nach)
         return 0
+    try:
+        lade(projekt)
+    except ValueError as e:
+        print(f"Design DNA unlesbar ({datei(projekt)}): {e}", file=sys.stderr)
+        return 2
     if befehl == "export":
         print(export(projekt))
         return 0

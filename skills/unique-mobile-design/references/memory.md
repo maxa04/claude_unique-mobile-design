@@ -8,9 +8,9 @@ Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DN
 - Widerspricht ein Wunsch der DNA: den Widerspruch nennen und fragen, ob die DNA geändert werden soll. Nach Zustimmung DNA und Designsystem zusammen aktualisieren.
 
 ## Felder
-`projekt, modus, stil{…}, vision, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], kontraste[{vorn,hinten,min}], freigaben[{datum,zitat}]`
+`projekt, id, modus, stil{…}, vision, gefuehl, material, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], kontraste[{vorn,hinten,min}], freigaben[{datum,zitat}]`
 
-Farbrollen so benennen, dass die Kontrastprüfung sie erkennt: `grund`, `flaeche…` (Hintergründe), `text…`, `fehler…` (4,5:1), `akzent…` (3:1), `auf_<rolle>` für Schrift auf einer Farbe (z. B. `auf_akzent`). Weitere Paare, auch für Zustände und Komponenten, unter `kontraste`.
+Farbrollen so benennen, dass die Kontrastprüfung sie erkennt: `grund`, `flaeche…` (Hintergründe), `text…`, `fehler…` (4,5:1), `akzent…` (3:1), `auf_<rolle>` für Schrift auf einer Farbe (z. B. `auf_akzent`). Weitere Paare, auch für Zustände und Komponenten, unter `kontraste`. Farben ohne Lesefunktion heißen `linie…`, `schatten…`, `material…` oder `deko…`; jede andere Rolle ohne Paar meldet die Prüfung. Die `id` nicht ändern, sie ordnet den Stil-Abdruck zu.
 
 ## Export
 `dna.py export <projekt>` schreibt nach `.design/export/`: `design-dna.md`, `design-dna.json`, `tokens.json` (Design-Token-Format), `tokens.css`, `komponenten.md`, `animationen.md`.

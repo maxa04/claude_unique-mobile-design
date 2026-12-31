@@ -4,37 +4,59 @@ Arbeite wie ein interdisziplinäres Designteam: erst eine Haltung, dann Screens.
 
 ## 1. Kreative Vision (vor dem ersten Bild)
 - Charakter des Produkts und eine Leitidee in einem Satz, aus Zweck und Zielgruppe hergeleitet.
+- Gefühl: ein Wort, das man beim Öffnen spüren soll (z. B. beruhigt, stark, neugierig, umsorgt), und woran man es im Bild sieht.
 - Gegenstand und Bildwelt: Nenne das eine Ding, um das sich die App dreht (z. B. Strecke, Wohnung, Wasser), und entscheide, ob es im Bild erscheint: als Foto, Illustration, Linienzeichnung, Karte, Datenform oder bewusst gar nicht. „Gar nicht“ ist gleichwertig. Zeige nur Material, das die fertige App wirklich hat (Nutzerfotos, echte Kartendaten, selbst gezeichnete Vektoren); nichts aus fremden Quellen ohne geklärte Lizenz, keine Platzhalterfotos als Versprechen. Das Motiv trägt Information oder Orientierung, sonst entfällt es.
-- Pflichtzeile in jedem Vorschlag (`VORSCHLAG.md` und Antwort): `Bildwelt: <Gegenstand>, <Form oder gar nicht>, weil <Grund>`.
+- Pflichtzeilen in jedem Vorschlag (`VORSCHLAG.md` und Antwort): `Bildwelt: <Gegenstand>, <Form oder gar nicht>, weil <Grund>` und `Material und Licht: <Material>, <Licht>, weil <Grund>` (Abschnitt 5).
 - Mindestens drei Richtungen kurz gegeneinander prüfen, davon eine ungewöhnliche. Verworfene mit einem Satz Grund. Das ist die gedankliche Prüfung; bebildert wird die Empfehlung. Mehrere Richtungen als Bilder nur im Modus `creative` oder beim Vergleich.
 - Farben, Typografie, Formen, Layout und Interaktion als ein System: je ein Satz, wie es aus der Leitidee folgt.
 - Oberfläche nach `stil.md` je Achse entscheiden und gegen frühere Projekte prüfen.
-- Entscheiden. „Modern“ ist kein Grund. Die Vision steht in der DNA unter `vision` und gilt für alle Screens.
+- Entscheiden. „Modern“ ist kein Grund. Die Vision steht in der DNA unter `vision`, dazu `gefuehl` und `material`, und gilt für alle Screens.
 
 ## 2. Layout
 Wähle nach Inhalt und Aufgabe, z. B. asymmetrisch, editorial, modular, räumlich, organisch, geometrisch, typografisch geführt, dynamische Informationsstruktur, eigene Navigation. Klassisch, wenn es wirklich die beste Lösung ist; experimentell nie auf Kosten der Bedienbarkeit.
 
 ## 3. Visuelle Qualität (je Screen ausarbeiten)
 **Blickfang:** Jede Hauptansicht hat genau ein Element, das den ersten Blick bekommt, aus dem Zweck der App und möglichst aus ihren echten Daten (eigene Datenform, Gegenstand, Zahl, Fläche). Alles andere ordnet sich in Größe und Farbe unter. Formulare und Einstellungen brauchen keinen.
-**Briefmarken-Test** vor dem Zeigen: Bild der Hauptansicht auf 120 px Breite verkleinern und ansehen. Ist der Blickfang noch zu erkennen, und ahnt man, worum es in der App geht? Bei Überarbeitungen auch neben „Vorher“: Wirkt es wie ein anderer Entwurf oder nur umgefärbt? Sonst Komposition ändern, nicht Details. Ergebnis im Vorschlag nennen.
+**Motiv und Daten verbinden:** Erscheint der Gegenstand im Bild, trägt er möglichst selbst die wichtigste Angabe (z. B. steht das Fahrzeug in seiner Reichweitenanzeige), statt als Schmuck darüber zu stehen.
+**Briefmarken-Test** vor dem Zeigen: Hauptansicht auf 120 px Breite verkleinern und als `design-vorschlag/briefmarke.png` speichern. Beurteilt wird sie vom `design-critic`, bevor er etwas anderes gelesen hat: Was für eine App ist das, was ist der Blickfang? Erkennt er es nicht, Komposition ändern, nicht Details. Beim Redesign zusätzlich neben „Vorher“: anderer Entwurf oder nur umgefärbt? Beim Verbessern und Weiterentwickeln soll die Identität dagegen erkennbar bleiben. Ergebnis im Vorschlag nennen.
 
 Schriftkombination und Stufen · Proportionen und Abstände · Balance und Komposition · Informationshierarchie · Farbklang, Kontrast, Lesbarkeit · Tiefe · Details (Ausrichtung, optische Korrekturen, Zahlen, Umbrüche) · Konsistenz aller Elemente. Jeder Screen wirkt wie ein fertiges Produkt: realistische Daten, alle Zustände.
 
 ## 4. Komponenten
 Nur die benötigten gestalten, aber projektspezifisch: Buttons, Formulare, Navigation, Tabellen, Datenvisualisierung, Dialoge, Overlays, Container, Listen, Filter, Tabs, Laden, Leer, Fehler, interaktive Elemente. Gemeinsame Formensprache; je Komponente Zustände (ruhig, gedrückt, Fokus, deaktiviert, Fehler). Systemkomponenten behalten ihr Verhalten und bekommen die Identität über Tokens.
 
-## 5. Effekte
-Tiefe, Transparenz, Übergänge und Bewegung sind erlaubt. Jeder Effekt nennt seinen Zweck, sonst entfällt er. Performance, Barrierefreiheit und reduzierte Bewegung gehen vor; keine dauerhaft ablenkende Bewegung.
+## 5. Material und Licht
+Entscheide vor dem ersten Bild, woraus die Oberfläche gemacht ist. Das gibt ihr Tiefe und Wert, ohne beliebig zu werden.
+- **Material:** aus Gegenstand und Nutzungssituation der App, Ausgangspunkt ist der Wurf (`stil.md`). Auch „reine Farbfläche“ oder „Papier“ ist ein Material. Keine feste Zuordnung von Branche zu Material.
+- **Licht:** eine Richtung und Stimmung für alle Ansichten. Glanz, Schatten, Lichtkanten und Verläufe folgen ihr. Bei flachem Material übernehmen Farbklang, Schrift und Komposition diese Rolle und müssen entsprechend mehr leisten.
+- **Verteilung:** Das Material sitzt am Blickfang am stärksten und kehrt leiser wieder (Bedienelemente, Hintergrund, Unterseiten). Text steht auf ruhigem Grund; Kontrast an der ungünstigsten Stelle prüfen.
+- **Akzent:** eine führende Akzentfarbe, möglichst aus dem Motiv oder Material. Zustandsfarben (Fehler, Warnung) kommen dazu.
+
+**Motiv mit Qualität:** Ein gezeigter Gegenstand bekommt Volumen, Licht, Schatten und Details in passender Auflösung. Eine einfache flache Zeichnung zählt nur, wenn die ganze App in diesem Stil gezeichnet ist. Wege, je nach Projekt:
+1. Bild des Nutzers (z. B. Foto seines eigenen Gegenstands), wenn die App so etwas hat. Freisteller, Ausschnitt und Fallback ohne Bild mitgestalten.
+2. Selbst gerendertes 3D-Objekt: z. B. three.js in einem temporären Ordner, im Browser als PNG mit transparentem Grund aufnehmen. Fremde Modelle nur mit geklärter Lizenz.
+3. Ausgearbeitete Vektorzeichnung mit mehreren Lichtstufen, Schatten und Spiegelung.
+Ergebnis groß ansehen. Wirkt es unbeholfen, einen anderen Weg oder engeren Ausschnitt wählen, oder ohne Gegenstand über Datenform und Material gestalten. Ein schwaches Motiv ist schlechter als keines. Keine fremden Marken, Logos oder erkennbaren Produktdesigns.
+
+**Effekte und Bewegung** gehören zum Material oder erklären etwas, sonst entfallen sie. In der Zielplattform umsetzbar planen (Bild, Shader, Verlauf). Performance, Barrierefreiheit und reduzierte Bewegung gehen vor; keine dauerhaft ablenkende Bewegung.
 
 ## 6. Iteration
-1. Konzept · 2. erste Umsetzung als Vorschau · 3. Kritik (`design-critic`) · 4. Schwachstellen · 5. Layout, Typografie, Farben, Komponenten verbessern · 6. Konsistenz aller Screens · 7. Quality Gate.
-Höchstens zwei Verbesserungsrunden; danach offene Punkte benennen. Vor der Freigabe wird nur der Vorschlag verbessert, nach der Freigabe nur innerhalb des Freigegebenen; Änderungen an der Richtung brauchen neue Bilder und neue Zustimmung.
+1. Konzept · 2. erste Vorschau · 3. Feinschliff · 4. Quality Gate, erste Stufe, durch `design-critic` · 5. Schwachstellen beheben, Layout vor Details · 6. zeigen.
+
+**Feinschliff** für jede Ansicht, die gezeigt wird, auch Unterseiten, Listen und Formulare: Trägt sie Material, Licht und Formensprache der Hauptansicht? Ist ihre wichtigste Angabe gestaltet statt nur aufgelistet? Stimmen Kanten, Abstände, Zahlen, Umbrüche und Zustände? Eine Unterseite, die auch in einer anderen App stehen könnte, ist nicht fertig.
+
+Höchstens zwei Verbesserungsrunden; danach offene Punkte benennen. Lautete das Urteil „nicht bestanden“, bewertet der Agent nach der Überarbeitung noch einmal. Vor der Freigabe wird nur der Vorschlag verbessert, nach der Freigabe nur innerhalb des Freigegebenen; Änderungen an der Richtung brauchen neue Bilder und neue Zustimmung.
 
 ## 7. Quality Gate
-Jede Frage mit Ja und Beleg beantworten, sonst beheben: Eigenständige Identität? Passt zur Zielgruppe? Hierarchie klar? Alle Komponenten ausgearbeitet? Alle Screens konsistent? Alle relevanten Größen? Interaktionen nachvollziehbar? Animationen sinnvoll? Barrierearm? Keine erkennbaren generischen KI-Muster?
-Funktionierender Code allein heißt nicht fertig. Ungeprüftes als ungeprüft nennen.
+1. Eigenständige Identität? 2. Passt zu Zweck, Zielgruppe und Gefühl? 3. Hierarchie klar, Blickfang erkennbar? 4. Alle Komponenten ausgearbeitet? 5. Alle Screens konsistent und gleich gut? 6. Alle relevanten Größen? 7. Interaktionen nachvollziehbar, Funktionen vollständig? 8. Animationen sinnvoll und flüssig? 9. Barrierearm? 10. Frei von generischen KI-Mustern und den drei Standards aus `stil.md`?
 
-**Pflicht vor jeder Fertigmeldung**, auch ohne Nachfrage, nach der Nachbau-Prüfung. Am gebauten Stand prüfen, mindestens: Schrift 200 %, schmalste Breite, Querformat, Tastaturfokus, kritische Zustände (Fehler, Minus, leer) und jede in der DNA zugesagte Animation. Der Abschlussbericht enthält die Tabelle `Punkt | Ja, Teilweise, Nein | geprüft | nicht geprüft` mit allen zehn Fragen. Steht irgendwo „Nein“, heißt der Bericht nicht „fertig“, sondern nennt das zuerst.
+Antwort je Frage: Ja, Teilweise oder Nein, mit Beleg. „Teilweise“ zählt wie „Nein“, bis es behoben ist oder der Nutzer es angenommen hat. Ungeprüftes als ungeprüft nennen.
+
+**Erste Stufe, vor dem Zeigen der Bilder:** Fragen 1, 2, 3, 5 und 10 an den Konzeptbildern. Bleibt nach den Verbesserungsrunden etwas offen, wird es beim Zeigen zuerst genannt.
+
+**Zweite Stufe, vor jeder Fertigmeldung**, auch ohne Nachfrage, nach der Nachbau-Prüfung: alle zehn Fragen am gebauten Stand, mindestens mit Schrift 200 %, schmalster Breite, Querformat, Tastaturfokus, kritischen Zuständen (Fehler, Minus, leer) und jeder in der DNA zugesagten Animation. Der Abschlussbericht enthält die Tabelle `Punkt | Ja, Teilweise, Nein | geprüft | nicht geprüft`. Steht irgendwo „Nein“ oder ein nicht angenommenes „Teilweise“, heißt der Bericht nicht „fertig“, sondern nennt das zuerst. Funktionierender Code allein heißt nicht fertig.
+
+Wird nur ein Konzept verlangt (`design-preview`), endet die Arbeit nach der ersten Stufe.
 
 ## 8. Nachbau-Prüfung (nach dem Implementieren, vor „fertig“)
 Die gebaute App gegen die freigegebenen Konzeptbilder halten.

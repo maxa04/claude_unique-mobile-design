@@ -47,9 +47,10 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 
 - **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
-- **Nicht zweimal dasselbe:** Jeder Entwurf startet mit einem Zufallswurf, und ein neues Projekt soll sich von deinen früheren unterscheiden.
+- **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
+- **Nicht zweimal dasselbe:** Jeder Entwurf startet mit einem Zufallswurf und wird mit den Bildern deiner früheren Projekte verglichen.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
-- **Kritischer Zweitblick:** Ein eigener Prüfer-Agent kann den Entwurf bewerten, ohne ihn selbst gemacht zu haben.
+- **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
 - **Neu oder Redesign:** Bestehende Apps werden neu gedacht, ohne Funktionen zu verlieren.
 - **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
 - **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
@@ -118,7 +119,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.6.0-355cff
+[version-shield]: https://img.shields.io/badge/version-5.7.0-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

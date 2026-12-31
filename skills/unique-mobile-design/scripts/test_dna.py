@@ -153,7 +153,6 @@ class Kontraste(Basis):
 
     def test_eigene_paare(self):
         hell = {**self.GUT, "licht": "#ffcb3d", "hinweis": "#ffffff"}
-        self.assertEqual([], self.pruefe(hell))
         m = self.pruefe(hell, kontraste=[{"vorn": "hinweis", "hinten": "licht", "min": 4.5}])
         self.assertEqual(1, len(m), m)
         self.assertIn("hinweis auf licht", m[0])
@@ -164,6 +163,40 @@ class Kontraste(Basis):
 
     def test_gute_palette_bleibt_ohne_befund(self):
         self.assertEqual([], self.pruefe({**self.GUT, "flaeche": "#f4f4f4", "auf_akzent": "#ffffff", "fehler": "#b3261e"}))
+
+    def test_unbekannte_rolle_wird_gemeldet(self):
+        m = self.pruefe({**self.GUT, "marker": "#ffcb3d", "linie": "#dddddd", "deko_glanz": "#eeeeee"})
+        self.assertEqual(1, len(m), m)
+        self.assertIn("marker", m[0])
+        self.assertEqual([], self.pruefe({**self.GUT, "marker": "#ffcb3d", "auf_marker": "#111111"}))
+
+
+class Robust(Basis):
+    def test_kaputtes_json_ist_meldung_kein_absturz(self):
+        (self.p / ".design").mkdir()
+        for inhalt in ("{kaputt", "[]"):
+            (self.p / ".design" / "dna.json").write_text(inhalt)
+            for befehl in ("pruefen", "export"):
+                self.assertEqual(2, dna.main([befehl, str(self.p)]))
+
+    def test_export_ohne_animationsname(self):
+        self.schreibe({**BEISPIEL, "animationen": [{"dauer_ms": 200}, "sanft"]})
+        self.assertEqual(0, dna.main(["export", str(self.p)]))
+
+    def test_abgleich_mit_px_in_der_skala(self):
+        (self.p / "a.css").write_text("a{margin:16px 13px}")
+        funde = dna.abweichungen({**BEISPIEL, "abstaende": ["16px", "viel"]}, self.p / "a.css")
+        self.assertEqual(1, len(funde), funde)
+        self.assertIn("13", funde[0])
+
+    def test_stilwerte_werden_geprueft(self):
+        m = dna.pruefe({**BEISPIEL, "stil": {"form": "zackig"}})
+        self.assertTrue(any("stil.form" in x for x in m), m)
+        self.assertTrue(any("stil.grund" in x for x in m), m)
+
+    def test_init_vergibt_id(self):
+        dna.main(["init", str(self.p)])
+        self.assertTrue(dna.lade(self.p)["id"])
 
 
 if __name__ == "__main__":
