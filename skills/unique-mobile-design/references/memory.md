@@ -8,7 +8,9 @@ Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DN
 - Widerspricht ein Wunsch der DNA: den Widerspruch nennen und fragen, ob die DNA geändert werden soll. Nach Zustimmung DNA und Designsystem zusammen aktualisieren.
 
 ## Felder
-`projekt, modus, vision, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], freigaben[{datum,zitat}]`
+`projekt, modus, vision, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], kontraste[{vorn,hinten,min}], freigaben[{datum,zitat}]`
+
+Farbrollen so benennen, dass die Kontrastprüfung sie erkennt: `grund`, `flaeche…` (Hintergründe), `text…`, `fehler…` (4,5:1), `akzent…` (3:1), `auf_<rolle>` für Schrift auf einer Farbe (z. B. `auf_akzent`). Weitere Paare, auch für Zustände und Komponenten, unter `kontraste`.
 
 ## Export
 `dna.py export <projekt>` schreibt nach `.design/export/`: `design-dna.md`, `design-dna.json`, `tokens.json` (Design-Token-Format), `tokens.css`, `komponenten.md`, `animationen.md`.

@@ -5,7 +5,8 @@
 2. Eine kreative Vision festlegen und mehrere Richtungen prüfen.
 3. Konzeptbilder zeigen. Gebaut wird erst nach deiner Zustimmung.
 4. Umsetzen, kritisch bewerten, in höchstens zwei Runden verbessern.
-5. Vor dem Abschluss das Quality Gate durchlaufen.
+5. Screenshots der gebauten App gegen die Konzeptbilder halten und Abweichungen beheben.
+6. Vor dem Abschluss das Quality Gate durchlaufen.
 
 ## Prioritäten
 | Bereich | Gewicht |

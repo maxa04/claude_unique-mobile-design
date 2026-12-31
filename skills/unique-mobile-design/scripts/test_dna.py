@@ -135,5 +135,36 @@ class Befunde(Basis):
         self.assertTrue((archiv / "dna-3.json").is_file())
 
 
+class Kontraste(Basis):
+    def pruefe(self, hell, **mehr):
+        return dna.pruefe({**BEISPIEL, "farben": {"hell": hell}, **mehr})
+
+    GUT = {"grund": "#ffffff", "text": "#111111", "akzent": "#0b5cad"}
+
+    def test_textrollen_auch_auf_flaechen(self):
+        m = self.pruefe({**self.GUT, "flaeche": "#222222", "text2": "#bbbbbb"})
+        self.assertTrue(any("text auf flaeche" in x for x in m), m)
+        self.assertTrue(any("text2 auf grund" in x for x in m), m)
+
+    def test_auf_rolle_und_fehlerfarbe(self):
+        m = self.pruefe({**self.GUT, "auf_akzent": "#1a6dbe", "fehler": "#ff8080"})
+        self.assertTrue(any("auf_akzent auf akzent" in x for x in m), m)
+        self.assertTrue(any("fehler auf grund" in x and "4.5" in x for x in m), m)
+
+    def test_eigene_paare(self):
+        hell = {**self.GUT, "licht": "#ffcb3d", "hinweis": "#ffffff"}
+        self.assertEqual([], self.pruefe(hell))
+        m = self.pruefe(hell, kontraste=[{"vorn": "hinweis", "hinten": "licht", "min": 4.5}])
+        self.assertEqual(1, len(m), m)
+        self.assertIn("hinweis auf licht", m[0])
+
+    def test_fehlerhafte_paare_sind_befunde(self):
+        m = self.pruefe(self.GUT, kontraste=[{"vorn": "gibtsnicht", "hinten": "grund"}, "unsinn"])
+        self.assertEqual(2, len(m), m)
+
+    def test_gute_palette_bleibt_ohne_befund(self):
+        self.assertEqual([], self.pruefe({**self.GUT, "flaeche": "#f4f4f4", "auf_akzent": "#ffffff", "fehler": "#b3261e"}))
+
+
 if __name__ == "__main__":
     unittest.main()

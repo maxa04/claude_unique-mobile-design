@@ -48,7 +48,7 @@ def geruest(projekt):
     return {"projekt": p.parent.parent.name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
             "vision": "", "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
-            "interaktionen": [], "freigaben": []}
+            "interaktionen": [], "kontraste": [], "freigaben": []}
 
 
 def _sechs(h):
@@ -66,17 +66,41 @@ def kontrast(a, b):
     return (hell + 0.05) / (dunkel + 0.05)
 
 
+def _paare(farben):
+    """Aus den Rollennamen: text*/fehler*/akzent* auf grund und flaeche*, auf_<rolle> auf <rolle>."""
+    hinter = [r for r in farben if r == "grund" or r.startswith("flaeche")]
+    for rolle in farben:
+        minimum = 4.5 if rolle.startswith(("text", "fehler")) else 3.0 if rolle.startswith("akzent") else None
+        if minimum:
+            yield from ((rolle, h, minimum) for h in hinter)
+        if rolle.startswith("auf_") and rolle[4:] in farben:
+            yield rolle, rolle[4:], 4.5
+
+
+def _kontraste(d):
+    meldungen, eigene = [], []
+    modi = d.get("farben") or {}
+    for p in d.get("kontraste") or []:
+        ok = isinstance(p, dict) and isinstance(p.get("min", 4.5), (int, float))
+        if ok and any(p.get("vorn") in f and p.get("hinten") in f for f in modi.values()):
+            eigene.append((p["vorn"], p["hinten"], p.get("min", 4.5)))
+        else:
+            meldungen.append(f"kontraste: Paar nicht prüfbar: {p}")
+    for modus, farben in modi.items():
+        for vorn, hinten, minimum in [*_paare(farben), *eigene]:
+            if ist_hex(farben.get(vorn)) and ist_hex(farben.get(hinten)):
+                k = kontrast(farben[vorn], farben[hinten])
+                if k < minimum:
+                    meldungen.append(f"Kontrast {modus}: {vorn} auf {hinten} {k:.2f}:1, nötig {minimum}:1")
+    return meldungen
+
+
 def pruefe(d):
     meldungen = [f"analyse.{k} fehlt" for k in ANALYSE if not d.get("analyse", {}).get(k)]
     meldungen += [f"{k} fehlt" for k in PFLICHT if not d.get(k)]
     for modus, farben in (d.get("farben") or {}).items():
         meldungen += [f"Farbe {modus}.{r} ist kein Hex-Wert: {w}" for r, w in farben.items() if not ist_hex(w)]
-        for rolle, minimum in (("text", 4.5), ("akzent", 3.0)):
-            if ist_hex(farben.get("grund")) and ist_hex(farben.get(rolle)):
-                k = kontrast(farben[rolle], farben["grund"])
-                if k < minimum:
-                    meldungen.append(f"Kontrast {modus}: {rolle} auf grund {k:.2f}:1, nötig {minimum}:1")
-    return meldungen
+    return meldungen + _kontraste(d)
 
 
 def _dateien(wurzel):
@@ -149,7 +173,7 @@ def export(projekt):
     ziel.mkdir(parents=True, exist_ok=True)
     kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
     inhalte = {
-        "design-dna.md": kopf + _abschnitte(d, ["vision", "analyse", *PFLICHT, "radien", "referenzen", "freigaben"]),
+        "design-dna.md": kopf + _abschnitte(d, ["vision", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",
         "tokens.json": json.dumps(_tokens(d), ensure_ascii=False, indent=2) + "\n",
         "tokens.css": _css(d),

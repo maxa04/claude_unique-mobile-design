@@ -28,3 +28,11 @@ Höchstens zwei Verbesserungsrunden; danach offene Punkte benennen. Vor der Frei
 ## 7. Quality Gate
 Jede Frage mit Ja und Beleg beantworten, sonst beheben: Eigenständige Identität? Passt zur Zielgruppe? Hierarchie klar? Alle Komponenten ausgearbeitet? Alle Screens konsistent? Alle relevanten Größen? Interaktionen nachvollziehbar? Animationen sinnvoll? Barrierearm? Keine erkennbaren generischen KI-Muster?
 Funktionierender Code allein heißt nicht fertig. Ungeprüftes als ungeprüft nennen.
+
+## 8. Nachbau-Prüfung (nach dem Implementieren, vor „fertig“)
+Die gebaute App gegen die freigegebenen Konzeptbilder halten.
+1. Screenshots der laufenden App: gleiche Ansichten, Größe, Daten und Zustände wie im Konzept (Web: Browser; Android: Emulator oder Gerät mit `adb exec-out screencap -p`; iOS: Simulator mit `xcrun simctl io booted screenshot`). Ablage in `design-vorschlag/nachbau/`.
+2. Ist kein Screenshot möglich, das sagen und den Nutzer darum bitten. Code lesen ersetzt das Bild nicht.
+3. Je Ansicht Konzept und App nebeneinander ansehen: Aufbau, Schrift (wirklich eingebunden, keine Ersatzschrift), Farben, Abstände, Formen und Icons, Zustände, Umbrüche.
+4. Abweichungen mit Stelle auflisten und beheben, höchstens zwei Runden, je mit neuen Screenshots.
+5. Übrige Abweichungen mit Grund nennen. Nicht angesehene Ansichten als ungeprüft nennen.
