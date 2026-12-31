@@ -20,7 +20,7 @@
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
 </div>
 
-> Ein eigenes Design für jede App, als Bild gezeigt, bevor eine Zeile Code entsteht.
+> Ein eigenes Design für jede App, als Bild gezeigt, bevor an deiner App etwas geändert wird.
 
 ---
 
@@ -49,10 +49,10 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 - **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
 - **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
-- **Nicht zweimal dasselbe:** Jeder Entwurf startet mit einem Zufallswurf und wird mit den Bildern deiner früheren Projekte verglichen.
+- **Weniger Wiederholung:** Jeder Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
 - **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
-- **Neu oder Redesign:** Bestehende Apps werden neu gedacht, ohne Funktionen zu verlieren.
+- **Neu oder Redesign:** Bei bestehenden Apps werden die Funktionen erfasst und im neuen Entwurf wieder zugeordnet.
 - **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
 - **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
 
@@ -71,6 +71,10 @@ Für eine einzelne Farbe oder einen Abstand ist es zu viel. Es ersetzt auch kein
 
 ## Install
 
+Wähle danach, wo deine Sitzung läuft. Lokale Installation und Cloud sind getrennt: Was du auf deinem Rechner installierst, steht in Cloud-Sitzungen nicht zur Verfügung.
+
+### Terminal und lokale Sitzungen der Desktop-App
+
 In Claude Code:
 
 ```text
@@ -81,9 +85,34 @@ In Claude Code:
 /plugin install unique-mobile-design@unique-mobile-design-local
 ```
 
-Die Installation gilt für das Terminal und für lokale Sitzungen der Desktop-App. Cloud-Sitzungen, Chat und Cowork laden sie nicht; dort fügst du das Repository unter [claude.ai/customize/plugins](https://claude.ai/customize/plugins) hinzu. Zeigt die App die Befehle nicht an, starte sie neu.
+Zeigt die App die Befehle nicht an, starte sie neu.
 
-Voraussetzungen: Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
+Aktualisieren, danach eine neue Sitzung starten:
+
+```bash
+claude plugin marketplace update unique-mobile-design-local
+```
+
+```bash
+claude plugin update unique-mobile-design@unique-mobile-design-local
+```
+
+### Cloud-Umgebung (Claude Desktop und claude.ai/code)
+
+Das Plugin wird deinem claude.ai-Konto hinzugefügt:
+
+1. Öffne [claude.ai/customize/plugins](https://claude.ai/customize/plugins), oder in der Desktop-App **Customize → Plugins** beziehungsweise **Plugins** in der Seitenleiste.
+2. Wähle **Add → Add marketplace** und gib `maxa04/claude_unique-mobile-design` ein.
+3. Füge aus diesem Marketplace das Plugin **unique-mobile-design** hinzu.
+4. Starte eine neue Cloud-Sitzung.
+
+Aktualisieren: auf derselben Seite beim Marketplace **Check for updates** wählen oder **Sync automatically** einschalten, dann eine neue Sitzung starten.
+
+Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Sitzungen nicht, um den Marketplace hinzuzufügen. Stand der Angaben: [Claude-Code-Dokumentation zu Plugins](https://code.claude.com/docs/en/plugins/install).
+
+### Voraussetzungen
+
+Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
 ## Beispiel
 
@@ -103,7 +132,7 @@ Auch bestehende Apps lassen sich neu gestalten, hier eine Familien-Haushalts-App
 
 Der Hauptskill `/unique-mobile-design:unique-mobile-design` nimmt auch freien Text an. Daneben gibt es 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
 
-→ [Alle Befehle, Modi und das Guided Setup](docs/befehle.md)
+→ [Alle Befehle, Modi und das geführte Setup](docs/befehle.md)
 
 Ablauf, Prioritäten, Design Memory und die technischen Grenzen sind gesondert beschrieben.
 

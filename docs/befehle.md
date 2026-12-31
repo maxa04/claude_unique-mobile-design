@@ -40,6 +40,6 @@ Jeder Befehl lässt sich einzeln verwenden, alle lesen dieselbe Design DNA des P
 
 Den Modus nennst du im Befehl, zum Beispiel `/unique-mobile-design:design-create Startseite modus: experimental`.
 
-## Guided Setup
+## Geführtes Setup
 
 `/unique-mobile-design:design-setup` fragt Schritt für Schritt nach deinem Geschmack, eine Frage pro Nachricht, meist mit einer Bildtafel (Grund, Farbe, Formen, Tiefe, Material, Schrift, Dichte, Aufbau, Navigation). Antworte mit Nummer oder Name, mit „entscheide du“ oder beende die Fragen mit „fertig“. Gewähltes gilt, alles andere entscheidet das Plugin.
