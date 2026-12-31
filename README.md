@@ -46,7 +46,7 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 - **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
 - **Passende Motivsuche:** Für den Gegenstand deiner App wird gesucht, was es dafür gibt: deine Fotos, selbst Gerendertes, frei lizenzierte Sammlungen oder Schnittstellen. Lizenz, Kosten und Datenübertragung werden vorher geprüft, ohne dein Ja wird nichts Kostenpflichtiges oder Datensendendes eingebaut.
 - **Ausbauideen:** Jeder Vorschlag endet mit drei Ideen, wie du die App erweitern oder persönlicher machen kannst, mit Aufwand und Haken. Gebaut wird nur, was du auswählst.
-- **Weniger Wiederholung:** Jeder Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
+- **Weniger Wiederholung:** Jeder neue Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
 - **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
 - **Neu oder Redesign:** Bei bestehenden Apps werden die Funktionen erfasst und im neuen Entwurf wieder zugeordnet.
@@ -97,7 +97,7 @@ Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Si
 
 ### Voraussetzungen
 
-Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
+Claude Code, für Design Memory, Zufallswurf, Stilvergleich und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
 ## Aktualisieren
 
@@ -163,7 +163,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.9.1-355cff
+[version-shield]: https://img.shields.io/badge/version-5.9.2-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

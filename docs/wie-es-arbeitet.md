@@ -38,7 +38,7 @@ Jeder neue Entwurf beginnt mit einem Wurf: drei Stilwerte, ein Material und ein 
 ## Technische Einschränkungen
 - Befehle tragen den Namen des Plugins (`/unique-mobile-design:…`).
 - Außerhalb des Projekts werden nur der Stil-Abdruck und das kleine Startbild gespeichert.
-- Claude erzeugt keine Fotos. Motive sind deine eigenen Bilder, gerenderte 3D-Objekte oder Zeichnungen.
+- Claude erzeugt keine Fotos. Motive sind deine eigenen Bilder, selbst Gerendertes oder Gezeichnetes oder frei lizenzierte Quellen, deren Lizenz vorher nachgelesen wurde.
 - Die Freigabe vor dem Bauen ist eine Anweisung an Claude, keine technische Schreibsperre.
 - Konzeptbilder brauchen einen Browser oder ein Bildwerkzeug, sonst gibt es eine HTML-Vorschau.
 - `dna.py` braucht Python 3. Seine Prüfungen sind Textsuchen und Rechenregeln und ersetzen das Ansehen nicht.

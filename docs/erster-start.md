@@ -22,7 +22,7 @@ Wünsche kannst du direkt anhängen, zum Beispiel:
 ```
 
 ## 3. Was dann passiert
-1. **Rückfrage, falls nötig.** Schreiben deine Projektdokumente das alte Aussehen fest, nennt Claude die Stellen und fragt, ob sie weiter gelten. Antworte mit dem angebotenen Buchstaben. Die Buchstaben bedeuten nicht in jedem Lauf dasselbe, lies sie kurz.
+1. **Rückfrage, falls nötig.** Schreiben deine Projektdokumente das alte Aussehen fest, nennt Claude die Stellen und fragt, ob sie weiter gelten. Antworte kurz, ob sie weiter gelten.
 2. **Entwurf.** Claude würfelt einen Startpunkt, entwirft, lässt den Entwurf von einem Prüfer-Agenten bewerten und überarbeitet ihn.
 3. **Bilder.** Sie liegen in `design-vorschlag/`, dazu eine `VORSCHLAG.md` mit Motivquelle und drei Ausbauideen. Am Code der App ist noch nichts geändert.
 4. **Deine Entscheidung.** Zustimmen, Änderungen nennen („ja, aber ohne die Leiste unten“) oder eine andere Richtung verlangen.

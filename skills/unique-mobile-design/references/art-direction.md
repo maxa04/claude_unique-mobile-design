@@ -35,7 +35,7 @@ Entscheide vor dem ersten Bild, woraus die Oberfläche gemacht ist. Das gibt ihr
 - **Akzent:** eine führende Akzentfarbe, möglichst aus dem Motiv oder Material. Zustandsfarben (Fehler, Warnung) kommen dazu.
 
 **Motiv mit Qualität:** Ein gezeigter Gegenstand bekommt Volumen, Licht, Schatten und Details in passender Auflösung. Eine einfache flache Zeichnung zählt nur, wenn die ganze App in diesem Stil gezeichnet ist. Wege, je nach Projekt:
-1. Bild des Nutzers (z. B. Foto seines eigenen Gegenstands), wenn die App so etwas hat. Freisteller, Ausschnitt und Fallback ohne Bild mitgestalten. Im Konzept mit gewöhnlichen Handyfotos zeigen (uneben beleuchtet, unruhiger Hintergrund); sieht die Ansicht damit nicht gut aus, trägt das Foto den Blickfang nicht.
+1. Bild des Nutzers (z. B. Foto seines eigenen Gegenstands), wenn die App so etwas hat. Freisteller, Ausschnitt und Fallback ohne Bild mitgestalten. Im Konzept mit gewöhnlichen Handyfotos als benannten Stellvertretern zeigen (frei lizenziert, Quelle im Vorschlag; uneben beleuchtet, unruhiger Hintergrund); sieht die Ansicht damit nicht gut aus, trägt das Foto den Blickfang nicht.
 2. Selbst gerendertes 3D-Objekt: z. B. three.js in einem temporären Ordner, im Browser als PNG mit transparentem Grund aufnehmen. Fremde Modelle nur mit geklärter Lizenz.
 3. Ausgearbeitete Vektorzeichnung mit mehreren Lichtstufen, Schatten und Spiegelung.
 Ergebnis groß ansehen. Wirkt es unbeholfen, einen anderen Weg oder engeren Ausschnitt wählen, oder ohne Gegenstand über Datenform und Material gestalten. Ein schwaches Motiv ist schlechter als keines. Keine fremden Marken, Logos oder erkennbaren Produktdesigns.
