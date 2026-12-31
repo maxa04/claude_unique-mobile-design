@@ -24,14 +24,6 @@
 
 ---
 
-![Haushalts-App vorher und nachher: Heute, Zuhause, Einkauf und Familie](docs/bilder/haushalt-vorher-nachher.webp)
-
-Ein Redesign mit dem Plugin an einer Familien-Haushalts-App: Personen werden zu Schlüsseln am Brett, die Wohnung zum Grundriss. Zu sehen sind Konzeptbilder mit Beispieldaten.
-
-→ [Bausteine, weitere Seiten und Wandtablet](docs/beispiel-haushalt.md)
-
-### Zwei weitere Beispiele
-
 <table>
   <tr>
     <td width="25%"><img src="docs/bilder/giessplan-start.png" alt="Gießplaner: Pflanzen entlang einer Linie nach Standort"></td>
@@ -96,6 +88,12 @@ Voraussetzungen: Claude Code, für Design Memory und Export Python 3, für Konze
 ```
 
 Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entscheidung.
+
+Auch bestehende Apps lassen sich neu gestalten, hier eine Familien-Haushalts-App (Konzeptbilder mit Beispieldaten):
+
+<a href="docs/beispiel-haushalt.md"><img src="docs/bilder/haushalt-vorher-nachher.webp" alt="Haushalts-App vorher und nachher" width="360"></a>
+
+→ [Das Redesign-Beispiel ansehen](docs/beispiel-haushalt.md)
 
 ## Mehr
 
