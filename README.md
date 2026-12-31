@@ -16,6 +16,7 @@
 <div align="center">
   <a href="#quick-start">Quick Start</a> &middot;
   <a href="#install">Install</a> &middot;
+  <a href="#aktualisieren">Aktualisieren</a> &middot;
   <a href="docs/erster-start.md">Erster Start</a> &middot;
   <a href="docs/befehle.md">Befehle</a> &middot;
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
@@ -77,16 +78,6 @@ In Claude Code:
 
 Zeigt die App die Befehle nicht an, starte sie neu.
 
-Aktualisieren, danach eine neue Sitzung starten:
-
-```bash
-claude plugin marketplace update unique-mobile-design-local
-```
-
-```bash
-claude plugin update unique-mobile-design@unique-mobile-design-local
-```
-
 ### Cloud-Umgebung (Claude Desktop und claude.ai/code)
 
 Das Plugin wird deinem claude.ai-Konto hinzugefügt:
@@ -96,17 +87,37 @@ Das Plugin wird deinem claude.ai-Konto hinzugefügt:
 3. Füge aus diesem Marketplace das Plugin **unique-mobile-design** hinzu.
 4. Starte eine neue Cloud-Sitzung.
 
-Aktualisieren: auf derselben Seite beim Marketplace **Check for updates** wählen oder **Sync automatically** einschalten, dann eine neue Sitzung starten.
-
 Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Sitzungen nicht, um den Marketplace hinzuzufügen. Stand der Angaben: [Claude-Code-Dokumentation zu Plugins](https://code.claude.com/docs/en/plugins/install).
 
 ### Voraussetzungen
 
 Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
+## Aktualisieren
+
+Eine neue Version kommt nicht von selbst an, solange du Auto-Update nicht einschaltest. Lokale Installation und claude.ai-Konto werden getrennt aktualisiert.
+
+| Wo du arbeitest | So aktualisierst du | Automatisch |
+| --- | --- | --- |
+| Terminal | die beiden Befehle unten | `/plugin` → **Marketplaces** → Marketplace wählen → Auto-Update einschalten |
+| Desktop-App, lokale Sitzung | dieselben Befehle in einem Terminal auf deinem Rechner | wie im Terminal |
+| Desktop-App oder claude.ai/code, Cloud-Sitzung | [claude.ai/customize/plugins](https://claude.ai/customize/plugins) → beim Marketplace **Check for updates** | dort **Sync automatically** einschalten |
+
+```bash
+claude plugin marketplace update unique-mobile-design-local
+```
+
+```bash
+claude plugin update unique-mobile-design@unique-mobile-design-local
+```
+
+Danach immer **eine neue Sitzung starten**. Im Terminal reicht auch `/reload-plugins`. Welche Version installiert ist, zeigt `claude plugin list`.
+
+Die Dokumentation beschreibt keinen Knopf zum Aktualisieren in der Desktop-App für lokale Sitzungen, deshalb der Weg über das Terminal.
+
 ## Dauer und Verbrauch
 
-Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (kleine Android-App, Opus, Cloud). Ohne besondere Vorgaben waren es in vier Testläufen 9 bis 12 Minuten und 66.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 4,60 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Motiv war nach 30 Minuten noch kein Lauf fertig. Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
+Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (kleine Android-App, Opus, Cloud). Ohne besondere Vorgaben waren es in vier Testläufen 9 bis 12 Minuten und 66.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 4,60 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
 
 → [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
 

@@ -32,7 +32,7 @@ Wünsche kannst du direkt anhängen, zum Beispiel:
 
 Gemessen an vier Redesign-Läufen **nur bis zu den Konzeptbildern**, an derselben kleinen Android-App, in der Cloud mit Opus, Plugin 5.6.0 bis 5.8.0. Der Prüfer-Agent ist enthalten.
 
-**Plane eher 30 Minuten oder mehr ein, wenn du viel Anspruch vorgibst.** Die Tabelle gilt für Läufe ohne besondere Vorgaben. Zwei Läufe mit Screenshots als Maßstab und räumlich gerendertem Motiv waren nach rund 30 Minuten noch nicht fertig; ihr Verbrauch ist deshalb nicht gemessen und liegt sicher höher. Deine Antwortzeit bei Rückfragen kommt dazu.
+**Plane eher 30 Minuten oder mehr ein, wenn du viel Anspruch vorgibst.** Die Tabelle gilt für Läufe ohne besondere Vorgaben. Ein Lauf mit Screenshots als Maßstab und räumlich gerendertem Auto dauerte 37 Minuten: 112.000 Ausgabe-Tokens, 520.000 neu eingelesene und 7,1 Millionen aus dem Cache gelesene Tokens, Gegenwert etwa 7,60 US-Dollar. Deine Antwortzeit bei Rückfragen kommt dazu.
 
 | ohne besondere Vorgaben | Spanne |
 | --- | --- |
