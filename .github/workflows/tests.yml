@@ -1,0 +1,19 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test Design DNA and style tools
+        run: python -m unittest discover -s skills/unique-mobile-design/scripts -p "test_*.py" -v
+      - name: Test blind comparison
+        working-directory: vergleichstest
+        run: python -m unittest discover -p "test_*.py" -v

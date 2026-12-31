@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Stil-Abdruck über Projekte hinweg: Achsenwerte und ein kleines Startbild, keine Projektnamen.
 
-  python3 stil.py pruefen <projekt> achse=wert …   unterscheidet sich der Stil genug von anderen Projekten?
+  python3 stil.py pruefen <projekt> achse=wert …   zeigt mögliche Ähnlichkeiten zu früheren Projekten (nur Hinweis)
   python3 stil.py merken <projekt> achse=wert … [--bild start.png] [--familie]
-                                                   nach der Freigabe speichern; zu Ähnliches nur mit --familie
+                                                   nach der Freigabe speichern; Ähnlichkeit ist ein Hinweis, keine Sperre
   python3 stil.py bilder <projekt>                 Startbilder der anderen Projekte zum Vergleich
   python3 stil.py vergessen <projekt>              Eintrag entfernen
   python3 stil.py achsen                           erlaubte Werte
   python3 stil.py wuerfeln [achse]                 zufälliger Startpunkt; mit Achse, anordnung oder material nur diese neu
 
 Datei: ~/.claude/unique-mobile-design/stile.json (oder Umgebungsvariable UMD_STILE), Bilder daneben in bilder/.
-Exit: 0 genug Abstand, 1 zu ähnlich, 2 Aufruffehler oder Datei unlesbar.
+Exit: 0 gespeichert/geprüft, 2 Aufruffehler oder Datei unlesbar. Ähnlichkeit ist nie ein technischer Abbruchgrund.
 """
 import hashlib
 import json
@@ -172,16 +172,18 @@ def main(argv, zufall=None):
         rest, quelle, familie = lies_optionen(argv[2:]) if befehl == "merken" else (argv[2:], None, False)
         werte = lies_werte(rest)
         funde = zu_aehnlich(daten, projekt, werte)
-        if befehl == "merken" and (familie or not funde):
+        if befehl == "merken":
             merke(daten, projekt, werte, quelle)
+            for gleich in funde:
+                print(f"Hinweis: ähnlich zu einem früheren Projekt; gleiche Achsen: {', '.join(gleich)}")
             return 0
     except (ValueError, OSError) as e:
         print(f"Abbruch ({datei()}): {e}", file=sys.stderr)
         return 2
     for gleich in funde:
         print(f"Zu ähnlich zu einem früheren Projekt, gleich sind: {', '.join(gleich)}")
-    print(f"{len(funde)} zu ähnliche Projekte (nötig: {MINDESTABSTAND} abweichende Achsen)")
-    return 1 if funde else 0
+    print(f"{len(funde)} Ähnlichkeitshinweis(e); bitte Bild und Produktkontext beurteilen. Keine automatische Sperre.")
+    return 0
 
 
 if __name__ == "__main__":
