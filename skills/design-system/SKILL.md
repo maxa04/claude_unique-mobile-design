@@ -1,4 +1,6 @@
 ---
+name: design-system
+disable-model-invocation: true
 description: Designsystem erstellen
 argument-hint: "[projekt]"
 ---

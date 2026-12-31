@@ -1,4 +1,6 @@
 ---
+name: design-consistency
+disable-model-invocation: true
 description: Designkonsistenz prüfen
 argument-hint: "[ordner]"
 ---

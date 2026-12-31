@@ -1,4 +1,6 @@
 ---
+name: design-create
+disable-model-invocation: true
 description: Neues Designkonzept entwickeln
 argument-hint: "[app|screen|komponente]"
 ---

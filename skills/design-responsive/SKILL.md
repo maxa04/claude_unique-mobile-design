@@ -1,4 +1,6 @@
 ---
+name: design-responsive
+disable-model-invocation: true
 description: Responsive Optimierung
 argument-hint: "[screen|projekt]"
 ---

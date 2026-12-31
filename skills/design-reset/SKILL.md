@@ -1,4 +1,6 @@
 ---
+name: design-reset
+disable-model-invocation: true
 description: Designkonfiguration zurücksetzen
 argument-hint: "[projekt]"
 ---

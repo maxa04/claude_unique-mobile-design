@@ -1,4 +1,6 @@
 ---
+name: design-audit
+disable-model-invocation: true
 description: Qualitätsprüfung
 argument-hint: "[datei|ordner|screenshot]"
 ---

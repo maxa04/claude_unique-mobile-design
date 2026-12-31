@@ -1,4 +1,6 @@
 ---
+name: design-analyze
+disable-model-invocation: true
 description: Bestehendes Design analysieren
 argument-hint: "[datei|ordner|screenshot]"
 ---

@@ -1,4 +1,6 @@
 ---
+name: design-dna
+disable-model-invocation: true
 description: Design DNA erstellen oder anzeigen
 argument-hint: "[projekt]"
 ---

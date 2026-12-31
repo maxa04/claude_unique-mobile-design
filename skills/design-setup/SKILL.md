@@ -1,4 +1,6 @@
 ---
+name: design-setup
+disable-model-invocation: true
 description: Geführtes Setup starten
 argument-hint: "[projekt]"
 ---

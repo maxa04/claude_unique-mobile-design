@@ -1,4 +1,6 @@
 ---
+name: design-performance
+disable-model-invocation: true
 description: UI-Performance prüfen
 argument-hint: "[screen|ordner]"
 ---

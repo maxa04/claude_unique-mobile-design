@@ -1,4 +1,6 @@
 ---
+name: design
+disable-model-invocation: true
 description: Designprojekt starten
 argument-hint: "[was du entwickeln willst]"
 ---

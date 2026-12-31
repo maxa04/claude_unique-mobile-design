@@ -1,4 +1,6 @@
 ---
+name: design-redesign
+disable-model-invocation: true
 description: Bestehendes Design redesignen
 argument-hint: "[datei|ordner|screenshot]"
 ---

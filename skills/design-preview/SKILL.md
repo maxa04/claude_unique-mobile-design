@@ -1,4 +1,6 @@
 ---
+name: design-preview
+disable-model-invocation: true
 description: Designkonzept vorbereiten
 argument-hint: "[screen] [vergleich]"
 ---

@@ -1,4 +1,6 @@
 ---
+name: design-geometry
+disable-model-invocation: true
 description: Geometrische Gestaltung entwickeln
 argument-hint: "[screen|element]"
 ---

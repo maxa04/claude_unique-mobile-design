@@ -1,4 +1,6 @@
 ---
+name: design-android
+disable-model-invocation: true
 description: Android-Optimierung
 argument-hint: "[screen|projekt]"
 ---

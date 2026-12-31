@@ -1,4 +1,6 @@
 ---
+name: design-icons
+disable-model-invocation: true
 description: Icon-System erstellen
 argument-hint: "[projekt]"
 ---

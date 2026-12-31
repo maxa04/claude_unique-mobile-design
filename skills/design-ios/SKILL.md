@@ -1,4 +1,6 @@
 ---
+name: design-ios
+disable-model-invocation: true
 description: iOS-Optimierung
 argument-hint: "[screen|projekt]"
 ---

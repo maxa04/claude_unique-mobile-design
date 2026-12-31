@@ -1,4 +1,6 @@
 ---
+name: design-improve
+disable-model-invocation: true
 description: Design verbessern
 argument-hint: "[datei|ordner] [schwerpunkt]"
 ---

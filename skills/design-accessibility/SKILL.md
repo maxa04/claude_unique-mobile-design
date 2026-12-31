@@ -1,4 +1,6 @@
 ---
+name: design-accessibility
+disable-model-invocation: true
 description: Barrierefreiheit prüfen
 argument-hint: "[screen|ordner]"
 ---

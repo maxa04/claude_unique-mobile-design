@@ -1,4 +1,6 @@
 ---
+name: design-motion
+disable-model-invocation: true
 description: Animationssystem entwickeln
 argument-hint: "[screen|ablauf]"
 ---
