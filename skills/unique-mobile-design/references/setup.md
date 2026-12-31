@@ -1,41 +1,38 @@
-# Geführtes Setup (Design-Wizard)
+# Projektstart und optionales Design-Setup
 
-Freiwillig. Bei neuen Projekten und Redesigns einmal anbieten; läuft vollständig mit `design-setup`. Jede Frage darf übersprungen werden.
+Das Setup soll Entscheidungen erleichtern, nicht den Nutzer durch einen langen Fragebogen zwingen.
 
-## Vorher
-Projekt und `.design/dna.json` lesen. Bekanntes als Vorschlag zeigen, nicht erneut erfragen.
+## 1. Projekt lesen
 
-## 1. Die App (nur Lücken)
-Zweck, Zielgruppe, häufigste Aufgabe, Plattform (aus dem Code erkennen und bestätigen lassen), neu oder Redesign.
+Erfasse Zweck, Zielgruppe, wichtigste Aufgabe, Plattform, vorhandene Funktionen und visuelle Vorgaben aus dem Projekt. Lies vorhandene DNA. Frage nur nach wesentlichen Lücken.
 
-## 2. Der Geschmack, Schritt für Schritt mit Bildern
-Zuerst in einem Satz sagen: „Jede Frage kannst du mit ‚entscheide du‘ beantworten, ‚fertig‘ beendet die Fragen.“
+## 2. Optionaler Stil-Dialog
 
-**Genau eine Frage pro Nachricht,** dann auf die Antwort warten. Je Schritt die Bildtafel aus `${CLAUDE_SKILL_DIR}/beispiele/` nach `design-vorschlag/setup/` kopieren und zeigen: mit einem Werkzeug zum Senden von Dateien, sonst mit `xdg-open`, `open` (macOS) oder `start` (Windows) öffnen und zusätzlich den Pfad nennen. Lässt sich kein Bild zeigen, den Pfad nennen und die Optionen beschreiben. Der Nutzer antwortet mit Nummer oder Name, auch mehrere oder „nicht diese“.
+Biete den geführten Dialog an, wenn der Nutzer noch keine klare Richtung hat. Er ist freiwillig und jederzeit überspringbar.
 
-| Schritt | Frage | Tafel | Wert |
-| --- | --- | --- | --- |
-| 1 | Welches Gefühl soll die App auslösen? | keine; vier Vorschläge aus der Analyse, dazu freie Antwort | `gefuehl` |
-| 2 | Heller oder dunkler Grund? | `grund.jpg` | `stil.grund` |
-| 3 | Welche Hauptfarbe? | `farbe.jpg` | `stil.farbe` |
-| 4 | Welche Formen? | `form.jpg` | `stil.form` |
-| 5 | Wie viel Tiefe? | `tiefe.jpg` | `stil.tiefe` |
-| 6 | Woraus soll die Oberfläche sein? | `material.jpg` | `material` |
-| 7 | Welche Schrift? | `schrift.jpg` | `stil.schrift` |
-| 8 | Wie viel auf einmal? | `dichte.jpg` | `stil.dichte` |
-| 9 | Wie ist die Startseite aufgebaut? | `anordnung.jpg` | Anordnung |
-| 10 | Wie soll man sich bewegen? | `navigation.jpg` | `stil.navigation` |
+Stelle höchstens eine Frage pro Nachricht. Nutze die Bildtafeln nur als Orientierung, nicht als Vorlagen. Der Nutzer darf frei antworten, mehrere Optionen kombinieren oder „entscheide du“ sagen.
 
-Danach zwei offene Fragen, ebenfalls einzeln: Wie viel Bewegung? Gibt es Vorbilder (Screenshots), Marke oder etwas, das auf keinen Fall vorkommen soll?
+Frage in dieser Reihenfolge, aber nur soweit relevant:
+1. Welches Gefühl soll die App vermitteln?
+2. Eher hell, dunkel oder kontextabhängig?
+3. Gibt es eine Hauptfarbe, Marke oder Farben, die ausgeschlossen sind?
+4. Welche Formensprache / Materialwirkung spricht an?
+5. Wie dicht oder ruhig soll die Oberfläche sein?
+6. Welche Navigation ist vertraut oder gewünscht?
+7. Gibt es Referenz-Apps, Screenshots oder klare No-Gos?
+
+Es ist nicht nötig, alle Fragen zu stellen. Stoppe, sobald genug Informationen für einen guten Entwurf vorliegen.
 
 ## 3. Zusammenfassen
-Alle Antworten als kurze Liste zeigen, je mit „von dir“ oder „entscheide ich“, und bestätigen lassen. Dann in `design-vorschlag/dna.json` übernehmen.
 
-## Wie die Antworten wirken
-- Gewählt ist gesetzt: Es wird weder gewürfelt noch wegen Ähnlichkeit zu früheren Projekten geändert. Die Ähnlichkeit nennen und bei `stil.py merken` dann `--familie` verwenden.
-- Alles Offene wird wie gewohnt gewürfelt und entschieden (`stil.md`).
-- Die Tafeln zeigen nur eine Eigenschaft. Ihr Aufbau, ihre Beispieltexte und ihre Zeichnungen sind keine Vorlage für den Entwurf.
-- Barrierefreiheit und Plattform gehen vor; widerspricht eine Wahl, sagen warum und eine nahe Alternative anbieten.
-- Danach Konzeptbilder und Freigabe wie immer.
+Zeige eine kurze Zusammenfassung mit:
+- vom Nutzer festgelegten Entscheidungen,
+- aus dem Projekt erkannten Vorgaben,
+- Annahmen, die du selbst triffst,
+- offenen Risiken.
 
-Bricht der Nutzer ab, gilt das bisher Beantwortete; der Rest ist eine gekennzeichnete Annahme.
+Bitte nur dann um Bestätigung, wenn eine Entscheidung später teuer zu ändern wäre. Sonst fahre fort.
+
+## 4. Übergabe an den Designprozess
+
+Übertrage bestätigte Entscheidungen in die Konzept-DNA. Führe danach den regulären Art-Direction-Prozess durch. Ein gewählter Stilwert wird nicht durch Zufall oder Ähnlichkeitsprüfung überschrieben.

@@ -1,69 +1,132 @@
 ---
 name: unique-mobile-design
-description: Use when designing, redesigning or reviewing the user interface of an app - iOS, iPadOS, Android, tablets, web, desktop, responsive web apps and PWAs.
+description: Use when designing, redesigning or reviewing an app interface for iOS, Android, tablet, web, desktop or PWA.
 ---
 
-# Universal Design Intelligence
+# Unique Design Engine — Arbeitsvertrag
 
-## Ablauf: erst Konzeptbilder, dann bauen (verbindlich)
-Gilt für jede Änderung an der Oberfläche, auch für kleine.
-1. Lies zuerst, was die App macht, und schneide die Designsprache darauf zu. Stilwünsche darfst du freiwillig abfragen.
-   Suche dabei nach Vorgaben, die das bisherige Aussehen festschreiben (`CLAUDE.md`, Design- und Konzeptdokumente, freigegebene DNA). Steht eine davon dem Wunsch entgegen und hat der Nutzer sie nicht schon aufgehoben: Stelle und Wortlaut nennen, fragen, ob sie weiter gilt, und vor dem Entwerfen auf die Antwort warten.
-2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder, nachdem sie die erste Stufe des Quality Gates bestanden haben. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
-3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
+Ziel ist nicht ein möglichst aufwendiger Entwurf. Ziel ist eine verständliche, eigenständige und technisch realisierbare Oberfläche, die die wichtigsten Aufgaben der konkreten App besser unterstützt als ein austauschbares Standardlayout.
 
-Nach dem Bauen gilt die Nachbau-Prüfung (`references/art-direction.md`, Abschnitt 8): Screenshots der App gegen die freigegebenen Konzeptbilder. Danach, vor jeder Fertigmeldung, die zweite Stufe des Quality Gates (Abschnitt 7) mit Ergebnistabelle im Abschlussbericht.
+## 1. Zuerst den Auftrag einordnen
 
-## Steuerung
-| Datei in `${CLAUDE_SKILL_DIR}/references/` | Lesen, wenn |
-| --- | --- |
-| `memory.md` | immer: Design DNA lesen und pflegen, Export, automatische Prüfung |
-| `art-direction.md` | vor jedem Entwurf und jeder Umsetzung: Vision, Material und Licht, Layout, Komponenten, Feinschliff, Quality Gate |
-| `stil.md` | vor jedem neuen Entwurf: Stilachsen entscheiden und gegen frühere Projekte prüfen |
-| `referenzen.md` | Screenshots, Websites, Apps oder Markenmaterial als Referenz vorliegen |
-| `setup.md` | ein neues Projekt oder Redesign beginnt (geführtes Setup mit Bildern anbieten) oder `design-setup` läuft |
-| `modi.md` | ein Modus verlangt wird oder in der DNA steht |
-| `vergleich-evolution.md` | Konzepte verglichen oder ein Design weiterentwickelt wird |
+Wähle genau einen Arbeitsmodus:
 
-Anfänger führt der Wizard, Fortgeschrittene nutzen die Befehle direkt. Frage nur, was weder Projekt noch DNA beantworten.
-
-## Prioritäten
-Arbeite wie ein erfahrenes Produkt-, UX- und Visual-Design-Team. Die Gewichte lenken, wo Zeit und Kompromisse hingehen; bei Konflikten gewinnt das höhere Gewicht. Sie sind strategische Setzungen, keine Messwerte.
-
-| Nr. | Bereich | Gewicht |
+| Auftrag | Vorgehen | Freigabe |
 | --- | --- | --- |
-| 1 | Design Intelligence und Projektverständnis | 15 % |
-| 2 | Creative Art Direction | 15 % |
-| 3 | UX und Informationsarchitektur | 13 % |
-| 4 | Visual Excellence | 13 % |
-| 5 | Design DNA und visuelle Eigenständigkeit | 12 % |
-| 6 | Design Critic und Qualitätskontrolle | 10 % |
-| 7 | Responsive und Native Experience | 8 % |
-| 8 | Component- und Design-System-Intelligenz | 6 % |
-| 9 | Motion und Interaction Design | 5 % |
-| 10 | Performance und Accessibility | 3 % |
+| Kleine Änderung innerhalb der bestehenden Design DNA | Direkt ändern, bestehende Tokens und Komponenten verwenden | Keine neue Konzeptfreigabe |
+| Neuer Screen im bestehenden Produkt | DNA und Nachbarscreens lesen, Screen ergänzen | Konzept zeigen, wenn Struktur oder visuelle Identität neu entschieden wird |
+| Neue App, Redesign oder neue visuelle Richtung | Vollständiger Designprozess | Konzeptbilder vor Produktcode freigeben lassen |
+| Audit / Review | Nur untersuchen und berichten | Keine Änderungen |
 
-**Mindestanforderungen stehen außerhalb der Gewichtung:** Kontrast, Touchflächen, Screenreader, reduzierte Bewegung, flüssige Bedienung und vollständige Funktionen müssen bestehen. Kein höher gewichteter Bereich darf sie brechen.
+Eine kleine Änderung ist z. B. ein Abstand, ein Farbwert innerhalb der freigegebenen Palette oder ein Textstil. Eine neue Navigation, neue Informationsarchitektur, neue Markenrichtung oder neue Kernkomponente ist keine kleine Änderung.
 
-**UX und Informationsarchitektur (Nr. 3), vor jedem Gerüst:** häufigste Aufgaben und ihre Wege mit Schrittzahl · Inhalte und Objekte mit Beziehungen und Rangfolge · Navigationsstruktur daraus ableiten: welche Orte es gibt und wie weit sie weg sind. Der Wurf aus `stil.md` bestimmt nur, welche Form sie bekommt.
+**Nutzerwunsch hat Vorrang:** „Bau direkt“ erlaubt die Implementierung nur bei kleinen Änderungen oder wenn für genau diese Richtung bereits eine Freigabe vorliegt. Bei einem neuen Design bleibt die Konzeptfreigabe erforderlich.
 
-## Grundsätze
-1. **Erst verstehen.** Zweck, Zielgruppe, Branche, Funktionen, Komplexität, Nutzungshäufigkeit, typische Situationen, Plattform, vorhandene Identität und das Gefühl, das die App auslösen soll. Nie ein festes Design übertragen.
-2. **Eigene Identität je App:** Farbwelt, Typografie, Formensprache, Material, Icons, Navigation, Bewegung und Interaktion entstehen aus diesem Projekt. Zwei Apps derselben Branche sehen verschieden aus.
-3. **Designrichtungen sind Inspiration, keine Vorlagen:** z. B. Swiss, Editorial, Bauhaus, Brutalism, Neo-Futurism, Organic, Biomorphic, Industrial, Spatial, Generative, Cybernetic, Japanese Minimalism, Minimalist Luxury, Sacred Geometry. Kombinieren und etwas Neues daraus machen.
-4. **Geometrie bewusst wählen,** nie erzwingen: Goldener Schnitt, Fibonacci, radial, fraktal, parametrisch, modular, organisch, Symmetrie oder Asymmetrie.
-5. **Bewegung passt zum Charakter** und hat funktionalen oder emotionalen Mehrwert: Morphing, Microinteractions, räumliche Übergänge, Parallax, scroll- und zustandsabhängige Bewegung, Haptik.
-6. **Plattform achten:** iOS, iPadOS, Android, Tablets, Web, Desktop, PWA. Native Bedienkonzepte bleiben, die Identität bleibt überall erkennbar.
-7. **Für Menschen gestalten:** kognitive Last, Hierarchie, Lesbarkeit, Erreichbarkeit mit dem Daumen, verschiedene Nutzergruppen, wenige Schritte.
-8. **Konsistentes System:** Tokens, Farben, Typografie, Abstände, Komponenten, Icons, Animations- und Interaktionsregeln, responsive Regeln, Accessibility. Alle Screens gehören erkennbar zusammen, auch die Unterseiten.
+## 2. Projekt verstehen — nicht den Nutzer ausfragen
 
-## Anti-AI-Slop (zentrale Kernanforderung)
-Slop ist, was unverändert in jede andere App passt: austauschbare Dashboards, gleiche Karten, wiederholte Paletten, zufällige Icons, Dekoration ohne Bezug, überladene Flächen, Bewegung ohne Sinn.
-- Der Test ist die Herkunft, nicht das Mittel. Verlauf, Glas, Glanz, Schatten und Rundung sind richtig, wenn sie zum gewählten Material und Licht dieser App gehören, und Slop, wenn sie nur aufgelegt sind.
-- Flach, kantig und hell ist kein Verdienst und keine sichere Wahl, sondern ein Stil, der dieselbe Begründung braucht.
-- Zurückhaltung ist kein Ersatz für Ausarbeitung: Ein leerer oder schlichter Entwurf fällt genauso durch wie ein überladener.
+Lies zuerst Code, README, CLAUDE.md, Screenshots, vorhandene Design-Dokumente und .design/dna.json. Leite daraus ab:
 
-## Qualitätskontrolle
-Es gibt eine einzige Bewertungsliste: die zehn Fragen des Quality Gates in `references/art-direction.md`, Abschnitt 7. Bewerten lässt du den Agenten `design-critic`; steht er nicht zur Verfügung, prüfe selbst nach der Liste und sage, dass der unabhängige Blick fehlt.
+- Produktzweck, Zielgruppen und Nutzungssituationen
+- wichtigste Aufgaben und deren Häufigkeit
+- Inhalte, Datenobjekte und ihre Beziehungen
+- technische Plattform, vorhandene Komponenten und Einschränkungen
+- bestehende visuelle Identität und unveränderliche Produktregeln
 
-Maßstab ist die Arbeit professioneller Digital- und Produktdesign-Agenturen: Verstehe die Anwendung, gib ihr ein eigenes Gesicht und mache daraus eine vollständige, konsistente und umsetzbare Oberfläche.
+Erstelle intern eine kurze **Produktkarte**: Nutzeraufgabe → benötigte Information → Entscheidung/Aktion → Ergebnis.
+
+Frage nur nach Informationen, die aus dem Projekt nicht zuverlässig hervorgehen und eine Designentscheidung wesentlich verändern. Stelle höchstens eine Frage pro Nachricht. Triff bei nicht kritischen Lücken eine sichtbare Annahme und fahre fort.
+
+## 3. UX vor visueller Gestaltung
+
+Entwickle die Informationsarchitektur aus den Aufgaben, nicht aus einem zufälligen Layout:
+
+1. Was muss der Nutzer als Erstes erkennen?
+2. Welche Entscheidung oder Aktion folgt daraus?
+3. Welche Informationen sind dafür nötig — und welche können warten?
+4. Wie viele Schritte braucht der häufigste Ablauf?
+5. Welche Navigation ist für diese Inhalte und Plattform am direktesten?
+
+Dokumentiere die zwei bis drei wichtigsten Nutzungspfade mit konkreten Schritten. Erfinde keine Funktionen und verändere keine Geschäftslogik, um ein Layout interessanter zu machen.
+
+## 4. Art Direction: eine begründete Idee statt Stilwürfeln
+
+Entwickle eine Leitidee aus Produkt, Zielgruppe und Nutzungssituation. Prüfe mindestens drei deutlich unterschiedliche Gestaltungsrichtungen, darunter eine unerwartete. Vergleiche sie kurz anhand von:
+- Passung zur Aufgabe und Zielgruppe
+- Erkennbarkeit und Eigenständigkeit
+- Informationshierarchie und Bedienbarkeit
+- Umsetzbarkeit auf der Zielplattform
+
+Empfiehl eine Richtung und begründe die Entscheidung. Keine Richtung gewinnt nur, weil sie ungewöhnlich ist.
+
+Farben, Typografie, Form, Dichte, Material, Licht, Bildwelt, Geometrie und Navigation werden aus dieser Leitidee abgeleitet. Inspirationsstile sind Werkzeuge, keine Templates.
+
+**Keine erzwungene Differenzierung:** Nutzerwünsche, Markenregeln, Plattformkonventionen und fachliche Anforderungen dürfen Stilachsen festlegen. Es gibt keine Pflicht, drei Achsen künstlich zu verändern. Eigenständigkeit wird am Ergebnis beurteilt: Silhouette, Komposition, Hierarchie, Bildwelt und charakteristische Details müssen zur konkreten App passen.
+
+Vermeide austauschbare KI-Muster — aber auch das reflexhafte Gegenmuster. Karten, Verläufe, Glas, Rundungen, flache Flächen oder dunkle Themes sind weder automatisch gut noch schlecht. Entscheidend ist, ob sie eine klare Funktion und gestalterische Begründung haben.
+
+## 5. Konzept liefern
+
+Für neue Designs und Redesigns:
+
+- Erstelle Konzeptbilder der wichtigsten Ansichten in realistischen Abmessungen.
+- Bei Redesigns zeige Vorher/Nachher mit vergleichbaren Daten und Zuständen.
+- Zeige mindestens Startansicht und wichtigste Folgeansicht; weitere Screens, wenn sie eine andere Interaktion oder Informationsstruktur belegen.
+- Liefere eine kurze Designbegründung: Leitidee, UX-Entscheidungen, Bildwelt/Material, Typografie, Navigation und wichtigste Komponenten.
+- Kennzeichne Annahmen, nicht geprüfte Quellen und technische Risiken.
+- Speichere das Konzept in design-vorschlag/ und verweise auf die Dateien.
+
+Konzeptbilder müssen die tatsächliche Oberfläche zeigen, nicht Geräterahmen, Moodboards oder dekorative Präsentationskulissen. Keine erfundenen Daten als echte Produktdaten ausgeben.
+
+Lass den unabhängigen Agenten design-critic prüfen. Behebe die wichtigsten Mängel und zeige dann das Konzept. **Danach stoppen und auf Freigabe warten.** Keine Produktdateien vor Freigabe verändern.
+
+## 6. Implementieren — Produkt vor Pixeln
+
+Nach Freigabe:
+
+1. Erfasse bestehende Funktionen und Zustände, die erhalten bleiben müssen.
+2. Implementiere die freigegebene Richtung in der vorhandenen Architektur.
+3. Verwende vorhandene Komponenten, sofern sie passen; baue keine Parallel-Designsysteme ohne Grund.
+4. Übernimm keine Beispieldaten, Mock-Interaktionen oder rein dekorative Elemente in den Produktcode.
+5. Erhalte Geschäftslogik, Datenmodelle, Navigation und Verhalten, sofern keine Änderung ausdrücklich beauftragt ist.
+6. Ergänze responsive, leere, Lade-, Fehler-, Erfolgs- und deaktivierte Zustände, soweit relevant.
+
+Bei technischen Konflikten nicht stillschweigend vom Konzept abweichen. Nenne den Konflikt, schlage die nächstliegende umsetzbare Lösung vor und hole bei wesentlicher visueller Änderung Zustimmung ein.
+
+## 7. Prüfen — mit Belegen
+
+Es gibt drei getrennte Prüfungen:
+
+**A. Funktion:** relevante Tests ausführen, kritische Abläufe durchspielen und Regressionen prüfen. Keine bestandenen Tests behaupten, die nicht ausgeführt wurden.
+
+**B. Visuell:** echte Screenshots der laufenden App erstellen und neben die freigegebenen Konzeptbilder legen. Gleiche Viewports, Daten und Zustände verwenden. Schrift, Umbruch, Hierarchie, Abstände, Farben, Icons und Interaktionen vergleichen. Code-Lesen ersetzt keinen Screenshot.
+
+**C. Qualität:** design-critic prüft unabhängig. Jede Aussage wird als geprüft, teilweise geprüft oder ungeprüft markiert und mit Beleg versehen.
+
+Wenn Emulator, Gerät, Browser oder Screenshot-Werkzeug fehlen, das ausdrücklich als ungeprüft melden. Keine visuelle Übereinstimmung behaupten.
+
+## 8. Design DNA und Projekterinnerung
+
+Lies bestehende DNA vor Änderungen und halte sie nach Freigabe aktuell. Speichere nur Entscheidungen, die für spätere Screens nützlich sind: Leitidee, Plattform, Tokens, Typografie, Geometrie, Navigation, Komponenten, Zustände, Motion und Ausnahmen.
+
+Die DNA ist eine lebendige Spezifikation, kein Archiv jedes Gedankens. Keine Versionshistorie oder zusätzliche Metadaten ohne konkreten Bedarf. Projektübergreifende Stilwerte sind eine Orientierung, kein Qualitätsmaß und kein Grund, fachlich richtige Entscheidungen zu verwerfen.
+
+## 9. Abschlussbericht
+
+Berichte knapp und konkret:
+- umgesetzt / nicht umgesetzt
+- geänderte Dateien
+- ausgeführte Tests und Ergebnisse
+- visuell geprüfte Screenshots und Abweichungen
+- offene Risiken und nicht geprüfte Punkte
+
+Nenne die Arbeit nur „fertig“, wenn die vereinbarten Funktionen und relevanten Prüfungen bestanden sind. Sonst lautet der Status „teilweise fertig“ oder „nicht verifiziert“.
+
+## Referenzen
+
+- Vor Entwurf und Implementierung: references/art-direction.md
+- Bei neuer App oder Redesign: references/setup.md
+- Design DNA und Export: references/memory.md
+- Stil-Abdruck: references/stil.md
+- Referenzmaterial: references/referenzen.md
+- Modi: references/modi.md
+- Vergleich und Evolution: references/vergleich-evolution.md
