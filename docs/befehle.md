@@ -1,6 +1,6 @@
 # Befehle und Modi
 
-Jeder Befehl lässt sich einzeln verwenden, alle lesen dieselbe Design DNA des Projekts.
+Jeder Befehl lässt sich einzeln verwenden, alle lesen dieselbe Design DNA des Projekts. Claude führt sie nur aus, wenn du sie selbst aufrufst.
 
 | Befehl | Funktion |
 | --- | --- |

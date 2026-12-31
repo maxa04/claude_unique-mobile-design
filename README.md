@@ -24,6 +24,14 @@
 
 ---
 
+![Haushalts-App vorher und nachher: Heute, Zuhause, Einkauf und Familie](docs/bilder/haushalt-vorher-nachher.webp)
+
+Ein Redesign mit dem Plugin an einer Familien-Haushalts-App: Personen werden zu Schlüsseln am Brett, die Wohnung zum Grundriss. Zu sehen sind Konzeptbilder mit Beispieldaten.
+
+→ [Bausteine, weitere Seiten und Wandtablet](docs/beispiel-haushalt.md)
+
+### Zwei weitere Beispiele
+
 <table>
   <tr>
     <td width="25%"><img src="docs/bilder/giessplan-start.png" alt="Gießplaner: Pflanzen entlang einer Linie nach Standort"></td>
@@ -48,7 +56,7 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 - **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
-- **Kritischer Zweitblick:** Ein eigener Prüfer bewertet den Entwurf, ohne ihn selbst gemacht zu haben.
+- **Kritischer Zweitblick:** Ein eigener Prüfer-Agent kann den Entwurf bewerten, ohne ihn selbst gemacht zu haben.
 - **Neu oder Redesign:** Bestehende Apps werden neu gedacht, ohne Funktionen zu verlieren.
 - **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
 - **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
@@ -77,6 +85,8 @@ In Claude Code:
 /plugin install unique-mobile-design@unique-mobile-design-local
 ```
 
+Die Installation gilt für das Terminal und für lokale Sitzungen der Desktop-App. Cloud-Sitzungen, Chat und Cowork laden sie nicht; dort fügst du das Repository unter [claude.ai/customize/plugins](https://claude.ai/customize/plugins) hinzu. Zeigt die App die Befehle nicht an, starte sie neu.
+
 Voraussetzungen: Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
 ## Beispiel
@@ -89,7 +99,7 @@ Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entsc
 
 ## Mehr
 
-Es gibt 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
+Der Hauptskill `/unique-mobile-design:unique-mobile-design` nimmt auch freien Text an. Daneben gibt es 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
 
 → [Alle Befehle, Modi und das Guided Setup](docs/befehle.md)
 
