@@ -7,6 +7,7 @@ Arbeite wie ein interdisziplinäres Designteam: erst eine Haltung, dann Screens.
 - Gefühl: ein Wort, das man beim Öffnen spüren soll (z. B. beruhigt, stark, neugierig, umsorgt), und woran man es im Bild sieht.
 - Gegenstand und Bildwelt: Nenne das eine Ding, um das sich die App dreht (z. B. Strecke, Wohnung, Wasser), und entscheide, ob es im Bild erscheint: als Foto, Illustration, Linienzeichnung, Karte, Datenform oder bewusst gar nicht. „Gar nicht“ ist gleichwertig. Zeige nur Material, das die fertige App wirklich hat (Nutzerfotos, echte Kartendaten, selbst gezeichnete Vektoren); nichts aus fremden Quellen ohne geklärte Lizenz, keine Platzhalterfotos als Versprechen. Das Motiv trägt Information oder Orientierung, sonst entfällt es.
 - Pflichtzeilen in jedem Vorschlag (`VORSCHLAG.md` und Antwort): `Bildwelt: <Gegenstand>, <Form oder gar nicht>, weil <Grund>` und `Material und Licht: <Material>, <Licht>, weil <Grund>` (Abschnitt 5).
+- **Motivsuche und Ausbauideen** sind ebenfalls Pflicht (Abschnitt 5): `Motivquelle: <woher>, <Lizenz, Kosten, was ins Netz geht>` und ein Block `Ausbauideen` mit genau drei Zeilen.
 - **Naheliegende Idee zuerst benennen:** Welchen Blickfang und welches Motiv hätte fast jeder für diese Art App als Erstes (z. B. der Kontostand bei Finanzen, der Kilometerzähler beim Fahrtenbuch)? Bei anderen Nutzern mit ähnlicher App entsteht genau sie. Sie gewinnt nur, wenn sie die häufigste Aufgabe nachweislich besser löst als die anderen Richtungen; „passt gut zum Thema“ reicht nicht. Das gilt auch für naheliegendes Material. Pflichtzeile: `Naheliegende Idee: <Idee>, <genommen oder verworfen>, weil <Grund>`.
 - Mindestens drei weitere Richtungen kurz gegeneinander prüfen, davon eine ungewöhnliche. Verworfene mit einem Satz Grund. Das ist die gedankliche Prüfung; bebildert wird die Empfehlung. Mehrere Richtungen als Bilder nur im Modus `creative` oder beim Vergleich.
 - Farben, Typografie, Formen, Layout und Interaktion als ein System: je ein Satz, wie es aus der Leitidee folgt.
@@ -38,6 +39,13 @@ Entscheide vor dem ersten Bild, woraus die Oberfläche gemacht ist. Das gibt ihr
 2. Selbst gerendertes 3D-Objekt: z. B. three.js in einem temporären Ordner, im Browser als PNG mit transparentem Grund aufnehmen. Fremde Modelle nur mit geklärter Lizenz.
 3. Ausgearbeitete Vektorzeichnung mit mehreren Lichtstufen, Schatten und Spiegelung.
 Ergebnis groß ansehen. Wirkt es unbeholfen, einen anderen Weg oder engeren Ausschnitt wählen, oder ohne Gegenstand über Datenform und Material gestalten. Ein schwaches Motiv ist schlechter als keines. Keine fremden Marken, Logos oder erkennbaren Produktdesigns.
+
+**Motivsuche** (in jeder App-Art, bevor du zeichnest): Sammle, was es für genau diesen Gegenstand gibt: eigene Daten oder Fotos des Nutzers, selbst Gerendertes oder Gezeichnetes, frei lizenzierte Sammlungen (3D, Illustration, Symbole), offene Daten oder Schnittstellen. Wähle, was die App am eigensten macht, nicht was am schnellsten zu haben ist. Für alles von außen gilt:
+- Lizenz, Preis, Namensnennung, übertragene Daten, Schlüssel und Nutzung ohne Netz auf der Seite des Anbieters nachlesen. Nicht Nachgelesenes heißt im Vorschlag „ungeprüft“ und wird nicht eingebaut.
+- Kostenpflichtiges, Nutzerkonten und Datenübertragung nur nach ausdrücklicher Zustimmung.
+- Die App bleibt ohne den Dienst vollständig: immer mit eigenem Ersatz.
+
+**Ausbauideen** (unter jedem Vorschlag, genau drei, für diese App erdacht): `<Idee>: <Nutzen> · Aufwand klein, mittel oder groß · Haken: <Kosten, Daten, Pflege oder keiner>`. Mindestens eine macht die App für die einzelne Person eigen (ihr Foto, ihre Farbe, ihr Gegenstand, ihre Daten). Sie sind Angebote: Gebaut wird davon nur, was der Nutzer auswählt.
 
 **Effekte und Bewegung** gehören zum Material oder erklären etwas, sonst entfallen sie. In der Zielplattform umsetzbar planen (Bild, Shader, Verlauf). Performance, Barrierefreiheit und reduzierte Bewegung gehen vor; keine dauerhaft ablenkende Bewegung.
 

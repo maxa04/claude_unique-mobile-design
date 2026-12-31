@@ -40,6 +40,8 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 - **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
 - **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
+- **Passende Motivsuche:** Für den Gegenstand deiner App wird gesucht, was es dafür gibt: deine Fotos, selbst Gerendertes, frei lizenzierte Sammlungen oder Schnittstellen. Lizenz, Kosten und Datenübertragung werden vorher geprüft, ohne dein Ja wird nichts Kostenpflichtiges oder Datensendendes eingebaut.
+- **Ausbauideen:** Jeder Vorschlag endet mit drei Ideen, wie du die App erweitern oder persönlicher machen kannst, mit Aufwand und Haken. Gebaut wird nur, was du auswählst.
 - **Weniger Wiederholung:** Jeder Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
 - **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
@@ -157,7 +159,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.8.0-355cff
+[version-shield]: https://img.shields.io/badge/version-5.9.0-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install
