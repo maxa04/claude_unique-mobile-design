@@ -26,13 +26,11 @@
 
 ---
 
-![Drei Entwürfe für dieselbe Fahrtenbuch-App: Straßenkarte auf gefaltetem Papier, Kilometerzähler in Holz, Kreidestrecke auf violettem Stein](docs/bilder/drei-laeufe.webp)
+![Finanz-App vorher und nachher: oben dunkelblaue Karten mit Tab-Leiste, unten honiggelbe Fächer für freies Geld, Verträge und Rückblick](docs/bilder/finanzen-vorher-nachher.webp)
 
-Dieselbe App, dreimal unabhängig mit dem Plugin neu gestaltet (Versionen 5.7.0 und 5.8.0, Modell Opus): als Straßenkarte, als Armaturenbrett mit Zählwerk und als Kreidestrecke auf Stein. Es sind ausgewählte Startansichten aus Konzeptbildern mit Beispieldaten, keine fertigen Apps. Deine Ergebnisse sehen anders aus.
+![Fahrtenbuch-App vorher und nachher: oben dunkler Kopf mit Listen, unten violette Stofffächer mit Zetteln je Fahrt](docs/bilder/fahrtenbuch-vorher-nachher.webp)
 
-<p align="center"><img src="docs/bilder/zwei-apps.webp" width="640" alt="Zwei Startansichten: eine Haushalts-App mit Aufgaben als Kieselsteine und ein Gießplaner mit Pflanzenfotos als Kartenstapel auf Pink"></p>
-
-Zwei weitere Testläufe (Version 5.9.0): eine Haushalts-App und ein Gießplaner, beide ausgedacht, mit Beispieldaten und frei lizenzierten Pflanzenfotos (CC0, iNaturalist).
+Zwei Redesigns mit Version 5.9.1 (Modell Opus), ohne Vorbilder: eine Finanz-App und eine Fahrtenbuch-App. Unten stehen Konzeptbilder mit Beispieldaten, noch nichts davon ist gebaut. Deine Ergebnisse sehen anders aus.
 
 ## Warum
 
@@ -134,12 +132,6 @@ Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich
 ```
 
 Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entscheidung.
-
-Auch bestehende Apps lassen sich neu gestalten, hier eine Familien-Haushalts-App (Konzeptbilder mit Beispieldaten):
-
-<a href="docs/beispiel-haushalt.md"><img src="docs/bilder/haushalt-vorher-nachher.webp" alt="Haushalts-App vorher und nachher" width="360"></a>
-
-→ [Das Redesign-Beispiel ansehen](docs/beispiel-haushalt.md)
 
 ## Mehr
 
