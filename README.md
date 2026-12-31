@@ -24,20 +24,9 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="25%"><img src="docs/bilder/giessplan-start.png" alt="Gießplaner: Pflanzen entlang einer Linie nach Standort"></td>
-    <td width="25%"><img src="docs/bilder/giessplan-detail.png" alt="Gießplaner: Detailansicht einer Pflanze"></td>
-    <td width="25%"><img src="docs/bilder/theke-start.png" alt="Schichtübergabe einer Bar als Bon"></td>
-    <td width="25%"><img src="docs/bilder/theke-detail.png" alt="Schichtübergabe: Kasse zählen"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">Gießplaner: 25 Pflanzen am Morgen</td>
-    <td colspan="2" align="center">Thekenübergabe: Schichtwechsel in der Nacht</td>
-  </tr>
-</table>
+![Drei Entwürfe für dieselbe Fahrtenbuch-App: Straßenkarte auf gefaltetem Papier, Kilometerzähler in Holz, Kreidestrecke auf violettem Stein](docs/bilder/drei-laeufe.webp)
 
-Konzeptbilder aus einem Testlauf des Plugins zu zwei kurzen App-Beschreibungen. Es sind Entwürfe mit Beispieldaten, keine fertigen Apps, und deine Ergebnisse sehen anders aus.
+Dieselbe App, dreimal unabhängig mit dem Plugin neu gestaltet (Versionen 5.7.0 und 5.8.0, Modell Opus): als Straßenkarte, als Armaturenbrett mit Zählwerk und als Kreidestrecke auf Stein. Es sind ausgewählte Startansichten aus Konzeptbildern mit Beispieldaten, keine fertigen Apps. Deine Ergebnisse sehen anders aus.
 
 ## Warum
 
