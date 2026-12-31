@@ -13,14 +13,15 @@ Ohne Zufall wählt dasselbe Modell bei ähnlicher App gern dieselbe Lösung. Vor
 - Verwerfen nur mit konkretem Grund (Lesbarkeit, Plattform, Zweck, Marke, häufigste Aufgabe), nicht aus Geschmack. Ein verworfener Stilwert wird neu gewürfelt, bei der Anordnung höchstens zweimal.
 - Im Vorschlag nennen: Wurf, was übernommen und was warum verworfen wurde.
 
-## Die beiden Standards
-Wer generische Muster nur vermeidet, landet leicht beim Gegenmuster. Beides gilt als unentschieden, bis es aus der App begründet ist:
+## Die drei Standards
+Wer generische Muster nur vermeidet, landet leicht beim Gegenmuster. Alle drei gelten als unentschieden, bis sie aus der App begründet sind:
 - **Erster Standard:** Verlauf im Kopf, gerundete Karten, schwebende Tableiste, runder Plus-Knopf.
 - **Zweiter Standard:** heller kühler Grund, fast schwarzes Blau oder Grün, kantig und flach, kräftige Trennlinien, Grotesk, untere Leiste mit dunklem Plus-Block.
+- **Dritter Standard (Showcase):** schwarze Pillen-Leiste, Neonfarbe auf Schwarz, Begrüßung mit Profilbild, Raster aus stark gerundeten Kacheln, Ringdiagramm; Wirkung durch Geräterahmen, Kulisse oder fremde Fotos statt durch die Ansicht selbst.
 
 ## Über Projekte hinweg
 1. Vor dem ersten Bild: `stil.py pruefen <projekt> grund=… farbe=… form=… tiefe=… schrift=… navigation=… dichte=…`. Bei „zu ähnlich“ die am schwächsten begründeten Achsen neu entscheiden, bis mindestens drei abweichen.
 2. Nach der Freigabe: `stil.py merken <projekt> …` mit denselben Angaben. Die Werte stehen auch in der DNA unter `stil`.
 3. Gespeichert werden nur diese Werte je Projekt, keine Namen und Inhalte, in `~/.claude/unique-mobile-design/stile.json`. Beim ersten Speichern dem Nutzer sagen.
 
-Ausnahmen, offen benannt: Der Nutzer will eine App-Familie; eine vorhandene Marke oder Plattformkonvention legt eine Achse fest. Barrierefreiheit geht immer vor. Kann das Skript nicht laufen, das sagen und nur die beiden Standards prüfen.
+Ausnahmen, offen benannt: Der Nutzer will eine App-Familie; eine vorhandene Marke oder Plattformkonvention legt eine Achse fest. Barrierefreiheit geht immer vor. Kann das Skript nicht laufen, das sagen und nur die drei Standards prüfen.

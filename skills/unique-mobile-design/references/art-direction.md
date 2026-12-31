@@ -15,6 +15,9 @@ Arbeite wie ein interdisziplinäres Designteam: erst eine Haltung, dann Screens.
 Wähle nach Inhalt und Aufgabe, z. B. asymmetrisch, editorial, modular, räumlich, organisch, geometrisch, typografisch geführt, dynamische Informationsstruktur, eigene Navigation. Klassisch, wenn es wirklich die beste Lösung ist; experimentell nie auf Kosten der Bedienbarkeit.
 
 ## 3. Visuelle Qualität (je Screen ausarbeiten)
+**Blickfang:** Jede Hauptansicht hat genau ein Element, das den ersten Blick bekommt, aus dem Zweck der App und möglichst aus ihren echten Daten (eigene Datenform, Gegenstand, Zahl, Fläche). Alles andere ordnet sich in Größe und Farbe unter. Formulare und Einstellungen brauchen keinen.
+**Briefmarken-Test** vor dem Zeigen: Bild der Hauptansicht auf 120 px Breite verkleinern und ansehen. Ist der Blickfang noch zu erkennen, und ahnt man, worum es in der App geht? Bei Überarbeitungen auch neben „Vorher“: Wirkt es wie ein anderer Entwurf oder nur umgefärbt? Sonst Komposition ändern, nicht Details. Ergebnis im Vorschlag nennen.
+
 Schriftkombination und Stufen · Proportionen und Abstände · Balance und Komposition · Informationshierarchie · Farbklang, Kontrast, Lesbarkeit · Tiefe · Details (Ausrichtung, optische Korrekturen, Zahlen, Umbrüche) · Konsistenz aller Elemente. Jeder Screen wirkt wie ein fertiges Produkt: realistische Daten, alle Zustände.
 
 ## 4. Komponenten
