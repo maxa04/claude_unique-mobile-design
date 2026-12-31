@@ -30,6 +30,10 @@
 
 Dieselbe App, dreimal unabhängig mit dem Plugin neu gestaltet (Versionen 5.7.0 und 5.8.0, Modell Opus): als Straßenkarte, als Armaturenbrett mit Zählwerk und als Kreidestrecke auf Stein. Es sind ausgewählte Startansichten aus Konzeptbildern mit Beispieldaten, keine fertigen Apps. Deine Ergebnisse sehen anders aus.
 
+<p align="center"><img src="docs/bilder/zwei-apps.webp" width="640" alt="Zwei Startansichten: eine Haushalts-App mit Aufgaben als Kieselsteine und ein Gießplaner mit Pflanzenfotos als Kartenstapel auf Pink"></p>
+
+Zwei weitere Testläufe (Version 5.9.0): eine Haushalts-App und ein Gießplaner, beide ausgedacht, mit Beispieldaten und frei lizenzierten Pflanzenfotos (CC0, iNaturalist).
+
 ## Warum
 
 KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Wenn deine App ein eigenes Gesicht haben soll und du die Richtung sehen willst, bevor gebaut wird, ist dieses Plugin für dich.
