@@ -33,7 +33,7 @@ Jedes Projekt hat seine eigene `.design/dna.json` mit Analyse, Farben, Typografi
 Damit zwei Apps nicht gleich aussehen, entscheidet das Plugin Grund, Hauptfarbe, Formen, Tiefe, Schrift, Navigation und Dichte einzeln. In `~/.claude/unique-mobile-design/stile.json` merkt es sich nur diese Werte je Projekt, ohne Namen und Inhalte, daneben im Ordner `bilder` ein kleines Bild der freigegebenen Startansicht. Beides bleibt auf deinem Rechner. Ein neues Projekt soll in mindestens drei Werten abweichen und wird mit den früheren Bildern verglichen. Willst du eine App-Familie, sag es. Den Ordner kannst du jederzeit löschen.
 
 ## Zufall beim Start
-Jeder neue Entwurf beginnt mit einem Wurf: drei Stilwerte, ein Material und ein Anordnungsprinzip. So starten ähnliche Apps meist an verschiedenen Punkten. Passt ein Wurf nicht zur App, wird er mit Grund verworfen. Einmaligkeit garantiert das nicht.
+Jeder neue Entwurf beginnt mit einem Wurf: drei Stilwerte, ein Material und ein Anordnungsprinzip. So starten ähnliche Apps meist an verschiedenen Punkten. Passt ein Wurf nicht zur App, wird er mit Grund verworfen. Außerdem benennt Claude die naheliegendste Idee und nimmt sie nur, wenn sie nachweislich besser ist. Einmaligkeit garantiert das nicht.
 
 ## Technische Einschränkungen
 - Befehle tragen den Namen des Plugins (`/unique-mobile-design:…`).

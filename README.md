@@ -119,7 +119,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.7.0-355cff
+[version-shield]: https://img.shields.io/badge/version-5.7.1-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install
