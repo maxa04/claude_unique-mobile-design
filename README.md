@@ -16,6 +16,7 @@
 <div align="center">
   <a href="#quick-start">Quick Start</a> &middot;
   <a href="#install">Install</a> &middot;
+  <a href="docs/erster-start.md">Erster Start</a> &middot;
   <a href="docs/befehle.md">Befehle</a> &middot;
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
 </div>
@@ -103,7 +104,11 @@ Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Si
 
 Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
-→ [Erster Start, Schritt für Schritt, mit Dauer und Tokenverbrauch](docs/erster-start.md)
+## Dauer und Verbrauch
+
+Ein Redesign bis zu den Konzeptbildern dauerte in vier Testläufen (kleine Android-App, Opus, Cloud) etwa **9 bis 12 Minuten** und brauchte **66.000 bis 90.000 Ausgabe-Tokens**, nach API-Listenpreis etwa 4,60 bis 6 US-Dollar. Mit einem Abo zählt das gegen dein Limit. Das Bauen danach ist nicht gemessen.
+
+→ [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
 
 ## Beispiel
 
