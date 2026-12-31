@@ -106,7 +106,7 @@ Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Brow
 
 ## Dauer und Verbrauch
 
-Ein Redesign bis zu den Konzeptbildern dauerte in vier Testläufen (kleine Android-App, Opus, Cloud) etwa **9 bis 12 Minuten** und brauchte **66.000 bis 90.000 Ausgabe-Tokens**, nach API-Listenpreis etwa 4,60 bis 6 US-Dollar. Mit einem Abo zählt das gegen dein Limit. Das Bauen danach ist nicht gemessen.
+Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (kleine Android-App, Opus, Cloud). Ohne besondere Vorgaben waren es in vier Testläufen 9 bis 12 Minuten und 66.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 4,60 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Motiv war nach 30 Minuten noch kein Lauf fertig. Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
 
 → [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
 
