@@ -103,6 +103,8 @@ Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Si
 
 Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
+→ [Erster Start, Schritt für Schritt, mit Dauer und Tokenverbrauch](docs/erster-start.md)
+
 ## Beispiel
 
 ```text
