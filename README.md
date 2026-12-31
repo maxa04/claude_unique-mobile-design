@@ -119,7 +119,7 @@ Die Dokumentation beschreibt keinen Knopf zum Aktualisieren in der Desktop-App f
 
 ## Dauer und Verbrauch
 
-Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (kleine Android-App, Opus, Cloud). Ohne besondere Vorgaben waren es in vier Testläufen 9 bis 12 Minuten und 66.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 4,60 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
+Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (Opus, Cloud). Ohne Vorbilder waren es in sieben Testläufen 9 bis 15 Minuten und 57.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 3 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
 
 → [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
 
@@ -159,7 +159,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.9.0-355cff
+[version-shield]: https://img.shields.io/badge/version-5.9.1-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

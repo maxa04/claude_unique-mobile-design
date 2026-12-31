@@ -30,17 +30,17 @@ Wünsche kannst du direkt anhängen, zum Beispiel:
 
 ## Dauer und Tokenverbrauch
 
-Gemessen an vier Redesign-Läufen **nur bis zu den Konzeptbildern**, an derselben kleinen Android-App, in der Cloud mit Opus, Plugin 5.6.0 bis 5.8.0. Der Prüfer-Agent ist enthalten.
+Gemessen an sieben Läufen **nur bis zu den Konzeptbildern** (vier Redesigns derselben kleinen Android-App, drei Entwürfe für andere Apps), in der Cloud mit Opus, Plugin 5.6.0 bis 5.9.0. Der Prüfer-Agent ist enthalten.
 
 **Plane eher 30 Minuten oder mehr ein, wenn du viel Anspruch vorgibst.** Die Tabelle gilt für Läufe ohne besondere Vorgaben. Ein Lauf mit Screenshots als Maßstab und räumlich gerendertem Auto dauerte 37 Minuten: 112.000 Ausgabe-Tokens, 520.000 neu eingelesene und 7,1 Millionen aus dem Cache gelesene Tokens, Gegenwert etwa 7,60 US-Dollar. Deine Antwortzeit bei Rückfragen kommt dazu.
 
 | ohne besondere Vorgaben | Spanne |
 | --- | --- |
-| Laufzeit | etwa 9 bis 12 Minuten |
-| Ausgabe-Tokens | 66.000 bis 90.000 |
-| neu eingelesene Tokens (Cache-Schreiben) | 360.000 bis 490.000 |
-| aus dem Cache gelesene Tokens | 3,2 bis 4,4 Millionen |
-| Gegenwert nach API-Listenpreis, wie Claude Code ihn meldet | etwa 4,60 bis 6 US-Dollar |
+| Laufzeit | etwa 9 bis 15 Minuten |
+| Ausgabe-Tokens | 57.000 bis 90.000 |
+| neu eingelesene Tokens (Cache-Schreiben) | 220.000 bis 490.000 |
+| aus dem Cache gelesene Tokens | 2,2 bis 4,4 Millionen |
+| Gegenwert nach API-Listenpreis, wie Claude Code ihn meldet | etwa 3 bis 6 US-Dollar |
 
 - Die erste Rückfrage kommt nach etwa 20 Sekunden und kostet etwa 2.400 Ausgabe-Tokens.
 - Mit einem Abo (Pro, Max) zahlst du nicht pro Lauf, der Verbrauch zählt aber gegen dein Limit. Wie viel Prozent das sind, hängt vom Abo ab und wurde nicht gemessen.

@@ -21,6 +21,6 @@ Achte besonders auf:
 
 Bei Konflikten zählt die Tabelle „Prioritäten“ in `${CLAUDE_PLUGIN_ROOT}/skills/unique-mobile-design/SKILL.md`.
 
-**Urteil:** „bestanden“ nur, wenn der Blindtest App-Art und Blickfang getroffen hat, 1, 2, 3, 5 und 10 mit Ja beantwortet sind und keine Mindestanforderung verletzt ist. Sonst „nicht bestanden“.
+**Urteil:** „bestanden“ nur, wenn der Blindtest App-Art und Blickfang getroffen hat, 1, 2, 3, 5 und 10 mit Ja beantwortet sind keine Mindestanforderung verletzt ist und Material nicht als Textur auf Knöpfen, Reglern oder Navigation liegt und hinter Text nicht unruhig wirkt (Gegenstände, die selbst Daten sind, ausgenommen). Sonst „nicht bestanden“.
 
 Antworte mit: Ergebnis des Blindtests im Wortlaut, Urteil in einem Satz, Tabelle der Fragen, höchstens acht Befunde nach Wirkung mit Stelle und konkreter Verbesserung, was bleiben soll, was du nicht prüfen konntest.

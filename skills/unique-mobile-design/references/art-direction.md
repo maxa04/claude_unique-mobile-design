@@ -19,7 +19,7 @@ Wähle nach Inhalt und Aufgabe, z. B. asymmetrisch, editorial, modular, räumlic
 
 ## 3. Visuelle Qualität (je Screen ausarbeiten)
 **Blickfang:** Jede Hauptansicht hat genau ein Element, das den ersten Blick bekommt, aus dem Zweck der App und möglichst aus ihren echten Daten (eigene Datenform, Gegenstand, Zahl, Fläche). Alles andere ordnet sich in Größe und Farbe unter. Formulare und Einstellungen brauchen keinen.
-**Motiv und Daten verbinden:** Erscheint der Gegenstand im Bild, trägt er möglichst selbst die wichtigste Angabe (z. B. steht das Fahrzeug in seiner Reichweitenanzeige), statt als Schmuck darüber zu stehen.
+**Motiv und Daten verbinden:** Erscheint der Gegenstand im Bild, trägt er möglichst selbst die wichtigste Angabe (z. B. steht das Fahrzeug in seiner Reichweitenanzeige), statt als Schmuck darüber zu stehen. Höchstens eine solche Kodierung je Ansicht. Braucht das Bild einen Erklärsatz oder eine Legende, ist es zu viel.
 **Briefmarken-Test** vor dem Zeigen: Hauptansicht auf 120 px Breite verkleinern und als `design-vorschlag/briefmarke.png` speichern. Beurteilt wird sie vom `design-critic`, bevor er etwas anderes gelesen hat: Was für eine App ist das, was ist der Blickfang? Erkennt er es nicht, Komposition ändern, nicht Details. Beim Redesign zusätzlich neben „Vorher“: anderer Entwurf oder nur umgefärbt? Beim Verbessern und Weiterentwickeln soll die Identität dagegen erkennbar bleiben. Ergebnis im Vorschlag nennen.
 
 Schriftkombination und Stufen · Proportionen und Abstände · Balance und Komposition · Informationshierarchie · Farbklang, Kontrast, Lesbarkeit · Tiefe · Details (Ausrichtung, optische Korrekturen, Zahlen, Umbrüche) · Konsistenz aller Elemente. Jeder Screen wirkt wie ein fertiges Produkt: realistische Daten, alle Zustände.
@@ -31,11 +31,11 @@ Nur die benötigten gestalten, aber projektspezifisch: Buttons, Formulare, Navig
 Entscheide vor dem ersten Bild, woraus die Oberfläche gemacht ist. Das gibt ihr Tiefe und Wert, ohne beliebig zu werden.
 - **Material:** aus Gegenstand und Nutzungssituation der App, Ausgangspunkt ist der Wurf (`stil.md`). Auch „reine Farbfläche“ oder „Papier“ ist ein Material. Keine feste Zuordnung von Branche zu Material.
 - **Licht:** eine Richtung und Stimmung für alle Ansichten. Glanz, Schatten, Lichtkanten und Verläufe folgen ihr. Bei flachem Material übernehmen Farbklang, Schrift und Komposition diese Rolle und müssen entsprechend mehr leisten.
-- **Verteilung:** Das Material sitzt am Blickfang am stärksten und kehrt leiser wieder (Bedienelemente, Hintergrund, Unterseiten). Text steht auf ruhigem Grund; Kontrast an der ungünstigsten Stelle prüfen.
+- **Verteilung:** Das Material sitzt am Blickfang am stärksten und kehrt leiser wieder. An Bedienelementen und Navigation nur als Farbe, Kante und Licht, nie als Textur oder Bild; im Hintergrund und hinter Text höchstens so leise, dass es wie eine Farbfläche liest. Gegenstände im Blickfang, die selbst Daten sind (z. B. ein Objekt je Aufgabe), dürfen Textur und Beschriftung tragen, wenn die Schrift gut lesbar ist. Text steht auf ruhigem Grund; Kontrast an der ungünstigsten Stelle prüfen.
 - **Akzent:** eine führende Akzentfarbe, möglichst aus dem Motiv oder Material. Zustandsfarben (Fehler, Warnung) kommen dazu.
 
 **Motiv mit Qualität:** Ein gezeigter Gegenstand bekommt Volumen, Licht, Schatten und Details in passender Auflösung. Eine einfache flache Zeichnung zählt nur, wenn die ganze App in diesem Stil gezeichnet ist. Wege, je nach Projekt:
-1. Bild des Nutzers (z. B. Foto seines eigenen Gegenstands), wenn die App so etwas hat. Freisteller, Ausschnitt und Fallback ohne Bild mitgestalten.
+1. Bild des Nutzers (z. B. Foto seines eigenen Gegenstands), wenn die App so etwas hat. Freisteller, Ausschnitt und Fallback ohne Bild mitgestalten. Im Konzept mit gewöhnlichen Handyfotos zeigen (uneben beleuchtet, unruhiger Hintergrund); sieht die Ansicht damit nicht gut aus, trägt das Foto den Blickfang nicht.
 2. Selbst gerendertes 3D-Objekt: z. B. three.js in einem temporären Ordner, im Browser als PNG mit transparentem Grund aufnehmen. Fremde Modelle nur mit geklärter Lizenz.
 3. Ausgearbeitete Vektorzeichnung mit mehreren Lichtstufen, Schatten und Spiegelung.
 Ergebnis groß ansehen. Wirkt es unbeholfen, einen anderen Weg oder engeren Ausschnitt wählen, oder ohne Gegenstand über Datenform und Material gestalten. Ein schwaches Motiv ist schlechter als keines. Keine fremden Marken, Logos oder erkennbaren Produktdesigns.
