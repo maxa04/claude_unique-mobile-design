@@ -18,6 +18,7 @@ Nach dem Bauen gilt die Nachbau-Prüfung (`references/art-direction.md`, Abschni
 | --- | --- |
 | `memory.md` | immer: Design DNA lesen und pflegen, Export, automatische Prüfung |
 | `art-direction.md` | vor jedem Entwurf und jeder Umsetzung: Vision, Layout, Komponenten, Effekte, Iteration, Quality Gate |
+| `stil.md` | vor jedem neuen Entwurf: Stilachsen entscheiden und gegen frühere Projekte prüfen |
 | `referenzen.md` | Screenshots, Websites, Apps oder Markenmaterial als Referenz vorliegen |
 | `setup.md` | ein neues Projekt beginnt oder `design-setup` läuft |
 | `modi.md` | ein Modus verlangt wird oder in der DNA steht |

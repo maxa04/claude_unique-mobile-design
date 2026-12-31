@@ -1,6 +1,6 @@
 # Design Memory, Export, Prüfung
 
-Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DNA eines anderen Projekts lesen oder übernehmen. Skript: `${CLAUDE_SKILL_DIR}/scripts/dna.py` (unter Windows `python` statt `python3`).
+Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DNA eines anderen Projekts lesen oder übernehmen. Projektübergreifend gibt es nur den Stil-Abdruck aus `stil.md`, ohne Inhalte. Skript: `${CLAUDE_SKILL_DIR}/scripts/dna.py` (unter Windows `python` statt `python3`).
 
 ## Regeln
 - Vor jeder Gestaltung `dna.json` lesen, falls vorhanden. Neue Screens benutzen ihre Tokens, Komponenten, Icons, Bewegungen und Navigation.
@@ -8,7 +8,7 @@ Gedächtnis je Projekt: `<projekt>/.design/dna.json` (in Git mitführen). Nie DN
 - Widerspricht ein Wunsch der DNA: den Widerspruch nennen und fragen, ob die DNA geändert werden soll. Nach Zustimmung DNA und Designsystem zusammen aktualisieren.
 
 ## Felder
-`projekt, modus, vision, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], kontraste[{vorn,hinten,min}], freigaben[{datum,zitat}]`
+`projekt, modus, stil{…}, vision, referenzen[], analyse{zweck, zielgruppe, branche, funktionen, szenarien, informationsarchitektur, technik}, plattformen[], charakter, farben{hell{grund,text,akzent,…}, dunkel{…}}, typografie{rolle{familie,groesse,gewicht}}, abstaende[], radien{name:zahl}, geometrie, icons, navigation, komponenten[{name,zweck}], animationen[{name,dauer_ms,kurve,zweck}], interaktionen[], kontraste[{vorn,hinten,min}], freigaben[{datum,zitat}]`
 
 Farbrollen so benennen, dass die Kontrastprüfung sie erkennt: `grund`, `flaeche…` (Hintergründe), `text…`, `fehler…` (4,5:1), `akzent…` (3:1), `auf_<rolle>` für Schrift auf einer Farbe (z. B. `auf_akzent`). Weitere Paare, auch für Zustände und Komponenten, unter `kontraste`.
 

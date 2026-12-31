@@ -46,7 +46,7 @@ def lade(projekt):
 def geruest(projekt):
     p = datei(projekt).resolve()
     return {"projekt": p.parent.parent.name, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
-            "vision": "", "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
+            "vision": "", "stil": {}, "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "kontraste": [], "freigaben": []}
 
@@ -173,7 +173,7 @@ def export(projekt):
     ziel.mkdir(parents=True, exist_ok=True)
     kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
     inhalte = {
-        "design-dna.md": kopf + _abschnitte(d, ["vision", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
+        "design-dna.md": kopf + _abschnitte(d, ["vision", "stil", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",
         "tokens.json": json.dumps(_tokens(d), ensure_ascii=False, indent=2) + "\n",
         "tokens.css": _css(d),
