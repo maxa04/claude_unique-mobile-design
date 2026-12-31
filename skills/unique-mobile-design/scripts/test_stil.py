@@ -1,5 +1,8 @@
+import contextlib
+import io
 import json
 import os
+import random
 import tempfile
 import unittest
 from pathlib import Path
@@ -59,6 +62,24 @@ class Stil(unittest.TestCase):
         self.datei.write_text("kaputt", encoding="utf-8")
         self.assertEqual(2, stil.main(["merken", str(self.a), *FLACH]))
         self.assertEqual("kaputt", self.datei.read_text(encoding="utf-8"))
+
+    def wurf(self, seed):
+        aus = io.StringIO()
+        with contextlib.redirect_stdout(aus):
+            self.assertEqual(0, stil.main(["wuerfeln"], zufall=random.Random(seed)))
+        return dict(z.split("=", 1) for z in aus.getvalue().split())
+
+    def test_wurf_hat_drei_erlaubte_achsen_und_eine_anordnung(self):
+        for seed in range(50):
+            w = self.wurf(seed)
+            self.assertIn(w.pop("anordnung"), stil.ANORDNUNGEN)
+            self.assertEqual(3, len(w), w)
+            self.assertNotIn("dichte", w)
+            self.assertTrue(all(v in stil.ACHSEN[a] for a, v in w.items()), w)
+
+    def test_wuerfe_unterscheiden_sich_und_speichern_nichts(self):
+        self.assertGreater(len({self.wurf(s)["anordnung"] for s in range(50)}), 5)
+        self.assertFalse(self.datei.exists())
 
 
 if __name__ == "__main__":

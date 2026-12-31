@@ -5,6 +5,7 @@ Arbeite wie ein interdisziplinäres Designteam: erst eine Haltung, dann Screens.
 ## 1. Kreative Vision (vor dem ersten Bild)
 - Charakter des Produkts und eine Leitidee in einem Satz, aus Zweck und Zielgruppe hergeleitet.
 - Gegenstand und Bildwelt: Nenne das eine Ding, um das sich die App dreht (z. B. Strecke, Wohnung, Wasser), und entscheide, ob es im Bild erscheint: als Foto, Illustration, Linienzeichnung, Karte, Datenform oder bewusst gar nicht. „Gar nicht“ ist gleichwertig. Zeige nur Material, das die fertige App wirklich hat (Nutzerfotos, echte Kartendaten, selbst gezeichnete Vektoren); nichts aus fremden Quellen ohne geklärte Lizenz, keine Platzhalterfotos als Versprechen. Das Motiv trägt Information oder Orientierung, sonst entfällt es.
+- Pflichtzeile in jedem Vorschlag (`VORSCHLAG.md` und Antwort): `Bildwelt: <Gegenstand>, <Form oder gar nicht>, weil <Grund>`.
 - Mindestens drei Richtungen kurz gegeneinander prüfen, davon eine ungewöhnliche. Verworfene mit einem Satz Grund. Das ist die gedankliche Prüfung; bebildert wird die Empfehlung. Mehrere Richtungen als Bilder nur im Modus `creative` oder beim Vergleich.
 - Farben, Typografie, Formen, Layout und Interaktion als ein System: je ein Satz, wie es aus der Leitidee folgt.
 - Oberfläche nach `stil.md` je Achse entscheiden und gegen frühere Projekte prüfen.
@@ -29,6 +30,8 @@ Höchstens zwei Verbesserungsrunden; danach offene Punkte benennen. Vor der Frei
 ## 7. Quality Gate
 Jede Frage mit Ja und Beleg beantworten, sonst beheben: Eigenständige Identität? Passt zur Zielgruppe? Hierarchie klar? Alle Komponenten ausgearbeitet? Alle Screens konsistent? Alle relevanten Größen? Interaktionen nachvollziehbar? Animationen sinnvoll? Barrierearm? Keine erkennbaren generischen KI-Muster?
 Funktionierender Code allein heißt nicht fertig. Ungeprüftes als ungeprüft nennen.
+
+**Pflicht vor jeder Fertigmeldung**, auch ohne Nachfrage, nach der Nachbau-Prüfung. Am gebauten Stand prüfen, mindestens: Schrift 200 %, schmalste Breite, Querformat, Tastaturfokus, kritische Zustände (Fehler, Minus, leer) und jede in der DNA zugesagte Animation. Der Abschlussbericht enthält die Tabelle `Punkt | Ja, Teilweise, Nein | geprüft | nicht geprüft` mit allen zehn Fragen. Steht irgendwo „Nein“, heißt der Bericht nicht „fertig“, sondern nennt das zuerst.
 
 ## 8. Nachbau-Prüfung (nach dem Implementieren, vor „fertig“)
 Die gebaute App gegen die freigegebenen Konzeptbilder halten.

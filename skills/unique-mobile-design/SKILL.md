@@ -11,7 +11,7 @@ Gilt für jede Änderung an der Oberfläche, auch für kleine.
 2. Erstelle einen Vorschlag mit Konzeptbildern (gerenderte PNG, bei Überarbeitungen Vorher/Nachher) im Ordner `design-vorschlag/` und zeige die Bilder. Kannst du keine Bilder erzeugen, übergib die HTML-Vorschau und sage das.
 3. Höre dann auf und warte. Baue oder ändere Produktcode erst, wenn der Nutzer nach den Bildern zugestimmt hat. „Bau direkt“ in der ersten Anfrage ist keine Zustimmung.
 
-Nach dem Bauen gilt die Nachbau-Prüfung (`references/art-direction.md`, Abschnitt 8): Screenshots der App gegen die freigegebenen Konzeptbilder.
+Nach dem Bauen gilt die Nachbau-Prüfung (`references/art-direction.md`, Abschnitt 8): Screenshots der App gegen die freigegebenen Konzeptbilder. Danach, vor jeder Fertigmeldung, das Quality Gate (Abschnitt 7) mit Ergebnistabelle im Abschlussbericht.
 
 ## Steuerung
 | Datei in `${CLAUDE_SKILL_DIR}/references/` | Lesen, wenn |

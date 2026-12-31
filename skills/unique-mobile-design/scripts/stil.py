@@ -5,6 +5,7 @@
   python3 stil.py merken <projekt> achse=wert …    nach der Freigabe speichern
   python3 stil.py vergessen <projekt>              Eintrag entfernen
   python3 stil.py achsen                           erlaubte Werte
+  python3 stil.py wuerfeln                         zufälliger Startpunkt für einen neuen Entwurf
 
 Datei: ~/.claude/unique-mobile-design/stile.json (oder Umgebungsvariable UMD_STILE).
 Exit: 0 genug Abstand, 1 zu ähnlich, 2 Aufruffehler oder Datei unlesbar.
@@ -12,6 +13,7 @@ Exit: 0 genug Abstand, 1 zu ähnlich, 2 Aufruffehler oder Datei unlesbar.
 import hashlib
 import json
 import os
+import random
 import sys
 from pathlib import Path
 
@@ -25,6 +27,11 @@ ACHSEN = {
     "dichte": ["luftig", "mittel", "dicht"],
 }
 MINDESTABSTAND = 3
+ANORDNUNGEN = [
+    "zeitachse", "raum-oder-grundriss", "flaechen-nach-groesse", "kreis-oder-zifferblatt", "tabelle-oder-register",
+    "stapel-oder-faecher", "typografische-liste", "karte-oder-leinwand", "ein-objekt-im-mittelpunkt",
+    "spalten-oder-bahnen", "gespraech-oder-satz", "regal-oder-faecher-raster",
+]
 
 
 def datei():
@@ -67,7 +74,16 @@ def zu_aehnlich(daten, projekt, werte):
     return funde
 
 
-def main(argv):
+def wuerfle(zufall):
+    achsen = zufall.sample([a for a in ACHSEN if a != "dichte"], 3)
+    return {**{a: zufall.choice(ACHSEN[a]) for a in achsen}, "anordnung": zufall.choice(ANORDNUNGEN)}
+
+
+def main(argv, zufall=None):
+    if argv == ["wuerfeln"]:
+        for name, wert in wuerfle(zufall or random.SystemRandom()).items():
+            print(f"{name}={wert}")
+        return 0
     if argv == ["achsen"]:
         for achse, werte in ACHSEN.items():
             print(f"{achse}: {', '.join(werte)}")

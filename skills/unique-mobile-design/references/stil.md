@@ -6,6 +6,13 @@ Verschiedene Ideen reichen nicht, wenn die Oberfläche dieselbe bleibt. Vor jede
 
 Erlaubte Werte: `python3 ${CLAUDE_SKILL_DIR}/scripts/stil.py achsen`
 
+## Würfeln: der Startpunkt ist Zufall
+Ohne Zufall wählt dasselbe Modell bei ähnlicher App gern dieselbe Lösung. Vor jedem neuen Entwurf oder Redesign (nicht bei neuen Screens zu einer freigegebenen DNA) zuerst `stil.py wuerfeln` ausführen.
+- Die drei gewürfelten Stilwerte gelten als Ausgangspunkt: von dort aus entwerfen und aus der App begründen.
+- Die gewürfelte `anordnung` ist eine der zu prüfenden Richtungen und wird empfohlen, wenn sie die häufigste Aufgabe mindestens so gut löst. Sie ist auch dann zu durchdenken, wenn eine andere Idee näher liegt.
+- Verwerfen nur mit konkretem Grund (Lesbarkeit, Plattform, Zweck, Marke, häufigste Aufgabe), nicht aus Geschmack. Ein verworfener Stilwert wird neu gewürfelt, bei der Anordnung höchstens zweimal.
+- Im Vorschlag nennen: Wurf, was übernommen und was warum verworfen wurde.
+
 ## Die beiden Standards
 Wer generische Muster nur vermeidet, landet leicht beim Gegenmuster. Beides gilt als unentschieden, bis es aus der App begründet ist:
 - **Erster Standard:** Verlauf im Kopf, gerundete Karten, schwebende Tableiste, runder Plus-Knopf.

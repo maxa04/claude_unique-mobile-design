@@ -6,7 +6,7 @@
 3. Konzeptbilder zeigen. Gebaut wird erst nach deiner Zustimmung.
 4. Umsetzen, kritisch bewerten, in höchstens zwei Runden verbessern.
 5. Screenshots der gebauten App gegen die Konzeptbilder halten und Abweichungen beheben.
-6. Vor dem Abschluss das Quality Gate durchlaufen.
+6. Vor jeder Fertigmeldung das Quality Gate durchlaufen und das Ergebnis als Tabelle zeigen.
 
 ## Prioritäten
 | Bereich | Gewicht |
@@ -31,6 +31,9 @@ Jedes Projekt hat seine eigene `.design/dna.json` mit Analyse, Farben, Typografi
 
 ## Stil-Abdruck
 Damit zwei Apps nicht gleich aussehen, entscheidet das Plugin Grund, Hauptfarbe, Formen, Tiefe, Schrift, Navigation und Dichte einzeln. In `~/.claude/unique-mobile-design/stile.json` merkt es sich nur diese Werte je Projekt, ohne Namen und Inhalte. Ein neues Projekt soll in mindestens drei davon abweichen. Willst du eine App-Familie, sag es. Die Datei kannst du jederzeit löschen.
+
+## Zufall beim Start
+Jeder neue Entwurf beginnt mit einem Wurf: drei Stilwerte und ein Anordnungsprinzip. So starten ähnliche Apps meist an verschiedenen Punkten. Passt ein Wurf nicht zur App, wird er mit Grund verworfen. Einmaligkeit garantiert das nicht.
 
 ## Technische Einschränkungen
 - Befehle tragen den Namen des Plugins (`/unique-mobile-design:…`).
