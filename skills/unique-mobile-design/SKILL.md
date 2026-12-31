@@ -21,7 +21,7 @@ Nach dem Bauen gilt die Nachbau-Prüfung (`references/art-direction.md`, Abschni
 | `art-direction.md` | vor jedem Entwurf und jeder Umsetzung: Vision, Material und Licht, Layout, Komponenten, Feinschliff, Quality Gate |
 | `stil.md` | vor jedem neuen Entwurf: Stilachsen entscheiden und gegen frühere Projekte prüfen |
 | `referenzen.md` | Screenshots, Websites, Apps oder Markenmaterial als Referenz vorliegen |
-| `setup.md` | ein neues Projekt beginnt oder `design-setup` läuft |
+| `setup.md` | ein neues Projekt oder Redesign beginnt (geführtes Setup mit Bildern anbieten) oder `design-setup` läuft |
 | `modi.md` | ein Modus verlangt wird oder in der DNA steht |
 | `vergleich-evolution.md` | Konzepte verglichen oder ein Design weiterentwickelt wird |
 

@@ -46,6 +46,7 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 ## Funktionen
 
 - **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
+- **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
 - **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
 - **Nicht zweimal dasselbe:** Jeder Entwurf startet mit einem Zufallswurf und wird mit den Bildern deiner früheren Projekte verglichen.
@@ -64,6 +65,7 @@ Für eine einzelne Farbe oder einen Abstand ist es zu viel. Es ersetzt auch kein
 ```text
 /unique-mobile-design:design            neue App oder neuer Screen: Konzept mit Bildern
 /unique-mobile-design:design-redesign   bestehende App: Vorher und Nachher
+/unique-mobile-design:design-setup      geführt: Schritt für Schritt mit Beispielbildern
 /unique-mobile-design:design-audit      Design prüfen, ohne etwas zu ändern
 ```
 
@@ -119,7 +121,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.7.1-355cff
+[version-shield]: https://img.shields.io/badge/version-5.8.0-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

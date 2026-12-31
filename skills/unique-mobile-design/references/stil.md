@@ -25,4 +25,4 @@ Wer generische Muster nur vermeidet, landet leicht beim Gegenmuster. Alle drei g
 3. Nach der Freigabe: `stil.py merken <projekt> … --bild <startansicht.png>` mit denselben Angaben, das Bild etwa 240 px breit und nur mit Beispieldaten. Zu ähnliche Stile lehnt das Skript ab; `--familie` nur, wenn der Nutzer eine App-Familie will. Die Werte stehen auch in der DNA unter `stil`.
 4. Gespeichert werden nur diese Werte und das kleine Startbild, ohne Projektnamen, lokal in `~/.claude/unique-mobile-design/`. Beim ersten Speichern dem Nutzer sagen; will er kein Bild ablegen, `--bild` weglassen.
 
-Ausnahmen, offen benannt: Der Nutzer will eine App-Familie; eine vorhandene Marke oder Plattformkonvention legt eine Achse fest. Barrierefreiheit geht immer vor. Kann das Skript nicht laufen, das sagen und nur die drei Standards prüfen.
+Ausnahmen, offen benannt: Der Nutzer hat den Wert selbst gewählt (z. B. im Setup) oder will eine App-Familie; eine vorhandene Marke oder Plattformkonvention legt eine Achse fest. Barrierefreiheit geht immer vor. Kann das Skript nicht laufen, das sagen und nur die drei Standards prüfen.

@@ -144,6 +144,14 @@ class Stil(unittest.TestCase):
             self.assertEqual(2, stil.main(["pruefen", str(self.a), *FLACH]))
         self.assertIn("leer", err.getvalue())
 
+class Tafeln(unittest.TestCase):
+    def test_jede_achse_hat_eine_bildtafel_und_steht_im_setup(self):
+        wurzel = Path(stil.__file__).resolve().parent.parent
+        setup = (wurzel / "references" / "setup.md").read_text(encoding="utf-8")
+        for name in stil.WURF:
+            self.assertGreater((wurzel / "beispiele" / f"{name}.jpg").stat().st_size, 5000, name)
+            self.assertIn(f"{name}.jpg", setup)
+
 
 if __name__ == "__main__":
     unittest.main()
