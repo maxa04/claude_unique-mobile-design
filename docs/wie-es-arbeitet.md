@@ -4,7 +4,7 @@
 
 1. **Verstehen:** Projekt lesen und einen Steckbrief füllen: Aufgabe, Menschen, Situation, Rhythmus, Folgen von Fehlern, Inhalte, Welt, Ton, Vorhandenes, Plattform. Jede Zeile trägt ihre Quelle.
 2. **Erwartungen klären:** Was kennen Nutzer solcher Apps schon? Das bleibt, außer der Steckbrief spricht dagegen.
-3. **Ableiten:** Zehn Entscheidungen, vom Aufbau der Hauptansicht bis zur Wortwahl, jede mit Grund aus dem Steckbrief. Ohne Grund gilt der Plattformstandard.
+3. **Ableiten:** Zehn Entscheidungen, vom Aufbau der Hauptansicht bis zur Wortwahl, jede mit Grund aus dem Steckbrief. Ohne Grund gilt der Plattformstandard. Dann entsteht zuerst ein schmuckloser Arbeitsentwurf, der die Aufgabe löst, und erst danach das Aussehen. Es darf nichts verdrängen, was der Arbeitsentwurf gezeigt hat.
 4. **Konzept:** wichtige Ansichten als Konzeptbilder, geprüft von einem unabhängigen Prüfer.
 5. **Freigabe:** bei neuer visueller Richtung wird erst nach deinem Ja gebaut.
 6. **Umsetzen:** Geschäftslogik und Architektur bleiben erhalten.
@@ -41,7 +41,7 @@ Das Konzept greift Ideen anderer Design-Skills auf: die Verankerung im Gegenstan
 ## Technische Einschränkungen
 
 - Befehle tragen den Namen des Plugins (/unique-mobile-design:…).
-- Konzeptbilder benötigen ein Bildwerkzeug oder einen Browser; sonst eine HTML-Vorschau liefern und die Einschränkung nennen.
+- Konzeptbilder benötigen ein Bildwerkzeug oder einen Browser; sonst gibt es eine HTML-Vorschau mit Hinweis.
 - Die Freigabe vor dem Bauen ist eine Anweisung an Claude, keine technische Schreibsperre.
 - dna.py braucht Python 3. Seine Prüfungen sind Textsuchen und Rechenregeln und ersetzen das visuelle Prüfen nicht.
 - Ohne echte Screenshots ist die Nachbau-Prüfung ungeprüft.

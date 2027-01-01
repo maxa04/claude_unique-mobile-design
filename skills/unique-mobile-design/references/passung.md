@@ -57,7 +57,7 @@ Nenne als Wert etwas Zeichenbares (Farbwert, Schriftname, Maß). „Modern“, �
 
 ## 4. Arbeitsentwurf: erst die Aufgabe lösen
 
-Entwirf Startansicht und wichtigste Folgeansicht zuerst schmucklos und rendere sie einmal: ein Grund, eine Schrift, echte Inhalte, keine Bilder außer solchen, die Inhalt sind. Er bleibt intern. Bessere nach, bis jeder Punkt stimmt:
+Entwirf Startansicht und wichtigste Folgeansicht zuerst schmucklos und rendere sie nach `design-vorschlag/kontrolle/arbeitsentwurf-*.png`: ein Grund, eine Schrift, echte Inhalte, keine Bilder außer solchen, die Inhalt sind. Dieser Arbeitsentwurf bleibt intern. Bessere nach, bis jeder Punkt stimmt:
 
 | Punkt | Ziel |
 | --- | --- |

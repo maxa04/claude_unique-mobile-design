@@ -16,6 +16,7 @@ Bestimme je Ansicht: Primärinformation, Primäraktion, Nebeninformation, selten
 
 ## 3. Konzeptbilder
 
+- ohne Bildwerkzeug: HTML-Vorschau in `design-vorschlag/` liefern und die Prüfung am Bild als „ungeprüft“ nennen
 - bei iOS und Android ein Entwurf auf der Plattform, die der Steckbrief nahelegt, sonst iOS
 - echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen (Desktop: ganzes Fenster, siehe `stile.md`)
 - realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild); beim Redesign dieselben wie vorher, neu erfundene nennst du
@@ -40,13 +41,13 @@ Der erste Render ist ein Entwurf. Sieh dir jede Ansicht normal und stark verklei
 | Platz | keine Lücke ohne Grund; freier Platz geht an das Wichtigste. Unter kurzen Listen darf er bleiben. |
 | Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und gleich gestaltet. |
 
-Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nutzerwunsch, gewählter Stil, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
+Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nach jeder gilt die Gegenprobe (`passung.md`, Abschnitt 5). Nutzerwunsch, gewählter Stil, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
 
 ## 5. Prüfung vor der Freigabe
 
-Lege Steckbrief und Ableitungstabelle als `design-vorschlag/begruendung.md` ab. Starte den Agenten `design-critic` nur mit Pfaden: zuerst die Ansichten, dann die Begründung und die Kontrollbilder (kleinster und größter Fall, leer, große Schrift; in `design-vorschlag/kontrolle/`). Legt der Nutzer die Dateien genau fest, kommen Begründung und Kontrollbilder in einen temporären Ordner. Beschreibe das Design im Auftrag nicht, sonst ist sein Ersteindruck wertlos. Ohne Agenten beantworte seine Fragen selbst und kennzeichne das Ergebnis als Selbstprüfung.
+Lege Steckbrief und Ableitungstabelle als `design-vorschlag/begruendung.md` ab. Starte den Agenten `design-critic` nur mit Pfaden: zuerst die Ansichten, dann die Begründung und die Kontrollbilder (Arbeitsentwurf, kleinster und größter Fall, leer, große Schrift; in `design-vorschlag/kontrolle/`). Legt der Nutzer die Dateien genau fest, kommen Begründung und Kontrollbilder in einen temporären Ordner. Beschreibe das Design im Auftrag nicht, sonst ist sein Ersteindruck wertlos. Ohne Agenten beantworte seine Fragen selbst und kennzeichne das Ergebnis als Selbstprüfung.
 
-Vor der Freigabe behebst du jedes „Nein“ bei den Fragen 1 bis 7 und jeden kritischen Mangel (Bedienung, Lesbarkeit, Kontrast, fehlende Funktion). Ändere dafür die Zeile der Ableitungstabelle, aus der der Fehler kommt, und rendere neu. Der Rest bleibt sichtbar offen.
+Vor der Freigabe behebst du jedes „Nein“ bei den Fragen 1 bis 7 und jeden kritischen Mangel (Bedienung, Lesbarkeit, Kontrast, fehlende Funktion, Motiv verdrängt Antwort, Überblick oder Eingabe). Ändere dafür die Zeile der Ableitungstabelle, aus der der Fehler kommt, und rendere neu. Der Rest bleibt sichtbar offen.
 
 ## 6. Nachbau prüfen
 

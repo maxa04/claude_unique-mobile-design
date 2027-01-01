@@ -45,7 +45,7 @@ Jedes Gerät bekommt seinen eigenen Aufbau statt einer gestreckten Handy-Ansicht
 
 **Automatisch** ist der Standard. Du bekommst genau einen Vorschlag, der frei aus deiner App entsteht und an keine Stilliste gebunden ist. So verschieden fällt das aus:
 
-![Vier Apps mit je zwei Ansichten: Gießplan mit großen Abhaken-Flächen, Schichtübergabe einer Bar mit Kassenlade und Bierdeckeln, Medikamentenplan als blaue Tablettenbox, Dienstplan als Monatsplan mit aufgeklapptem nächsten Dienst](docs/bilder/vier-apps.webp)
+![Vier Apps mit je zwei Ansichten: Gießplan mit Blumentöpfen zum Abhaken, Schichtübergabe einer Bar mit Bierdeckeln und Kassenfächern, Medikamentenplan mit dem Tag als Tablettenbox, Dienstplan mit dem nächsten Dienst und zwei Wochen Überblick](docs/bilder/vier-apps.webp)
 
 **Manuell** wählst du den Stil selbst. Inhalte, Gewichtung und Worte kommen weiter aus deiner App; der Stil bestimmt Aussehen, Navigation und typischen Aufbau. Dieselbe Gieß-App in neun Systemstilen:
 
@@ -99,7 +99,7 @@ Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entsc
 
 Für kleine Änderungen an einem freigegebenen Design brauchst du den ganzen Ablauf nicht. Das Plugin ersetzt weder Tests mit echten Nutzern noch Prüfungen auf echten Geräten.
 
-Ehrlich zum Stand: In [Blindvergleichen](vergleichstest/README.md) bewertete ein anderes KI-Modell Version 6 gleichauf mit Version 5. Ein Vergleich ganz ohne Plugin und eine Bewertung durch Menschen fehlen noch.
+Ehrlich zum Stand: Im [Blindvergleich](vergleichstest/README.md) mit Entwürfen ganz ohne Plugin gab es an vier Aufgaben einen Gleichstand (4,2 zu 4,2 von 5). Mit Plugin passten die Entwürfe besser zur Aufgabe, ohne Plugin sahen sie etwas besser aus. Den Vorteil bringt das Plugin also eher im Ablauf: gewählter Stil, begründete Entscheidungen, Freigabe vor dem Bauen und eine Design DNA für alle weiteren Ansichten. Bewertet hat ein KI-Modell; ein Urteil von Menschen fehlt.
 
 ## Install
 

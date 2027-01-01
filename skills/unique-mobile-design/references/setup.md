@@ -15,7 +15,7 @@ Dann höchstens eine Frage pro Nachricht, nur soweit noch offen:
 6. Dicht oder ruhig?
 7. Gewohnte Navigation, Referenz-Apps, No-Gos?
 
-Nenne bei jeder Frage, was nach Steckbrief und gewähltem Stil am besten passt und warum. Tafeln in `beispiele/` zeigen Möglichkeiten, keine Vorlagen: stile, grund, farbe, form, tiefe, material, schrift, dichte, anordnung, navigation (je `.jpg`). Hör auf, sobald es für einen guten Entwurf reicht.
+Nenne bei jeder Frage, was nach Steckbrief und gewähltem Stil am besten passt und warum. Tafeln in `beispiele/` zeigen Möglichkeiten, keine Vorlagen: stile, stile-frei, grund, farbe, form, tiefe, material, schrift, dichte, anordnung, navigation (je `.jpg`). Hör auf, sobald es für einen guten Entwurf reicht.
 
 ## Übergabe
 

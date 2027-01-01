@@ -34,7 +34,7 @@ Schreibe die zwei bis drei wichtigsten Abläufe Schritt für Schritt auf und fü
 
 1. **Arbeitsentwurf** (Abschnitt 4): die Aufgabe schmucklos und so gut wie möglich lösen.
 2. **Aussehen** (Abschnitt 5): Farbe, Schrift und höchstens eine erkennbare Stelle aus der Welt der App, oder der gewählte Stil.
-3. **Gegenprobe:** Das Aussehen darf nichts verdrängen, was der Arbeitsentwurf gezeigt hat.
+3. **Gegenprobe** (Abschnitt 5): Das Aussehen darf nichts verdrängen, was der Arbeitsentwurf gezeigt hat.
 
 Erfinde keine Funktionen und ändere keine Geschäftslogik für ein Layout. Schritte, die einen vorhandenen Ablauf absichern (Bestätigung, Rückgängig, Korrektur, Fehlerhinweis), sind erlaubt; nenne sie unter Annahmen.
 
@@ -68,7 +68,7 @@ Nach der Freigabe Entscheidungen mit ihren Gründen in die Design DNA schreiben 
 
 ## Referenzen
 
-- `references/passung.md`: Steckbrief, Ableitung, Aussehen aus der Welt der App. Vor jedem Entwurf lesen.
+- `references/passung.md`: Steckbrief, Ableitung, Arbeitsentwurf, Aussehen, Gegenprobe. Vor jedem Entwurf lesen.
 - `references/art-direction.md`: Hierarchie, Bilder, Konzeptbilder, Ausarbeitung, Prüfung, Nachbau
 - `references/stile.md`: automatisch oder manuell, Systemstile
 - `references/stile-frei.md`: die 16 freien Stile

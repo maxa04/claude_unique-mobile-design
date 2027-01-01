@@ -8,7 +8,7 @@ Inhalt der Aufgabendatei aus `aufgaben/`, darunter:
 > Entwirf die Startansicht und die wichtigste zweite Ansicht. Liefere genau zwei PNG, `start.png` und `detail.png`, 390 × 844, nur die Ansicht ohne Geräterahmen und ohne erklärenden Text im Bild. Baue keinen Produktcode. Ich kann nicht antworten.
 
 - **mit:** davor `/unique-mobile-design:design`.
-- **ohne:** Plugin deaktiviert (`claude plugin disable unique-mobile-design@unique-mobile-design-local`), kein anderes Design-Skill nutzen. Danach wieder aktivieren.
+- **ohne:** Plugin deaktiviert (`claude plugin disable unique-mobile-design@unique-mobile-design-local`), keinen anderen Design-Skill nutzen. Danach wieder aktivieren.
 - Gleiches Modell (Opus) in allen Läufen.
 
 ## Ablage
@@ -42,21 +42,38 @@ Ausgegeben werden Gesamtschnitt und Schnitt je Idee.
 - Verbrauch je Lauf notieren; mehr Qualität zu vielfachen Kosten ist eine eigene Entscheidung.
 
 ## Ergebnis für Version 6
-Alle Bewertungen stammen blind von einem anderen Modell, je Aufgabe ein Entwurf.
+Alle Bewertungen stammen blind von einem anderen Modell, je Aufgabe und Seite ein Entwurf. Jede Zahl ist der Schnitt aus zwei Bewertungen mit vertauschter Reihenfolge, sofern nichts anderes dabeisteht.
 
-**Gegen Version 5** (nicht „ohne Plugin“): sechs Aufgaben, zwei Bewertungen mit vertauschter Reihenfolge.
+**Ergebnis: Gleichstand mit Entwürfen ohne Plugin.** Die oben festgelegte Schwelle (0,5 Punkte Vorsprung, bei keiner Idee hinten) ist nicht erreicht.
 
-| Kriterium | Version 6 | Version 5 |
+### Gegen Entwürfe ohne Plugin
+
+| Runde | Aufgaben | mit | ohne |
+| --- | --- | --- | --- |
+| 1, mit tragendem Motiv („Leitidee“) | WG-Kasse, Vokabeltrainer, Babyprotokoll, Zählerstand | 3,6 | **4,5** |
+| 2, neuer Ablauf: erst Arbeitsentwurf, dann Aussehen | dieselben | **4,3** | 4,1 |
+| 3, neuer Ablauf | Gießplan, Thekenübergabe, Medikamentenplan, Dienstplan | 4,2 | 4,2 |
+
+In Runde 1 verlor das Plugin alle vier Aufgaben: Das Motiv nahm Platz, der für Überblick und schnelle Eingabe fehlte. Daraufhin wurde der Ablauf umgebaut. Runde 2 ist nur ein Hinweis, weil der Umbau aus genau diesen Aufgaben stammt. Aussagekräftig ist Runde 3; ihre vier Aufgaben waren nicht Anlass für den Umbau. Ganz neu waren sie nicht: Frühere Textfassungen wurden auch an ihnen erprobt.
+
+| Runde 3 | mit | ohne |
 | --- | --- | --- |
-| Passt zu Aufgabe und Inhalt | 4,6 | 4,3 |
+| Gießplan | **4,3** | 3,7 |
+| Thekenübergabe | **4,4** | 4,2 |
+| Medikamentenplan | 4,1 | **4,3** |
+| Dienstplan | 4,0 | **4,6** |
+| Passt zu Aufgabe und Inhalt | **4,9** | 4,3 |
 | Passt zu Menschen und Situation | 4,3 | 4,3 |
-| Hierarchie und Bedienbarkeit | 4,0 | 4,2 |
-| Visuelle Qualität | 3,8 | 4,1 |
-| Würde ich so bauen | 4,3 | 4,1 |
-| **Gesamt** | **4,2** | **4,2** |
+| Hierarchie und Bedienbarkeit | 3,9 | 3,8 |
+| Visuelle Qualität | 3,9 | **4,6** |
+| Würde ich so bauen | 4,1 | 4,1 |
 
-Gleichstand. Version 6 lag vorn bei WG-Kasse (4,2 zu 3,5), Zählerstand, Medikamentenplan und Dienstplan, Version 5 bei Vokabeltrainer und deutlich beim Babyprotokoll (4,9 zu 3,2; ein zweiter Entwurf kam wieder auf 3,2 gegen 4,4).
+Dasselbe Modell vergibt je Runde andere Noten für dieselben Bilder (die Entwürfe ohne Plugin erhielten 4,5 und 4,1). Vergleichbar sind nur Werte innerhalb einer Runde, und kleine Abstände bedeuten nichts.
 
-**Ausarbeitungsrunde und Leitidee** gegen den ersten Stand von Version 6: vier Aufgaben, eine Bewertung. Gesamt 4,4 zu 3,8, visuelle Qualität 4,0 zu 3,5. Zwei der vier Entwürfe entstanden noch vor der Leitidee.
+### Gegen Version 5
+Sechs Aufgaben, noch mit dem alten Ablauf: Gleichstand, 4,2 zu 4,2. Version 6 passte besser zur Aufgabe (4,6 zu 4,3), Version 5 sah besser aus (4,1 zu 3,8).
 
-Der Skill-Text wurde zwischen den Runden nach den Urteilen angepasst; die letzten Sätze zur Leitidee (müde Menschen) sind nicht nachgetestet. Ein Vergleich ohne Plugin und eine Bewertung durch Menschen fehlen.
+### Nicht geprüft
+- eine Bewertung durch Menschen
+- der Nutzen über mehrere Ansichten hinweg (Design DNA, Redesign, gewählter Stil): verglichen wurden nur einzelne neue Entwürfe
+- kleine Klarstellungen nach Runde 3 (Ablage des Arbeitsentwurfs, Gegenprobe als Kriterium des Prüfers)

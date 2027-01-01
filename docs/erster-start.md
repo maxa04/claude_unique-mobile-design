@@ -10,10 +10,10 @@
 
 | Du willst | Befehl |
 | --- | --- |
-| eine neue App oder Ansicht gestalten | /unique-mobile-design:design <was die App tun soll> |
-| eine bestehende App neu gestalten | /unique-mobile-design:design-redesign |
-| den Designstil selbst wählen (iOS, One UI, macOS, …) | /unique-mobile-design:design-style |
-| nur prüfen, nichts ändern | /unique-mobile-design:design-audit |
+| eine neue App oder Ansicht gestalten | `/unique-mobile-design:design <was die App tun soll>` |
+| eine bestehende App neu gestalten | `/unique-mobile-design:design-redesign` |
+| den Designstil selbst wählen (iOS, One UI, macOS, …) | `/unique-mobile-design:design-style` |
+| nur prüfen, nichts ändern | `/unique-mobile-design:design-audit` |
 
 ## 3. Was dann passiert
 
