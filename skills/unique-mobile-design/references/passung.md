@@ -82,6 +82,6 @@ Beispiel Hüttenwanderung: Wegweiser → deren Gelb und kräftige Schrift; Leiti
 
 ## 6. Leitidee wählen
 
-Bei neuer App oder Redesign schreibst du drei Leitideen auf, die sich im Aufbau unterscheiden, und skizzierst die zwei besten als schnelle Bilder der Hauptansicht mit echten Inhalten. Wähle nach dieser Reihenfolge: beantwortet die wichtigste Frage am schnellsten, passt zu Situation und Menschen, hält den größten Fall aus, trifft den Ton. Erst bei Gleichstand gewinnt die mit mehr Atmosphäre. Auffallen allein zählt nicht.
+Bei neuer App oder Redesign schreibst du drei Leitideen auf, die sich im Aufbau unterscheiden, und skizzierst die zwei besten als schnelle Bilder der Hauptansicht mit echten Inhalten. Wähle nach dieser Reihenfolge: beantwortet die wichtigste Frage am schnellsten, passt zu Situation und Menschen, hält den größten Fall aus, trifft den Ton. Erst bei Gleichstand gewinnt die mit mehr Atmosphäre. Auffallen allein zählt nicht. Ideen und Skizzen bleiben intern; gezeigt wird ein Entwurf.
 
 Trägt keine Leitidee, nimm den vertrauten Aufbau und lass Farbe, Schrift und Bilder die Welt zeigen.

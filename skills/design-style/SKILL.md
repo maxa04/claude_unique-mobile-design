@@ -1,7 +1,7 @@
 ---
 name: design-style
 disable-model-invocation: true
-description: Designstil selbst wählen, z. B. iOS, One UI, HyperOS, macOS, Windows, Ubuntu
+description: Designstil selbst wählen, z. B. iOS, One UI, HyperOS, macOS, Windows, Ubuntu, Bento, Retro
 argument-hint: "[stil] [was du gestalten willst]"
 ---
 

@@ -19,7 +19,7 @@
 
 1. Claude liest zuerst Projekt, Funktionen, Plattform, Designvorgaben und vorhandene DNA.
 2. Es fragt nur nach wesentlichen Lücken. Den Stil leitet es automatisch ab, außer du wählst selbst einen.
-3. Es leitet das Design aus einem Steckbrief deiner App ab und nennt zu jeder Entscheidung den Grund. Mehrere Richtungen skizziert es nur, wenn zwei gut begründet sind.
+3. Es leitet das Design aus einem Steckbrief deiner App ab und nennt zu jeder Entscheidung den Grund. Du bekommst genau einen Vorschlag; mehrere nur, wenn du „vergleich“ oder `modus: creative` dazuschreibst.
 4. Es erstellt Konzeptbilder und lässt sie unabhängig prüfen.
 5. Bei einer neuen visuellen Richtung wartet es auf deine Freigabe, bevor Produktcode geändert wird.
 6. Nach der Umsetzung werden Funktion, Screenshots und visuelle Abweichungen geprüft.
@@ -28,7 +28,9 @@ Kleine Änderungen innerhalb einer bereits freigegebenen Design DNA können dire
 
 ## Dauer und Tokenverbrauch
 
-Die Messwerte im README und in bisherigen Testläufen stammen aus Versionen 5.6.0 bis 5.9.0. Sie sind historische Referenzwerte, keine Messung von Version 6. Der tatsächliche Aufwand hängt von Projektgröße, Bildwerkzeugen, Modell und Zahl der Korrekturrunden ab.
+Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (Opus, Cloud). Ohne Vorbilder waren es in sieben Testläufen 9 bis 15 Minuten und 57.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 3 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Gemessen mit den Versionen 5.6.0 bis 5.9.0. Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
+
+Für Version 6 gibt es noch keine Messung in echten Projekten. Der Aufwand hängt von Projektgröße, Bildwerkzeugen, Modell und Zahl der Korrekturrunden ab.
 
 ## Sparsam arbeiten
 

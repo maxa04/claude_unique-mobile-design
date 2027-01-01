@@ -17,7 +17,7 @@ Bestimme je Ansicht: Primärinformation, Primäraktion, Nebeninformation, selten
 ## 3. Konzeptbilder
 
 - echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen (Desktop: ganzes Fenster, siehe `stile.md`)
-- realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild)
+- realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild); beim Redesign dieselben wie vorher, neu erfundene nennst du
 - mindestens Startansicht und wichtigste Folgeansicht (der längste oder fehleranfälligste Schritt des häufigsten Ablaufs, auch wenn es ein Ausnahmefall ist); der heikelste Zustand aus der Zeile „Folgen“ steckt in einer davon oder bekommt ein eigenes Bild. Sind nur zwei Bilder möglich und die Folge gefährlich oder unumkehrbar, zeigt das zweite diesen Zustand
 - bei mehreren Rollen zeigt die Startansicht die Rolle aus der Zeile „Aufgabe“
 - zur eigenen Kontrolle: große Schrift (200 %) für jede Ansicht; kleinster und größter Fall und leerer Zustand, wo die Menge schwankt. Gezeigt nur, wenn sie anders aussehen als erwartet
@@ -39,7 +39,7 @@ Der erste Render ist ein Entwurf. Sieh dir jede Ansicht normal und stark verklei
 | Platz | keine Lücke ohne Grund; freier Platz geht an das Wichtigste. Unter kurzen Listen darf er bleiben. |
 | Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und schlicht. |
 
-Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nutzerwunsch, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
+Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nutzerwunsch, gewählter Stil, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
 
 ## 5. Prüfung vor der Freigabe
 

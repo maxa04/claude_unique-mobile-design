@@ -5,7 +5,7 @@
 1. **Verstehen:** Projekt lesen und einen Steckbrief füllen: Aufgabe, Menschen, Situation, Rhythmus, Folgen von Fehlern, Inhalte, Welt, Ton, Vorhandenes, Plattform. Jede Zeile trägt ihre Quelle.
 2. **Erwartungen klären:** Was kennen Nutzer solcher Apps schon? Das bleibt, außer der Steckbrief spricht dagegen.
 3. **Ableiten:** Zehn Entscheidungen, vom Aufbau der Hauptansicht bis zur Wortwahl, jede mit Grund aus dem Steckbrief. Ohne Grund gilt der Plattformstandard.
-4. **Konzept:** wichtige Ansichten als Konzeptbilder, geprüft von einem unabhängigen Critic.
+4. **Konzept:** wichtige Ansichten als Konzeptbilder, geprüft von einem unabhängigen Prüfer.
 5. **Freigabe:** bei neuer visueller Richtung wird erst nach deinem Ja gebaut.
 6. **Umsetzen:** Geschäftslogik und Architektur bleiben erhalten.
 7. **Nachweisen:** Funktionen testen, echte Screenshots vergleichen, offene Punkte berichten.

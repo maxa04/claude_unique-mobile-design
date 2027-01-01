@@ -15,18 +15,22 @@ Den Schwerpunkt schreibst du dahinter, zum Beispiel `/unique-mobile-design:desig
 
 ## Automatisch oder manuell
 
-**Automatisch** ist der Standard: Das Design entsteht aus deiner App, ohne dass du einen Stil nennen musst.
+**Automatisch** ist der Standard: Das Design entsteht aus deiner App, ohne dass du einen Stil nennen musst. Du bekommst genau einen Vorschlag, und er ist an keinen Stil aus der Liste unten gebunden.
 
-**Manuell** wählst du den Stil mit `/unique-mobile-design:design-style` oder indem du ihn nennst, zum Beispiel `/unique-mobile-design:design Einkaufsliste im Stil von HyperOS`. Aufbau, Inhalte und Worte kommen weiter aus deiner App, der Stil bestimmt das Aussehen.
+**Manuell** wählst du den Stil mit `/unique-mobile-design:design-style` oder indem du ihn nennst, zum Beispiel `/unique-mobile-design:design Einkaufsliste im Stil von HyperOS`. Inhalte, Gewichtung und Worte kommen weiter aus deiner App; der Stil bestimmt Aussehen, Navigation und typischen Aufbau.
 
-![Dieselbe Gieß-App in acht Stilen](../skills/unique-mobile-design/beispiele/stile.jpg)
+![Dieselbe Gieß-App in neun Systemstilen](../skills/unique-mobile-design/beispiele/stile.jpg)
+
+![Dieselbe Gieß-App in 16 freien Stilen](../skills/unique-mobile-design/beispiele/stile-frei.jpg)
 
 | Gruppe | Stile |
 | --- | --- |
 | Handy | `ios`, `material` (Android), `one-ui` (Samsung), `hyperos` (Xiaomi), `nothing-os` |
 | Desktop | `macos`, `windows`, `ubuntu` (GNOME), `kde` |
 | Je Plattform der eigene | `system` |
-| Frei | `schlicht`, `redaktionell`, `technisch`, `verspielt`, `greifbar`, `plakativ` |
+| Frei | `schlicht`, `redaktionell`, `technisch`, `verspielt`, `greifbar`, `plakativ`, `bento`, `glas`, `weich`, `kino`, `edel`, `natürlich`, `handgezeichnet`, `retro`, `bauhaus`, `industriell` |
+
+Was jeden freien Stil ausmacht, wofür er passt und wo seine Grenze liegt, steht in der [Stilbeschreibung](../skills/unique-mobile-design/references/stile-frei.md).
 
 Stile lassen sich mischen („One UI, aber kantiger“) oder in eigenen Worten beschreiben. Willst du Farbe, Form, Schrift und Dichte einzeln bestimmen, sag das bei `design-style`: Dann fragt Claude Schritt für Schritt, meist mit einer Bildtafel. „Entscheide du“ und „fertig“ gehen immer.
 
