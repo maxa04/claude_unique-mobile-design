@@ -28,8 +28,9 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 
 8. Sind Hierarchie und wichtigste Aktion eindeutig?
 9. Stimmen Schriftgrößen (auch in Knöpfen), Kontrast von Text und Bedienelementen (rechnen), Abstände und Umbrüche, in allen Ansichten gleich sorgfältig?
-10. Sind Plattform, Größen, Zustände und Zugänglichkeit berücksichtigt?
-11. Ist es mit der vorhandenen Technik baubar, und sind alle Funktionen noch da?
+10. Wirkt es fertig gestaltet: Aktuelles (falls vorhanden) am kräftigsten, Erledigtes leiser, klare Farb- und Größenstufen, ausgearbeitete Bilder, einheitliche Tiefe, keine Lücken ohne Grund?
+11. Sind Plattform, Größen, Zustände und Zugänglichkeit berücksichtigt?
+12. Ist es mit der vorhandenen Technik baubar, und sind alle Funktionen noch da?
 
 Antworte je Frage mit Ja, Teilweise, Nein oder Nicht prüfbar, mit Beleg. Ähnlichkeit mit anderen Apps ist kein Befund. „Könnte mutiger sein“ ist nur einer, wenn Ton oder festgelegte Stärke es verlangen.
 

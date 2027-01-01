@@ -1,0 +1,2 @@
+# Dienstplan
+Android- und iOS-App für rund 30 Pflegekräfte einer Station. Sie sehen mehrmals am Tag kurz nach, wann sie als Nächstes arbeiten und mit wem, oft in der Pause oder abends müde auf dem Sofa. Je Dienst: Datum, Früh, Spät oder Nacht, Uhrzeit, Station, Kolleginnen und Kollegen. Dienste lassen sich zum Tausch anbieten; die andere Person und die Leitung müssen zustimmen. Ein übersehener Dienst fehlt am Bett. Selten: Urlaub beantragen.

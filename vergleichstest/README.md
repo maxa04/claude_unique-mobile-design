@@ -1,6 +1,6 @@
 # Vergleichstest: bringt das Plugin etwas?
 
-Vier sehr verschiedene App-Ideen, je einmal mit und ohne Plugin, blind bewertet. Acht Läufe, jeder in einem **eigenen leeren Ordner** und einer neuen Sitzung.
+Sechs sehr verschiedene App-Ideen, je einmal mit und ohne Plugin, blind bewertet. Zwölf Läufe, jeder in einem **eigenen leeren Ordner** und einer neuen Sitzung.
 
 ## Prompt je Lauf
 Inhalt der Aufgabendatei aus `aufgaben/`, darunter:
@@ -19,6 +19,8 @@ ergebnisse/thekenuebergabe/mit/…
 ergebnisse/thekenuebergabe/ohne/…
 ergebnisse/medikamentenplan/…
 ergebnisse/zaehlerstand/…
+ergebnisse/vokabeltrainer/…
+ergebnisse/dienstplan/…
 ```
 
 ## Bewerten
@@ -33,7 +35,7 @@ Ausgegeben werden Gesamtschnitt und Schnitt je Idee.
 
 ## Lesen des Ergebnisses
 - Festlegen **vorher**: Das Plugin gilt als nützlich, wenn es im Schnitt mindestens 0,5 Punkte vorn liegt und bei keiner Idee hinten.
-- Vier Ideen mit je einem Lauf zeigen eine Richtung, keinen Beweis. Bei knappem Ausgang eine weitere Idee oder zweite Runde.
+- Sechs Ideen mit je einem Lauf zeigen eine Richtung, keinen Beweis. Bei knappem Ausgang eine weitere Idee oder zweite Runde.
 - Kein Vorsprung: Module streichen, nicht neue hinzufügen.
 - Verbrauch je Lauf notieren; mehr Qualität zu vielfachen Kosten ist eine eigene Entscheidung.
 

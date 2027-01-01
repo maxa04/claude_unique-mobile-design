@@ -35,8 +35,8 @@ Erfinde keine Funktionen und ändere keine Geschäftslogik für ein Layout. Schr
 ## 4. Konzept zeigen
 
 1. Rendere die Ansichten nach `references/art-direction.md` und lege sie in `design-vorschlag/` ab; nennt der Nutzer Ort oder Dateinamen, gelten seine.
-2. Sieh jedes Bild an und behebe sichtbare Fehler.
-3. Lass den Agenten `design-critic` prüfen und bessere nach (`art-direction.md`, Abschnitt 4). Seine Fragen stehen in `${CLAUDE_SKILL_DIR}/../../agents/design-critic.md`.
+2. Arbeite sie in zwei Runden aus: ansehen, die schwächsten Stellen beheben, neu rendern (`art-direction.md`, Abschnitt 4).
+3. Lass den Agenten `design-critic` prüfen und bessere nach (`art-direction.md`, Abschnitt 5). Seine Fragen stehen in `${CLAUDE_SKILL_DIR}/../../agents/design-critic.md`.
 4. Zeige dem Nutzer: die Bilder, den Steckbrief in drei bis fünf Sätzen, die Ableitungstabelle, Annahmen und offene Punkte.
 
 **Dann stoppen und auf Freigabe warten.** Vorher keine Produktdateien ändern.
@@ -53,7 +53,7 @@ Lässt sich etwas nicht wie freigegeben bauen, nenne den Konflikt und die nächs
 ## 6. Prüfen und berichten
 
 - **Funktion:** Tests ausführen, wichtige Abläufe durchspielen.
-- **Bild:** Screenshots der laufenden App neben das Konzept legen (`art-direction.md`, Abschnitt 5).
+- **Bild:** Screenshots der laufenden App neben das Konzept legen (`art-direction.md`, Abschnitt 6).
 - **Qualität:** `design-critic`.
 
 Berichte: umgesetzt und nicht umgesetzt, geänderte Dateien, Tests mit Ergebnis, geprüfte Screenshots, offene Risiken. Fehlt ein Werkzeug, heißt der Punkt „ungeprüft“. „Fertig“ gilt nur, wenn Funktionen und Prüfungen bestanden sind.
@@ -63,7 +63,7 @@ Nach der Freigabe Entscheidungen mit ihren Gründen in die Design DNA schreiben 
 ## Referenzen
 
 - `references/passung.md`: Steckbrief, Ableitung, Aussehen aus der Welt der App. Vor jedem Entwurf lesen.
-- `references/art-direction.md`: Hierarchie, Bilder, Konzeptbilder, Prüfung, Nachbau
+- `references/art-direction.md`: Hierarchie, Bilder, Konzeptbilder, Ausarbeitung, Prüfung, Nachbau
 - `references/setup.md`: geführter Stil-Dialog
 - `references/memory.md`: Design DNA, Export, automatische Prüfung mit `${CLAUDE_SKILL_DIR}/scripts/dna.py`
 - `references/modi.md`: Arbeitsmodi
