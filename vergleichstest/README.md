@@ -70,6 +70,20 @@ In Runde 1 verlor das Plugin alle vier Aufgaben: Das Motiv nahm Platz, der für 
 
 Dasselbe Modell vergibt je Runde andere Noten für dieselben Bilder (die Entwürfe ohne Plugin erhielten 4,5 und 4,1). Vergleichbar sind nur Werte innerhalb einer Runde, und kleine Abstände bedeuten nichts.
 
+### Versuch: intern drei Entwürfe, der Prüfer wählt einen
+Nicht Teil von 6.0.0. Vier neue Aufgaben (Völkerbuch, Abholung, Luke, Kniewoche), jede in einer eigenen Sitzung, Messlatte vorher festgelegt. **Nicht bestanden.**
+
+| | mit Auswahl | Vergleich | Kosten je Lauf, mit / Vergleich |
+| --- | --- | --- | --- |
+| gegen einen Lauf ohne Plugin | 3,7 | **4,3** | 4,38 / 0,65 US-Dollar |
+| gegen drei Versuche ohne Plugin | 4,1 | 4,0 | 4,38 / 2,52 US-Dollar |
+
+Gegen den einfachen Lauf lag die Auswahl bei drei von vier Aufgaben hinten, am stärksten bei Hierarchie und Bedienbarkeit (3,3 zu 4,6). Visuell lag sie leicht vorn (4,0 zu 3,8). Gründe, soweit an den Zwischenständen erkennbar (bei drei der vier Aufgaben einsehbar):
+
+- Die drei Entwürfe glichen sich stark, weil sie dieselbe ausgefüllte Ableitungstabelle bekamen.
+- Der Prüfer wählte jedes Mal den am stärksten ausgeschmückten.
+- Die Ansichten waren zu voll, die Tasten zu klein. Die Verbesserung fügte eher hinzu, statt wegzulassen.
+
 ### Gegen Version 5
 Sechs Aufgaben, noch mit dem alten Ablauf: Gleichstand, 4,2 zu 4,2. Version 6 passte besser zur Aufgabe (4,6 zu 4,3), Version 5 sah besser aus (4,1 zu 3,8).
 
