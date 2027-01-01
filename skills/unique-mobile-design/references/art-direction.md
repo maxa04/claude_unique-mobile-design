@@ -16,6 +16,7 @@ Bestimme je Ansicht: Primärinformation, Primäraktion, Nebeninformation, selten
 
 ## 3. Konzeptbilder
 
+- bei iOS und Android ein Entwurf auf der Plattform, die der Steckbrief nahelegt, sonst iOS
 - echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen (Desktop: ganzes Fenster, siehe `stile.md`)
 - realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild); beim Redesign dieselben wie vorher, neu erfundene nennst du
 - mindestens Startansicht und wichtigste Folgeansicht (der längste oder fehleranfälligste Schritt des häufigsten Ablaufs, auch wenn es ein Ausnahmefall ist); der heikelste Zustand aus der Zeile „Folgen“ steckt in einer davon oder bekommt ein eigenes Bild. Sind nur zwei Bilder möglich und die Folge gefährlich oder unumkehrbar, zeigt das zweite diesen Zustand
@@ -37,7 +38,7 @@ Der erste Render ist ein Entwurf. Sieh dir jede Ansicht normal und stark verklei
 | Bilder | falls vorhanden: ein Stil, ein Licht, ein Ausschnitt; das Motiv füllt den Rahmen und ist groß genug, um etwas zu erkennen. Bild und Inhalt bilden eine Fläche, statt als Briefmarke daneben zu kleben. Gezeichnetes hat Licht, Volumen und Einzelheiten. Ein dünnes Umriss-Icon ersetzt kein Bild des Gegenstands. |
 | Flächen | eine Art von Tiefe (Schatten, Stufung oder Kante), überall gleich. Reine Umrisse nur für Nachrangiges und Eingabefelder. |
 | Platz | keine Lücke ohne Grund; freier Platz geht an das Wichtigste. Unter kurzen Listen darf er bleiben. |
-| Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und schlicht. |
+| Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und gleich gestaltet. |
 
 Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nutzerwunsch, gewählter Stil, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
 

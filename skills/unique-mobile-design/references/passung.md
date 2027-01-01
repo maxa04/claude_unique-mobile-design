@@ -57,13 +57,13 @@ Nenne als Wert etwas Zeichenbares (Farbwert, Schriftname, Maß). „Modern“, �
 
 ## 4. Arbeitsentwurf: erst die Aufgabe lösen
 
-Rendere Startansicht und wichtigste Folgeansicht zuerst schmucklos: ein heller Grund, eine Schrift, echte Inhalte, keine Bilder außer solchen, die Inhalt sind. Bessere nach, bis jeder Punkt stimmt:
+Entwirf Startansicht und wichtigste Folgeansicht zuerst schmucklos und rendere sie einmal: ein Grund, eine Schrift, echte Inhalte, keine Bilder außer solchen, die Inhalt sind. Er bleibt intern. Bessere nach, bis jeder Punkt stimmt:
 
 | Punkt | Ziel |
 | --- | --- |
 | Antwort | Oben steht die Antwort auf die wichtigste Frage als ganze Aussage in der Sprache der Nutzer: wer, was, wie viel, bis wann. Niemand muss sie aus Zeichen oder einer Grafik zusammensetzen. |
 | Überblick | Darunter, ohne Wechsel der Ansicht: was noch offen ist, wie es steht, was zuletzt war. Kompakt und der Antwort deutlich untergeordnet. |
-| Nächster Schritt | Die App nutzt, was sie schon weiß, und schlägt ihn vor: der nächste Eintrag, die andere Seite, der übliche Wert. Ein Tipp genügt, der Vorschlag bleibt änderbar. |
+| Nächster Schritt | Die App nutzt, was sie schon weiß, und schlägt ihn vor: der nächste Eintrag, die andere Seite, der übliche Wert. Ein Tipp genügt, der Vorschlag bleibt änderbar. Aus vorhandenen Angaben abgeleitet ist das keine erfundene Funktion. |
 | Eingabe | Die häufigste Eingabe ist auf einer Ansicht fertig. Die passende Tastatur oder Auswahl ist schon offen und mitgezeichnet, Übliches steht zum Antippen bereit, Bekanntes ist ausgefüllt. |
 | Prüfen | Was verglichen werden muss, steht direkt untereinander, Stelle für Stelle. Die App benennt, was nicht stimmt und warum, und bietet die Korrektur als Knopf an. |
 | Erklären | Nach einem Fehler steht da, was verwechselt wurde und was der Unterschied ist, nicht nur die richtige Lösung. |
