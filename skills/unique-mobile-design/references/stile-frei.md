@@ -28,6 +28,6 @@ Lies diese Datei, wenn ein freier Stil gewählt ist oder zur Wahl steht. Tafel: 
 - **Farbe:** Nennt die Zeile keinen Ton, kommt er aus der Welt der App.
 - **Aufbau mitdenken:** Ein Stil ist nicht ein Listenlayout in anderen Farben. Nutze den Aufbau aus der Spalte „Woran man ihn erkennt“.
 - **Navigation:** gewohnter Ort der Plattform, Form des Stils.
-- **Hell und dunkel:** Wo beides möglich ist, zuerst hell; dunkel nur, wenn die App vor allem abends oder im Dunkeln benutzt wird. Die zweite Fassung behält Form, Schrift und Bildart.
+- **Hell und dunkel:** Regel in `stile.md`. Die zweite Fassung behält Form, Schrift und Bildart.
 - **Schrift:** Die genannten Schriften sind frei. Vor dem Einbau Lizenz und deutsche Zeichen prüfen. Fehlt sie im Konzeptbild, nimm Inter für serifenlose, Liberation Serif für Serifen und JetBrains Mono für feste Breite, sonst die ähnlichste, und notiere das.
 - **Rand:** Grund oder Kopf laufen bis unter die Statusleiste.

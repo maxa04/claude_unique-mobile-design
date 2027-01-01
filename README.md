@@ -9,6 +9,7 @@
 <div align="center">
 
 [![Version][version-shield]][version-url]
+[![Lizenz: MIT][license-shield]][license-url]
 [![Claude Code Plugin][plugin-shield]][plugin-url]
 
 </div>
@@ -151,7 +152,7 @@ Fehler und Ideen gern als Issue.
 
 ## Lizenz
 
-Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
+Open Source unter der [MIT-Lizenz](LICENSE). Du darfst das Plugin frei nutzen, ändern und weitergeben, auch kommerziell, solange der Lizenzhinweis erhalten bleibt.
 
 ---
 
@@ -159,5 +160,7 @@ Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
 [version-shield]: https://img.shields.io/badge/version-6.0.0-355cff
 [version-url]: .claude-plugin/plugin.json
+[license-shield]: https://img.shields.io/badge/Lizenz-MIT-355cff
+[license-url]: LICENSE
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

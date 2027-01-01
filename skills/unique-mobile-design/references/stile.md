@@ -27,11 +27,17 @@ Nach der Wahl steht der Stil in der DNA unter `designstil` (Kennung aus dieser D
 - Passt der Stil schlecht zu Menschen oder Situation, nenne den Konflikt in einem Satz, schlage die kleinste Anpassung vor und bleib beim gewählten Stil. Kontrast, Zielgrößen und große Schrift gehen ihm vor.
 - Läuft die App auf einem anderen System als der Stil, bleiben Zurück-Geste, Systemleisten, Tastatur, Auswahl- und Teilen-Dialoge die des echten Systems.
 
+## Mischen und anpassen
+
+- **Zwei Stile:** Der zuerst genannte führt: Aufbau, Navigation, Dichte, Zahlen, Zustände. Der zweite liefert Grund, Farbe, Bilder und Überschriftenschrift. Je Merkmal gilt genau ein Stil, nie ein Mittelwert. Sagt der Nutzer, was er woher will, gilt das. Bei den Grenzen zählt die strengere. Nenne die Aufteilung in einem Satz.
+- **Ein Zusatz** wie „kantiger“ ändert nur dieses Merkmal, aber überall: Blöcke, Knöpfe, Navigation, Dialoge. Alles andere bleibt beim Stil.
+- **Hell oder dunkel** entscheidet die Situation: zuerst hell, dunkel bei Abend, Nacht oder dunklen Räumen, auch gegen den Grund der Stilzeile. Nur wo ein Stil einen dunklen Grund verlangt (`kino`), bleibt er dunkel.
+
 ## Systemstile
 
 Stand Januar 2027. Angaben mit ~ sind Näherungen, nicht amtlich belegt. Vor dem Bauen die offizielle Seite prüfen; weicht sie ab, gilt sie.
 
-`system`: jede Plattform in ihrem eigenen Stil mit Systemakzent und Systemschrift, also iOS auf dem iPhone, Material auf Android, macOS, Windows oder Ubuntu am Rechner. Im Web der Stil des Geräts, sonst `schlicht` mit Systemschrift.
+`system`: jede Plattform in ihrem eigenen Stil mit Systemakzent und Systemschrift, also iOS auf dem iPhone, Material auf Android, macOS, Windows oder Ubuntu am Rechner. Im Web der Stil des Geräts, sonst `schlicht` mit Systemschrift. Zeige je Zielplattform aus dem Steckbrief eine Startansicht. Gleich bleiben Inhalte, Worte, Reihenfolge, Leitidee und Bilder. Auf Android kommt die Palette in der App vom Gerät; im Konzeptbild nimm eine Ausgangsfarbe aus der Welt der App und nenne sie als Annahme.
 
 **Handy**
 
