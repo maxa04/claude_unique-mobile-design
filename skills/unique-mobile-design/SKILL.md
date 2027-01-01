@@ -9,6 +9,8 @@ Ziel ist eine Oberfläche, die zu genau dieser App passt: zu ihrer Aufgabe, ihre
 
 **Vorrang:** Worte des Nutzers → vorhandene Marke und Design DNA → Steckbrief → Plattformstandard → dein Geschmack.
 
+**Zwei Wege:** `automatisch` (Standard) leitet den Look aus der App ab. Bei `manuell` wählt der Nutzer einen Stil wie iOS, One UI, HyperOS, macOS, Windows oder Ubuntu; lies dann `references/stile.md`. Aufbau und Inhalte kommen in beiden Wegen aus der App. Wer keinen Stil nennt, bekommt `automatisch`, ohne Rückfrage; erwähne beim Vorschlag in einem Satz, dass er auch einen Stil wählen kann.
+
 ## 1. Auftrag einordnen
 
 | Auftrag | Vorgehen | Freigabe |
@@ -64,7 +66,8 @@ Nach der Freigabe Entscheidungen mit ihren Gründen in die Design DNA schreiben 
 
 - `references/passung.md`: Steckbrief, Ableitung, Aussehen aus der Welt der App. Vor jedem Entwurf lesen.
 - `references/art-direction.md`: Hierarchie, Bilder, Konzeptbilder, Ausarbeitung, Prüfung, Nachbau
-- `references/setup.md`: geführter Stil-Dialog
+- `references/stile.md`: automatisch oder manuell, alle wählbaren Stile
+- `references/setup.md`: Farbe, Form, Schrift und Dichte einzeln wählen
 - `references/memory.md`: Design DNA, Export, automatische Prüfung mit `${CLAUDE_SKILL_DIR}/scripts/dna.py`
 - `references/modi.md`: Arbeitsmodi
 - `references/referenzen.md`: Vorbilder auswerten

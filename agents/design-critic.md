@@ -20,8 +20,8 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 2. Situation: Klappt die häufigste Handlung bei Licht, Hand, Eile und Sehkraft aus dem Steckbrief? Ist bei Folgenschwerem klar, was genau ausgelöst wird, und ist die Ausnahme leicht erreichbar?
 3. Erwartung: Finden sich Menschen zurecht, die solche Apps kennen? Hat jedes ungewohnte Muster einen Nutzen?
 4. Ton: Treffen die drei Wörter zu, das Nie-Wort nicht?
-5. Zugehörigkeit: Sieht man auch ohne Text, in welche Welt die App gehört, in der Stärke aus der Ableitungstabelle? Bei „leise“ genügen Farbe, Schrift und Worte; begründete Systemoptik ist kein Nein; mit Marke oder DNA zählt deren Welt. Versteht die Zielgruppe die erkennbare Stelle ohne Erklärung? Nenne austauschbare Stellen (könnte jede App sein) und verkleidete (Motiv behindert die Aufgabe).
-6. Herkunft: Hat jede auffällige Entscheidung einen Grund in Steckbrief, Marke, DNA oder Nutzerwunsch, und sieht man ihn im Bild?
+5. Zugehörigkeit: Sieht man auch ohne Text, in welche Welt die App gehört, in der Stärke aus der Ableitungstabelle? Bei „leise“ genügen Farbe, Schrift und Worte; begründete Systemoptik ist kein Nein; ist ein Stil gewählt (`stile.md`), muss er erkennbar sein und die App darin trotzdem; mit Marke oder DNA zählt deren Welt. Versteht die Zielgruppe die erkennbare Stelle ohne Erklärung? Nenne austauschbare Stellen (könnte jede App sein) und verkleidete (Motiv behindert die Aufgabe).
+6. Herkunft: Hat jede auffällige Entscheidung einen Grund in Steckbrief, Marke, DNA, Nutzerwunsch oder Stilwahl (`stile.md`), und sieht man ihn im Bild?
 7. Inhalt: Halten kleinster und größter Fall, längster Text und leerer Zustand?
 
 **Handwerk**

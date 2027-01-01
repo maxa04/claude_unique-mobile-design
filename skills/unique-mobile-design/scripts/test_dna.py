@@ -205,6 +205,13 @@ class Robust(Basis):
         self.assertEqual(0, dna.main(["export", str(self.p)]))
         self.assertIn("große Schrift", (self.p / ".design" / "export" / "design-dna.md").read_text(encoding="utf-8"))
 
+    def test_export_nennt_designstil(self):
+        for eintrag, erwartet in (({"designstil": "one-ui"}, "one-ui"), ({}, "automatisch")):
+            with tempfile.TemporaryDirectory() as o:
+                f = Path(o) / "dna.json"
+                f.write_text(json.dumps({**BEISPIEL, **eintrag}), encoding="utf-8")
+                self.assertIn(f"Designstil: {erwartet}", (dna.export(str(f)) / "design-dna.md").read_text(encoding="utf-8"))
+
     def test_init_vergibt_id(self):
         dna.main(["init", str(self.p)])
         self.assertTrue(dna.lade(self.p)["id"])

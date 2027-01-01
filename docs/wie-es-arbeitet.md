@@ -12,6 +12,10 @@
 
 Kleine Änderungen innerhalb einer freigegebenen Design DNA brauchen keinen vollständigen Konzeptprozess. Neue visuelle Richtungen, neue Navigation oder eine neue Informationsarchitektur schon.
 
+## Zwei Wege
+
+**Automatisch** kommt auch das Aussehen aus dem Steckbrief. **Manuell** wählst du einen Stil; er bestimmt Grund, Formen, Schriftcharakter, Navigation und Bewegung. Inhalte, Gewichtung, Worte und Schutz vor Fehlern kommen in beiden Wegen aus deiner App. Lesbarkeit und Bedienbarkeit gehen jedem Stil vor. Siehe [Befehle und Stile](befehle.md).
+
 ## Was „passend“ heißt
 
 - Die Situation entscheidet mehr als die Branche: Zwei Finanz-Apps können verschieden aussehen, wenn die eine unterwegs und die andere am Schreibtisch benutzt wird.
@@ -30,7 +34,7 @@ Die DNA speichert bestätigte Entscheidungen, keine langen Gedankengänge. Neue 
 
 ## Was sich mit Version 6 geändert hat
 
-Zufallswurf, Ähnlichkeitsabgleich mit früheren Projekten und die Pflicht zu einer unerwarteten Richtung sind entfallen. Sie zielten auf Unterschiede, nicht auf Passung. Vorhandene Design DNA bleibt gültig; das alte Feld `stil` wird ignoriert. Der Ordner `~/.claude/unique-mobile-design/` wird nicht mehr benutzt und kann gelöscht werden.
+Zufallswurf, Ähnlichkeitsabgleich mit früheren Projekten und die Pflicht zu einer unerwarteten Richtung sind entfallen. Sie zielten auf Unterschiede, nicht auf Passung. Aus 20 Befehlen wurden 6 ([Umstieg](befehle.md#umstieg-von-den-alten-befehlen)). Vorhandene Design DNA bleibt gültig; das alte Feld `stil` wird ignoriert. Der Ordner `~/.claude/unique-mobile-design/` wird nicht mehr benutzt und kann gelöscht werden.
 
 Das Konzept greift Ideen anderer Design-Skills auf: die Verankerung im Gegenstand ([frontend-design](https://github.com/anthropics/skills)), einen Satz zur Nutzungssituation und Zurückhaltung bei Arbeitsoberflächen ([Impeccable](https://github.com/pbakaus/impeccable)) sowie die Liste vertrauter Konventionen (human-design). Eine feste Zuordnung von Branche zu Stil, wie in [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), wurde bewusst nicht übernommen, weil sie die Situation nicht kennt.
 

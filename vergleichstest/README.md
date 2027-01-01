@@ -7,7 +7,7 @@ Inhalt der Aufgabendatei aus `aufgaben/`, darunter:
 
 > Entwirf die Startansicht und die wichtigste zweite Ansicht. Liefere genau zwei PNG, `start.png` und `detail.png`, 390 × 844, nur die Ansicht ohne Geräterahmen und ohne erklärenden Text im Bild. Baue keinen Produktcode. Ich kann nicht antworten.
 
-- **mit:** davor `/unique-mobile-design:design-preview`.
+- **mit:** davor `/unique-mobile-design:design`.
 - **ohne:** Plugin deaktiviert (`claude plugin disable unique-mobile-design@unique-mobile-design-local`), kein anderes Design-Skill nutzen. Danach wieder aktivieren.
 - Gleiches Modell (Opus) in allen Läufen.
 

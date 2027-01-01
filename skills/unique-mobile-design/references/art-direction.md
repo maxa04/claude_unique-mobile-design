@@ -16,7 +16,7 @@ Bestimme je Ansicht: Primärinformation, Primäraktion, Nebeninformation, selten
 
 ## 3. Konzeptbilder
 
-- echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen
+- echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen (Desktop: ganzes Fenster, siehe `stile.md`)
 - realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild)
 - mindestens Startansicht und wichtigste Folgeansicht (der längste oder fehleranfälligste Schritt des häufigsten Ablaufs, auch wenn es ein Ausnahmefall ist); der heikelste Zustand aus der Zeile „Folgen“ steckt in einer davon oder bekommt ein eigenes Bild. Sind nur zwei Bilder möglich und die Folge gefährlich oder unumkehrbar, zeigt das zweite diesen Zustand
 - bei mehreren Rollen zeigt die Startansicht die Rolle aus der Zeile „Aufgabe“

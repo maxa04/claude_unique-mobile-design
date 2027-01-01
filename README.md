@@ -38,8 +38,8 @@ KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen
 
 - **Aus deiner App abgeleitet:** Ein kurzer Steckbrief (Aufgabe, Menschen, Situation, Folgen von Fehlern, Inhalte, Welt, Ton) bestimmt Aufbau, Farben, Schrift und Bewegung. Du siehst zu jeder Entscheidung den Grund.
 - **Vertrautes bleibt:** Was Nutzer solcher Apps kennen, wird behalten, solange nichts aus deinem Projekt dagegen spricht.
-- **Man sieht, worum es geht:** Farben, Schrift, Bilder und Worte kommen aus der Welt der App, in Arbeitsansichten leiser, wo Stimmung zur Aufgabe gehört lauter.
-- **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
+- **Man sieht, worum es geht:** Farben, Schrift, Bilder und Worte kommen aus der Welt der App (bei selbst gewähltem Stil: Bilder, Worte und Aufbau), in Arbeitsansichten leiser, wo Stimmung zur Aufgabe gehört lauter.
+- **Automatisch oder manuell:** Standard ist automatisch. Oder du wählst einen Stil: iOS, Material, One UI, HyperOS, Nothing OS, macOS, Windows, Ubuntu, KDE oder einen freien wie „redaktionell“. Auch Farbe, Form und Schrift lassen sich einzeln bestimmen.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
 - **Bilder mit geprüfter Herkunft:** Lizenz, Kosten und Datenübertragung werden vorher geprüft; Kostenpflichtiges oder Datensendendes wird nur mit deinem Ja eingebaut.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
@@ -55,9 +55,9 @@ Für kleine Änderungen innerhalb einer bereits freigegebenen Design DNA ist der
 ## Quick Start
 
 ```text
-/unique-mobile-design:design            neue App oder neuer Screen: Konzept mit Bildern
+/unique-mobile-design:design            automatisch: Konzept mit Bildern, aus deiner App abgeleitet
 /unique-mobile-design:design-redesign   bestehende App: Vorher und Nachher
-/unique-mobile-design:design-setup      geführt: Schritt für Schritt mit Beispielbildern
+/unique-mobile-design:design-style      manuell: Stil selbst wählen, z. B. One UI oder macOS
 /unique-mobile-design:design-audit      Design prüfen, ohne etwas zu ändern
 ```
 
@@ -132,9 +132,9 @@ Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entsc
 
 ## Mehr
 
-Der Hauptskill `/unique-mobile-design:unique-mobile-design` nimmt auch freien Text an. Daneben gibt es 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
+Der Hauptskill `/unique-mobile-design:unique-mobile-design` nimmt auch freien Text an. Daneben gibt es 6 Befehle, 16 wählbare Stile und 5 Arbeitsmodi.
 
-→ [Alle Befehle, Modi und das geführte Setup](docs/befehle.md)
+→ [Alle Befehle, Stile und Modi](docs/befehle.md)
 
 Ablauf, Prioritäten, Design Memory und die technischen Grenzen sind gesondert beschrieben.
 

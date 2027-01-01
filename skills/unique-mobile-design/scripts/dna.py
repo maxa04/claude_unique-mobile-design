@@ -49,7 +49,7 @@ def lade(projekt):
 
 def geruest(projekt):
     p = datei(projekt).resolve()
-    return {"projekt": p.parent.parent.name, "id": uuid.uuid4().hex, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
+    return {"projekt": p.parent.parent.name, "id": uuid.uuid4().hex, "modus": "professional", "designstil": "automatisch", "analyse": {k: "" for k in ANALYSE},
             "vision": "", "gefuehl": "", "material": "", "ableitung": [], "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "kontraste": [], "freigaben": []}
@@ -210,7 +210,7 @@ def export(projekt):
     d = lade(projekt)
     ziel = datei(projekt).parent / "export"
     ziel.mkdir(parents=True, exist_ok=True)
-    kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
+    kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n\nDesignstil: {d.get('designstil') or 'automatisch'}\n"
     inhalte = {
         "design-dna.md": kopf + _abschnitte(d, ["vision", "gefuehl", "material", "ableitung", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",

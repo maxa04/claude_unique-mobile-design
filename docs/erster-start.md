@@ -12,13 +12,13 @@
 | --- | --- |
 | eine neue App oder Ansicht gestalten | /unique-mobile-design:design <was die App tun soll> |
 | eine bestehende App neu gestalten | /unique-mobile-design:design-redesign |
-| optional Schritt für Schritt eine Richtung finden | /unique-mobile-design:design-setup |
+| den Designstil selbst wählen (iOS, One UI, macOS, …) | /unique-mobile-design:design-style |
 | nur prüfen, nichts ändern | /unique-mobile-design:design-audit |
 
 ## 3. Was dann passiert
 
 1. Claude liest zuerst Projekt, Funktionen, Plattform, Designvorgaben und vorhandene DNA.
-2. Es fragt nur nach wesentlichen Lücken. Ein längerer Stil-Dialog ist optional.
+2. Es fragt nur nach wesentlichen Lücken. Den Stil leitet es automatisch ab, außer du wählst selbst einen.
 3. Es leitet das Design aus einem Steckbrief deiner App ab und nennt zu jeder Entscheidung den Grund. Mehrere Richtungen skizziert es nur, wenn zwei gut begründet sind.
 4. Es erstellt Konzeptbilder und lässt sie unabhängig prüfen.
 5. Bei einer neuen visuellen Richtung wartet es auf deine Freigabe, bevor Produktcode geändert wird.

@@ -53,11 +53,11 @@ Ergebnis ist die **Ableitungstabelle**. Weitere auffällige Entscheidungen bekom
 | Bewegung und Rückmeldung | | |
 | Wortwahl | | |
 
-Nenne als Wert etwas Zeichenbares (Farbwert, Schriftname, Maß). „Modern“, „clean“ oder „hebt sich ab“ ist kein Grund. Ohne Grund im Steckbrief gilt der Plattformstandard, Grund „Standard“. Farbe, Schrift und erkennbare Stelle bekommen einen Grund aus Welt, Marke oder Ton. Haben die Nutzer bei der Aufgabe nichts Greifbares vor sich (Passwörter, Verwaltung) oder gilt Modus `native`, ist Systemoptik mit diesem Grund richtig und gilt nicht als austauschbar.
+Nenne als Wert etwas Zeichenbares (Farbwert, Schriftname, Maß). „Modern“, „clean“ oder „hebt sich ab“ ist kein Grund. Ohne Grund im Steckbrief gilt der Plattformstandard, Grund „Standard“. Farbe, Schrift und erkennbare Stelle bekommen einen Grund aus Welt, Marke oder Ton. Haben die Nutzer bei der Aufgabe nichts Greifbares vor sich (Passwörter, Verwaltung) oder ist ein Stil gewählt (`stile.md`), ist Systemoptik mit diesem Grund richtig und gilt nicht als austauschbar.
 
 ## 4. Aussehen aus der Welt der App
 
-Gut bedienbar reicht nicht: Die App soll auch aussehen, als gehöre sie in ihre Welt. Gibt es Marke oder DNA, bestimmen sie das Aussehen; die Welt füllt nur, was sie offen lassen.
+Gut bedienbar reicht nicht: Die App soll auch aussehen, als gehöre sie in ihre Welt. Gibt es Marke, DNA oder einen gewählten Stil (`stile.md`), bestimmen sie das Aussehen; die Welt füllt nur, was sie offen lassen.
 
 **Übersetzen.** Wähle aus der Zeile „Welt“ zwei oder drei Dinge, die die Nutzer wirklich vor sich haben, nicht das übliche Symbolbild der Branche. Bestimme damit:
 
