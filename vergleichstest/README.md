@@ -54,7 +54,7 @@ Alle Bewertungen stammen blind von einem anderen Modell, je Aufgabe und Seite ei
 | 2, neuer Ablauf: erst Arbeitsentwurf, dann Aussehen | dieselben | **4,3** | 4,1 |
 | 3, neuer Ablauf | Gießplan, Thekenübergabe, Medikamentenplan, Dienstplan | 4,2 | 4,2 |
 
-In Runde 1 verlor das Plugin alle vier Aufgaben: Das Motiv nahm Platz, der für Überblick und schnelle Eingabe fehlte. Daraufhin wurde der Ablauf umgebaut. Runde 2 ist nur ein Hinweis, weil der Umbau aus genau diesen Aufgaben stammt. Aussagekräftig ist Runde 3; ihre vier Aufgaben waren nicht Anlass für den Umbau. Ganz neu waren sie nicht: Frühere Textfassungen wurden auch an ihnen erprobt.
+In Runde 1 verlor das Plugin alle vier Aufgaben: Das Motiv nahm Platz, der für Überblick und schnelle Eingabe fehlte. Daraufhin wurde der Ablauf umgebaut und mit vier weiteren Läufen wiederholt. Runde 2 ist nur ein Hinweis, weil der Umbau aus genau diesen Aufgaben stammt. Aussagekräftig ist Runde 3; ihre vier Aufgaben waren nicht Anlass für den Umbau. Ganz neu waren sie nicht: Frühere Textfassungen wurden auch an ihnen erprobt.
 
 | Runde 3 | mit | ohne |
 | --- | --- | --- |

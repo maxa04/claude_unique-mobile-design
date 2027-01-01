@@ -99,7 +99,7 @@ Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entsc
 
 Für kleine Änderungen an einem freigegebenen Design brauchst du den ganzen Ablauf nicht. Das Plugin ersetzt weder Tests mit echten Nutzern noch Prüfungen auf echten Geräten.
 
-Ehrlich zum Stand: Im [Blindvergleich](vergleichstest/README.md) mit Entwürfen ganz ohne Plugin gab es an vier Aufgaben einen Gleichstand (4,2 zu 4,2 von 5). Mit Plugin passten die Entwürfe besser zur Aufgabe, ohne Plugin sahen sie etwas besser aus. Den Vorteil bringt das Plugin also eher im Ablauf: gewählter Stil, begründete Entscheidungen, Freigabe vor dem Bauen und eine Design DNA für alle weiteren Ansichten. Bewertet hat ein KI-Modell; ein Urteil von Menschen fehlt.
+Ehrlich zum Stand: Im [Blindvergleich](vergleichstest/README.md) mit Entwürfen ganz ohne Plugin gab es an vier Aufgaben einen Gleichstand (4,2 zu 4,2 von 5). Mit Plugin passten die Entwürfe besser zur Aufgabe, ohne Plugin sahen sie besser aus. Den Vorteil bringt das Plugin also eher im Ablauf: gewählter Stil, begründete Entscheidungen, Freigabe vor dem Bauen und eine Design DNA für alle weiteren Ansichten. Bewertet hat ein KI-Modell; ein Urteil von Menschen fehlt.
 
 ## Install
 
