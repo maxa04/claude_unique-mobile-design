@@ -1,6 +1,6 @@
 # Beispiel: Redesign einer Familien-Haushalts-App
 
-Konzeptbilder aus einem Lauf des Plugins, mit Beispieldaten. Die Ergebnisse für deine App sehen anders aus.
+Konzeptbilder aus einem Lauf mit einer Version vor 6, mit Beispieldaten. Die Ergebnisse für deine App sehen anders aus.
 
 ## Vorher und nachher
 ![Vorher und nachher: Heute, Zuhause, Einkauf und Familie](bilder/haushalt-vorher-nachher.webp)

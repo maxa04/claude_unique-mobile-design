@@ -7,8 +7,8 @@ argument-hint: "[datei|ordner|screenshot]"
 
 Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
 
-Modus `redesign`: Funktionsliste aufnehmen, Gerüst neu entwerfen, Vorher/Nachher zeigen. Keine Funktion geht verloren.
+Modus `redesign`: Funktionsliste aufnehmen, Aufbau neu ableiten, Vorher/Nachher zeigen. Keine Funktion geht verloren.
 
-Die Frage nach festgeschriebenen Designvorgaben (Ablauf, Schritt 1) kommt vor dem Entwerfen. Gelten sie weiter, ist es eine Überarbeitung; das im Vorschlag so nennen.
+Gibt es festgeschriebene Designvorgaben oder eine DNA, frage vor dem Entwerfen, ob sie weiter gelten. Wenn ja, ist es eine Überarbeitung; das im Vorschlag so nennen.
 
 Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

@@ -3,7 +3,7 @@
 ## 1. Vorbereiten
 - Plugin installieren, siehe README. Cloud und lokale Installation sind getrennt.
 - Eine Sitzung im Ordner deiner App öffnen, in der Cloud mit ausgewähltem Repository.
-- Python 3 für Design DNA und Stilvergleich; für Konzeptbilder ein Bildwerkzeug oder Browser.
+- Python 3 für Design DNA; für Konzeptbilder ein Bildwerkzeug oder Browser.
 - Empfohlen: auf einem eigenen Git-Zweig arbeiten.
 
 ## 2. Passenden Befehl wählen
@@ -19,7 +19,7 @@
 
 1. Claude liest zuerst Projekt, Funktionen, Plattform, Designvorgaben und vorhandene DNA.
 2. Es fragt nur nach wesentlichen Lücken. Ein längerer Stil-Dialog ist optional.
-3. Es vergleicht drei Designrichtungen und empfiehlt eine begründete Richtung.
+3. Es leitet das Design aus einem Steckbrief deiner App ab und nennt zu jeder Entscheidung den Grund. Mehrere Richtungen skizziert es nur, wenn zwei gut begründet sind.
 4. Es erstellt Konzeptbilder und lässt sie unabhängig prüfen.
 5. Bei einer neuen visuellen Richtung wartet es auf deine Freigabe, bevor Produktcode geändert wird.
 6. Nach der Umsetzung werden Funktion, Screenshots und visuelle Abweichungen geprüft.
@@ -28,7 +28,7 @@ Kleine Änderungen innerhalb einer bereits freigegebenen Design DNA können dire
 
 ## Dauer und Tokenverbrauch
 
-Die Messwerte im README und in bisherigen Testläufen stammen aus Versionen 5.6.0 bis 5.9.0. Sie sind historische Referenzwerte, keine Messung dieser experimentellen Überarbeitung. Der tatsächliche Aufwand hängt von Projektgröße, Bildwerkzeugen, Modell und Zahl der Korrekturrunden ab.
+Die Messwerte im README und in bisherigen Testläufen stammen aus Versionen 5.6.0 bis 5.9.0. Sie sind historische Referenzwerte, keine Messung von Version 6. Der tatsächliche Aufwand hängt von Projektgröße, Bildwerkzeugen, Modell und Zahl der Korrekturrunden ab.
 
 ## Sparsam arbeiten
 

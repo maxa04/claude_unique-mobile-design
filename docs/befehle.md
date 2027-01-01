@@ -29,14 +29,14 @@ Jeder Befehl lässt sich einzeln verwenden, alle lesen dieselbe Design DNA des P
 
 | Modus | Vorrang |
 | --- | --- |
-| `creative` | Identität, mehrere bebilderte Richtungen |
+| `creative` | Ausdruck, mehrere passende Richtungen |
 | `professional` (Standard) | Nutzbarkeit und Konsistenz |
 | `minimal` | Hierarchie und Übersicht |
 | `experimental` | neue Navigation, Geometrie und Interaktion |
 | `redesign` | Funktionserhalt |
 | `pixel-perfect` | Präzision |
 | `native` | Konventionen von iOS und Android |
-| `anti-slop` | Eigenständigkeit |
+| `anti-slop` | Begründung jeder Entscheidung |
 
 Den Modus nennst du im Befehl, zum Beispiel `/unique-mobile-design:design-create Startseite modus: experimental`.
 

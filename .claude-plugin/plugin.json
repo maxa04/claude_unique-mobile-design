@@ -1,7 +1,7 @@
 {
   "name": "unique-mobile-design",
-  "version": "5.9.2",
-  "description": "Universelle Design-Engine: versteht die Anwendung und entwickelt eine eigenständige Designsprache für Mobile, Tablet, Web und Desktop.",
+  "version": "6.0.0",
+  "description": "Leitet das Design aus der App ab: Aufgabe, Menschen, Situation und Plattform bestimmen Aufbau, Farbe, Schrift und Bewegung. Für Mobile, Tablet, Web und Desktop.",
   "keywords": [
     "mobile",
     "design",

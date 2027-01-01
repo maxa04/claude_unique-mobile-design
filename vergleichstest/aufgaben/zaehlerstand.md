@@ -1,0 +1,2 @@
+# Zählerstand
+Android- und iOS-App. Ein Hausmeister liest einmal im Jahr in drei Mietshäusern rund 120 Wasser-, Wärme- und Stromzähler ab, oft im Keller, im Licht der Taschenlampe, teils ohne Netz. Je Zähler: Zählernummer, Ort (Haus, Wohnung oder Kellerraum), Art, letzter Stand, neuer Stand, Foto als Beleg. Ein Zahlendreher führt zu einer falschen Abrechnung. Selten: Zähler als defekt oder nicht zugänglich melden.

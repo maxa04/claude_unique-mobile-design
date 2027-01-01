@@ -22,7 +22,7 @@
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
 </div>
 
-> Ein eigenständiges, auf deine App zugeschnittenes Design — erst verstehen, dann zeigen, dann bauen.
+> Ein Design, das zu deiner App passt: erst verstehen, dann zeigen, dann bauen.
 
 ---
 
@@ -30,23 +30,22 @@
 
 ![Fahrtenbuch-App vorher und nachher: oben dunkler Kopf mit Listen, unten violette Stofffächer mit Zetteln je Fahrt](docs/bilder/fahrtenbuch-vorher-nachher.webp)
 
-Zwei Redesigns mit Version 5.9.1 (Modell Opus), ohne Vorbilder: eine Finanz-App und eine Fahrtenbuch-App. Unten stehen Konzeptbilder mit Beispieldaten, noch nichts davon ist gebaut. Deine Ergebnisse sehen anders aus.
+Zwei Redesigns mit der älteren Version 5.9.1, die noch stärker auf Auffälligkeit zielte: eine Finanz-App und eine Fahrtenbuch-App. Unten stehen Konzeptbilder mit Beispieldaten, noch nichts davon ist gebaut.
 
 ## Warum
 
-KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Wenn deine App ein eigenes Gesicht haben soll und du die Richtung sehen willst, bevor gebaut wird, ist dieses Plugin für dich.
+KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Das Gegenteil, auffallen um jeden Preis, hilft auch niemandem. Dieses Plugin fragt zuerst, was die App tut, wer sie in welcher Situation benutzt und was ein Fehler kostet. Daraus entsteht das Design, jede Entscheidung mit Grund.
 
 ## Funktionen
 
-- **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
+- **Aus deiner App abgeleitet:** Ein kurzer Steckbrief (Aufgabe, Menschen, Situation, Folgen von Fehlern, Inhalte, Welt, Ton) bestimmt Aufbau, Farben, Schrift und Bewegung. Du siehst zu jeder Entscheidung den Grund.
+- **Vertrautes bleibt:** Was Nutzer solcher Apps kennen, wird behalten, solange nichts aus deinem Projekt dagegen spricht.
+- **Man sieht, worum es geht:** Farben, Schrift, Bilder und Worte kommen aus der Welt der App, in Arbeitsansichten leiser, wo Stimmung zur Aufgabe gehört lauter.
 - **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
 - **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
-- **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
-- **Passende Motivsuche:** Für den Gegenstand deiner App wird gesucht, was es dafür gibt: deine Fotos, selbst Gerendertes, frei lizenzierte Sammlungen oder Schnittstellen. Lizenz, Kosten und Datenübertragung werden vorher geprüft, ohne dein Ja wird nichts Kostenpflichtiges oder Datensendendes eingebaut.
-- **Ausbauideen:** Jeder Vorschlag endet mit drei Ideen, wie du die App erweitern oder persönlicher machen kannst, mit Aufwand und Haken. Gebaut wird nur, was du auswählst.
-- **Weniger Wiederholung:** Jeder neue Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
+- **Bilder mit geprüfter Herkunft:** Lizenz, Kosten und Datenübertragung werden vorher geprüft; Kostenpflichtiges oder Datensendendes wird nur mit deinem Ja eingebaut.
 - **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
-- **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
+- **Kritischer Zweitblick:** Ein Prüfer-Agent sieht zuerst nur die Bilder, sagt, für wen und wofür er die App hält, und vergleicht das dann mit dem Steckbrief.
 - **Neu oder Redesign:** Bei bestehenden Apps werden die Funktionen erfasst und im neuen Entwurf wieder zugeordnet.
 - **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
 - **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
@@ -95,7 +94,7 @@ Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Si
 
 ### Voraussetzungen
 
-Claude Code, für Design Memory, Zufallswurf, Stilvergleich und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
+Claude Code, für Design Memory und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
 
 ## Aktualisieren
 
@@ -121,9 +120,9 @@ Die Dokumentation beschreibt keinen Knopf zum Aktualisieren in der Desktop-App f
 
 ## Dauer und Verbrauch
 
-Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (Opus, Cloud). Ohne Vorbilder waren es in sieben Testläufen 9 bis 15 Minuten und 57.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 3 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
+Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (Opus, Cloud). Ohne Vorbilder waren es in sieben Testläufen 9 bis 15 Minuten und 57.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 3 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Gemessen mit den Versionen 5.6.0 bis 5.9.0. Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
 
-→ [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
+→ [Erster Start, Schritt für Schritt](docs/erster-start.md)
 
 ## Beispiel
 
@@ -155,7 +154,7 @@ Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.9.2-355cff
+[version-shield]: https://img.shields.io/badge/version-6.0.0-355cff
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

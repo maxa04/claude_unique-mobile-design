@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 BILDER = ("start.png", "detail.png")
-KRITERIEN = ("Passt zu genau dieser App", "Eigenständig", "Hierarchie und Bedienbarkeit", "Visuelle Qualität", "Würde ich so bauen")
+KRITERIEN = ("Passt zu Aufgabe und Inhalt", "Passt zu Menschen und Situation", "Hierarchie und Bedienbarkeit", "Visuelle Qualität", "Würde ich so bauen")
 
 
 def _ideen(wurzel):
