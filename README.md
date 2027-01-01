@@ -26,11 +26,9 @@
 
 ---
 
-![Finanz-App vorher und nachher: oben dunkelblaue Karten mit Tab-Leiste, unten honiggelbe Fächer für freies Geld, Verträge und Rückblick](docs/bilder/finanzen-vorher-nachher.webp)
+![Vier Apps mit je zwei Ansichten: Gießplan in Terrakotta und Balkongrün, Schichtübergabe einer Bar mit Strichlisten auf Bierdeckeln, Medikamentenplan als blauer Tagesspender, Zählerablesung mit Rollenzählwerk](docs/bilder/vier-apps.webp)
 
-![Fahrtenbuch-App vorher und nachher: oben dunkler Kopf mit Listen, unten violette Stofffächer mit Zetteln je Fahrt](docs/bilder/fahrtenbuch-vorher-nachher.webp)
-
-Zwei Redesigns mit der älteren Version 5.9.1, die noch stärker auf Auffälligkeit zielte: eine Finanz-App und eine Fahrtenbuch-App. Unten stehen Konzeptbilder mit Beispieldaten, noch nichts davon ist gebaut.
+Vier Testaufgaben mit Version 6: Pflanzen gießen, Schichtübergabe in einer Bar, Medikamentenplan für eine 74-jährige Person, Zähler ablesen im Keller. Konzeptbilder mit Beispieldaten, nichts davon ist gebaut.
 
 ## Warum
 

@@ -36,3 +36,17 @@ Ausgegeben werden Gesamtschnitt und Schnitt je Idee.
 - Vier Ideen mit je einem Lauf zeigen eine Richtung, keinen Beweis. Bei knappem Ausgang eine weitere Idee oder zweite Runde.
 - Kein Vorsprung: Module streichen, nicht neue hinzufügen.
 - Verbrauch je Lauf notieren; mehr Qualität zu vielfachen Kosten ist eine eigene Entscheidung.
+
+## Ergebnis für Version 6
+Verglichen wurden Version 6 und die Fassung davor (nicht „ohne Plugin“), vier Ideen mit je einem Entwurf, zweimal blind bewertet von einem anderen Modell:
+
+| Kriterium | Version 6 | davor |
+| --- | --- | --- |
+| Passt zu Aufgabe und Inhalt | 4,8 | 4,3 |
+| Passt zu Menschen und Situation | 3,9 | 4,3 |
+| Hierarchie und Bedienbarkeit | 4,3 | 3,8 |
+| Visuelle Qualität | 3,8 | 4,1 |
+| Würde ich so bauen | 4,3 | 3,5 |
+| **Gesamt** | **4,2** | **4,0** |
+
+Der Vorsprung liegt unter der Schwelle von 0,5 und ist kein Nachweis. Beim Medikamentenplan lag die alte Fassung in beiden Bewertungen vorn (größere Schrift, klarere Farben). Drei der vier Aufgaben dienten auch zum Nachbessern des Textes. Ein Vergleich gegen Läufe ohne Plugin und eine Bewertung durch Menschen fehlen.
