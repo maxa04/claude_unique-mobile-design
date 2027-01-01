@@ -42,15 +42,21 @@ Ausgegeben werden Gesamtschnitt und Schnitt je Idee.
 - Verbrauch je Lauf notieren; mehr Qualität zu vielfachen Kosten ist eine eigene Entscheidung.
 
 ## Ergebnis für Version 6
-Verglichen wurden Version 6 und die Fassung davor (nicht „ohne Plugin“), vier Ideen mit je einem Entwurf, zweimal blind bewertet von einem anderen Modell:
+Alle Bewertungen stammen blind von einem anderen Modell, je Aufgabe ein Entwurf.
 
-| Kriterium | Version 6 | davor |
+**Gegen Version 5** (nicht „ohne Plugin“): sechs Aufgaben, zwei Bewertungen mit vertauschter Reihenfolge.
+
+| Kriterium | Version 6 | Version 5 |
 | --- | --- | --- |
-| Passt zu Aufgabe und Inhalt | 4,8 | 4,3 |
-| Passt zu Menschen und Situation | 3,9 | 4,3 |
-| Hierarchie und Bedienbarkeit | 4,3 | 3,8 |
+| Passt zu Aufgabe und Inhalt | 4,6 | 4,3 |
+| Passt zu Menschen und Situation | 4,3 | 4,3 |
+| Hierarchie und Bedienbarkeit | 4,0 | 4,2 |
 | Visuelle Qualität | 3,8 | 4,1 |
-| Würde ich so bauen | 4,3 | 3,5 |
-| **Gesamt** | **4,2** | **4,0** |
+| Würde ich so bauen | 4,3 | 4,1 |
+| **Gesamt** | **4,2** | **4,2** |
 
-Der Vorsprung liegt unter der Schwelle von 0,5 und ist kein Nachweis. Beim Medikamentenplan lag die alte Fassung in beiden Bewertungen vorn (größere Schrift, klarere Farben). Drei der vier Aufgaben dienten auch zum Nachbessern des Textes. Ein Vergleich gegen Läufe ohne Plugin und eine Bewertung durch Menschen fehlen.
+Gleichstand. Version 6 lag vorn bei WG-Kasse (4,2 zu 3,5), Zählerstand, Medikamentenplan und Dienstplan, Version 5 bei Vokabeltrainer und deutlich beim Babyprotokoll (4,9 zu 3,2; ein zweiter Entwurf kam wieder auf 3,2 gegen 4,4).
+
+**Ausarbeitungsrunde und Leitidee** gegen den ersten Stand von Version 6: vier Aufgaben, eine Bewertung. Gesamt 4,4 zu 3,8, visuelle Qualität 4,0 zu 3,5. Zwei der vier Entwürfe entstanden noch vor der Leitidee.
+
+Der Skill-Text wurde zwischen den Runden nach den Urteilen angepasst; die letzten Sätze zur Leitidee (müde Menschen) sind nicht nachgetestet. Ein Vergleich ohne Plugin und eine Bewertung durch Menschen fehlen.

@@ -26,9 +26,9 @@
 
 ---
 
-![Vier Apps mit je zwei Ansichten: Gießplan in Terrakotta und Balkongrün, Schichtübergabe einer Bar mit Strichlisten auf Bierdeckeln, Medikamentenplan als blauer Tagesspender, Zählerablesung mit Rollenzählwerk](docs/bilder/vier-apps.webp)
+![Vier Apps mit je zwei Ansichten: Gießplan mit großen Abhaken-Flächen, Schichtübergabe einer Bar mit Kassenlade und Bierdeckeln, Medikamentenplan als blaue Tablettenbox, Dienstplan als Monatsplan mit aufgeklapptem nächsten Dienst](docs/bilder/vier-apps.webp)
 
-Vier Testaufgaben mit Version 6: Pflanzen gießen, Schichtübergabe in einer Bar, Medikamentenplan für eine 74-jährige Person, Zähler ablesen im Keller. Konzeptbilder mit Beispieldaten, nichts davon ist gebaut.
+Vier Testaufgaben mit Version 6: Pflanzen gießen, Schichtübergabe in einer Bar, Medikamentenplan für eine 74-jährige Person, Dienstplan einer Pflegestation. Konzeptbilder mit Beispieldaten, nichts davon ist gebaut.
 
 ## Warum
 
