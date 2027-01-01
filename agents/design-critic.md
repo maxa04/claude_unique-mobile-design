@@ -20,7 +20,7 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 2. Situation: Klappt die häufigste Handlung bei Licht, Hand, Eile und Sehkraft aus dem Steckbrief? Ist bei Folgenschwerem klar, was genau ausgelöst wird, und ist die Ausnahme leicht erreichbar?
 3. Erwartung: Finden sich Menschen zurecht, die solche Apps kennen? Hat jedes ungewohnte Muster einen Nutzen?
 4. Ton: Treffen die drei Wörter zu, das Nie-Wort nicht?
-5. Zugehörigkeit: Sieht man auch ohne Text, in welche Welt die App gehört, in der Stärke aus der Ableitungstabelle? Bei „leise“ genügen Farbe, Schrift und Worte; begründete Systemoptik ist kein Nein; mit Marke oder DNA zählt deren Welt. Versteht die Zielgruppe die erkennbare Stelle ohne Erklärung? Nenne austauschbare Stellen (könnte jede App sein) und verkleidete (Motiv behindert die Aufgabe oder formt Bedienelemente).
+5. Zugehörigkeit: Sieht man auch ohne Text, in welche Welt die App gehört, in der Stärke aus der Ableitungstabelle? Bei „leise“ genügen Farbe, Schrift und Worte; begründete Systemoptik ist kein Nein; mit Marke oder DNA zählt deren Welt. Versteht die Zielgruppe die erkennbare Stelle ohne Erklärung? Nenne austauschbare Stellen (könnte jede App sein) und verkleidete (Motiv behindert die Aufgabe).
 6. Herkunft: Hat jede auffällige Entscheidung einen Grund in Steckbrief, Marke, DNA oder Nutzerwunsch, und sieht man ihn im Bild?
 7. Inhalt: Halten kleinster und größter Fall, längster Text und leerer Zustand?
 
@@ -28,7 +28,7 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 
 8. Sind Hierarchie und wichtigste Aktion eindeutig?
 9. Stimmen Schriftgrößen (auch in Knöpfen), Kontrast von Text und Bedienelementen (rechnen), Abstände und Umbrüche, in allen Ansichten gleich sorgfältig?
-10. Wirkt es fertig gestaltet: Aktuelles (falls vorhanden) am kräftigsten, Erledigtes leiser, klare Farb- und Größenstufen, ausgearbeitete Bilder, einheitliche Tiefe, keine Lücken ohne Grund?
+10. Trägt eine Leitidee alle Ansichten, oder ist es eine Sammlung von Karten? Wirkt es fertig gestaltet: Aktuelles (falls vorhanden) am kräftigsten, Erledigtes leiser, klare Farb- und Größenstufen, ausgearbeitete Bilder, einheitliche Tiefe, keine Lücken ohne Grund?
 11. Sind Plattform, Größen, Zustände und Zugänglichkeit berücksichtigt?
 12. Ist es mit der vorhandenen Technik baubar, und sind alle Funktionen noch da?
 

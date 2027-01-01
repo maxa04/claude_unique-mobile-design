@@ -49,7 +49,7 @@ Ergebnis ist die **Ableitungstabelle**. Weitere auffällige Entscheidungen bekom
 | Schrift | | |
 | Form, Tiefe, Material | | |
 | Bilder und Icons | | |
-| Erkennbare Stelle und Stärke je Ansicht (Abschnitt 4) | | |
+| Leitidee und Stärke je Ansicht (Abschnitt 4) | | |
 | Bewegung und Rückmeldung | | |
 | Wortwahl | | |
 
@@ -63,21 +63,25 @@ Gut bedienbar reicht nicht: Die App soll auch aussehen, als gehöre sie in ihre 
 
 - **Farbe:** Grundfläche und Hauptfarbe haben eine Herkunft. Die Situation entscheidet hell oder dunkel, die Welt den Farbton, der Ton die Sättigung. Herkunft allein reicht nicht: Große Flächen tragen Stimmung und Tageszeit der Nutzung; wirkt die Farbe dort schwerer, kälter oder lauter als der Ton, nimm sie abgeschwächt, kleiner oder gar nicht. Farben, die in der App etwas bedeuten (Warnung, Status), bleiben dafür reserviert.
 - **Schrift:** Wie sieht Schrift dort aus: Schild, Etikett, Buch, Formular? Nimm eine gut lesbare mit diesem Charakter, deren Lizenz den Einsatz in der App erlaubt; sonst die Systemschrift oder eine neutrale, mit Charakter aus Größe, Stärke und Breite.
-- **Form der Inhalte:** Wie ordnet oder zeigt die Welt diese Werte selbst? Daraus entsteht die **erkennbare Stelle**. Sie trägt Inhalt, kein Ornament, und zeigt nicht weniger von dem, was die häufigste Handlung braucht, als eine schlichte Liste. Jeder aus der Zeile „Menschen“ versteht sie ohne Erklärung; müsste man Zeichen erst deuten, steht dort Klartext. Sie sitzt im Inhalt, nie in der Form von Knöpfen, Schaltern oder Feldern; eine Anordnung aus der Welt ist erlaubt.
+- **Leitidee:** Wie ordnet, zählt oder zeigt die Welt diese Inhalte selbst? Daraus entsteht ein Satz der Form „[Ding aus der Welt] zeigt [Zustand, Menge oder Ablauf]“. Die Leitidee bestimmt Aufbau und Zustände der Hauptansicht und kehrt in den Folgeansichten wieder. Sie ist die erkennbare Stelle der App.
 
-Beispiel Hüttenwanderung: Wegweiser → deren Gelb und kräftige Schrift; Höhenprofil → zeigt die Etappe und wo man gerade ist. Nicht: Berggipfel als Hintergrund, Knöpfe in Form von Wegweisern.
+Eine Leitidee taugt, wenn sie die wichtigste Frage schneller beantwortet als eine schlichte Liste, den größten Fall aushält und jeder aus der Zeile „Menschen“ sie ohne Erklärung versteht. Das Ding zeigt dasselbe wie in der Welt: Misst oder ordnet es dort etwas anderes, führt es in die Irre. Würde ohne das Ding keine Information fehlen, ist es Zierde und keine Leitidee. Müsste man Zeichen erst deuten, steht dort Klartext. Knöpfe und Felder dürfen ihr Aussehen aufnehmen, solange sie sofort als Knopf oder Feld erkennbar, groß und lesbar bleiben.
+
+Beispiel Hüttenwanderung: Wegweiser → deren Gelb und kräftige Schrift; Leitidee: „Das Höhenprofil zeigt die Etappe und wo man gerade ist.“ Nicht: Berggipfel als Hintergrund.
 
 **Dosieren.** Lege für jede Ansicht die Stärke fest:
 
 - **Ausgewogen** ist der Normalfall, auch für die Startansicht: Farbe und Schrift aus der Welt, dazu eine erkennbare Stelle.
 - **Leise** sind einzelne Ansichten, in denen etwas Gefährliches oder Unumkehrbares bestätigt, lange gearbeitet oder gelesen oder ein Formular ausgefüllt wird: Farbe, Schrift und Worte bleiben, Bilder treten zurück, die erkennbare Stelle tritt zurück oder fehlt. Trägt sie den Inhalt der Ansicht, bleibt sie, ohne Zierde. Leise heißt nicht farblos.
-- **Laut**, wenn Freude oder Stimmung zur Aufgabe gehört: Bild, Farbe oder Bewegung führen.
+- **Laut**, wenn Freude oder Stimmung zur Aufgabe gehört oder die Menschen sich erst überwinden müssen: Bild, Farbe oder Bewegung führen.
 
 ## 5. Zwei Arten, danebenzuliegen
 
 - **Austauschbar:** Name und Text abgedeckt, und es könnte jede App sein, auch wenn alles gut bedienbar ist. Typisch: passende Bilder in einem neutralen Rahmen, dessen Grundfläche und Hauptfarbe überall passen würden. Zurück zu Abschnitt 4.
-- **Verkleidet:** Das Thema steht der Aufgabe im Weg. Merkmale: Das Motiv nimmt Platz, den die häufigste Handlung braucht; Bedienelemente haben die Form von Gegenständen oder sind nicht mehr als solche erkennbar; es geht nur mit wenigen Einträgen oder kurzen Texten auf; Nachgebautes ersetzt Lesbares. Motiv verkleinern, auf Farbe und Schrift zurückführen oder streichen.
+- **Verkleidet:** Das Thema steht der Aufgabe im Weg. Merkmale: Das Motiv nimmt Platz, den die häufigste Handlung braucht; Bedienelemente sind klein geworden oder nicht mehr als solche erkennbar; es geht nur mit wenigen Einträgen oder kurzen Texten auf; Nachgebautes ersetzt Lesbares. Motiv verkleinern, auf Farbe und Schrift zurückführen oder streichen.
 
-## 6. Eine Richtung oder mehrere
+## 6. Leitidee wählen
 
-Lässt die Ableitungstabelle bei Aufbau oder Ton zwei begründete Antworten zu, skizziere beide (höchstens drei) und wähle nach dem Steckbrief. Sonst arbeite eine Richtung aus. Jede Richtung muss passen; Auffallen zählt nicht als Vorteil.
+Bei neuer App oder Redesign schreibst du drei Leitideen auf, die sich im Aufbau unterscheiden, und skizzierst die zwei besten als schnelle Bilder der Hauptansicht mit echten Inhalten. Wähle nach dieser Reihenfolge: beantwortet die wichtigste Frage am schnellsten, passt zu Situation und Menschen, hält den größten Fall aus, trifft den Ton. Erst bei Gleichstand gewinnt die mit mehr Atmosphäre. Auffallen allein zählt nicht.
+
+Trägt keine Leitidee, nimm den vertrauten Aufbau und lass Farbe, Schrift und Bilder die Welt zeigen.

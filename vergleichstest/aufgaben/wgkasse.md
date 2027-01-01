@@ -1,0 +1,2 @@
+# WG-Kasse
+Android- und iOS-App. Vier Leute in einer WG teilen Einkäufe, Putzmittel, Internet und Pizza. Nach dem Einkauf tippt jemand Betrag und Zweck ein, meist noch in der Küche beim Auspacken. Alle wollen sehen, wer wem wie viel schuldet, ohne dass es unangenehm wird. Je Ausgabe: Betrag, Zweck, wer bezahlt hat, wer beteiligt ist, Datum, Foto vom Kassenbon. Etwa 30 Ausgaben im Monat. Am Monatsende wird ausgeglichen. Selten: Mitbewohner zieht aus.

@@ -31,13 +31,13 @@ Der erste Render ist ein Entwurf. Sieh dir jede Ansicht normal und stark verklei
 
 | Punkt | Ziel |
 | --- | --- |
-| Betonung | Ist eine Sache jetzt dran, hat sie die größte und kräftigste Fläche. Sind viele gleich dran, sehen sie gleich aus. Erledigtes ist leiser als Offenes, auch verkleinert erkennbar, und bleibt lesbar. |
+| Betonung | Ist eine Sache jetzt dran, hat sie die größte und kräftigste Fläche. Sind viele gleich dran, sehen sie gleich aus. Erledigtes ist leiser als Offenes, auch verkleinert erkennbar, und bleibt lesbar; nur wo Gesammeltes die Belohnung ist, darf es leuchten. |
 | Farbe | ein ruhiger Grund, höchstens zwei kräftige Flächenfarben, eine Aktionsfarbe nur für Bedienbares; alle klar voneinander abgesetzt. Farben, die Inhalt oder Status bedeuten, zählen nicht mit. Dichten Werkzeugen reichen Grund und Aktionsfarbe; sonst wirkt eine Ansicht in Abstufungen nur eines Farbtons unfertig. |
 | Schrift | drei bis vier Größen mit deutlichen Stufen; die wichtigste Angabe ist rund 2,5-mal so groß wie die kleinste, in Tabellen, Formularen und Einstellungen weniger. Bei schwacher Sehkraft wächst zuerst das Wichtigste, Nebenangaben rücken darunter. |
-| Bilder | falls vorhanden: ein Stil, ein Licht, ein Ausschnitt; das Motiv füllt den Rahmen und ist groß genug, um etwas zu erkennen. Ein dünnes Umriss-Icon ersetzt kein Bild des Gegenstands. |
+| Bilder | falls vorhanden: ein Stil, ein Licht, ein Ausschnitt; das Motiv füllt den Rahmen und ist groß genug, um etwas zu erkennen. Bild und Inhalt bilden eine Fläche, statt als Briefmarke daneben zu kleben. Gezeichnetes hat Licht, Volumen und Einzelheiten. Ein dünnes Umriss-Icon ersetzt kein Bild des Gegenstands. |
 | Flächen | eine Art von Tiefe (Schatten, Stufung oder Kante), überall gleich. Reine Umrisse nur für Nachrangiges und Eingabefelder. |
 | Platz | keine Lücke ohne Grund; freier Platz geht an das Wichtigste. Unter kurzen Listen darf er bleiben. |
-| Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Darf bei Gefährlichem keine Antwort naheliegen, tragen alle die Aktionsfarbe. |
+| Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und schlicht. |
 
 Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nutzerwunsch, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
 
