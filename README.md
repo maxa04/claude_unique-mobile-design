@@ -9,6 +9,7 @@
 <div align="center">
 
 [![Version][version-shield]][version-url]
+[![Lizenz: MIT][license-shield]][license-url]
 [![Claude Code Plugin][plugin-shield]][plugin-url]
 
 </div>
@@ -16,53 +17,89 @@
 <div align="center">
   <a href="#quick-start">Quick Start</a> &middot;
   <a href="#install">Install</a> &middot;
-  <a href="#aktualisieren">Aktualisieren</a> &middot;
+  <a href="docs/aktualisieren.md">Aktualisieren</a> &middot;
   <a href="docs/erster-start.md">Erster Start</a> &middot;
-  <a href="docs/befehle.md">Befehle</a> &middot;
+  <a href="docs/befehle.md">Befehle und Stile</a> &middot;
   <a href="docs/wie-es-arbeitet.md">Wie es arbeitet</a>
 </div>
 
-> Ein eigenständiges, auf deine App zugeschnittenes Design — erst verstehen, dann zeigen, dann bauen.
+> Ein Design, das zu deiner App passt: erst verstehen, dann zeigen, dann bauen.
 
 ---
 
-![Finanz-App vorher und nachher: oben dunkelblaue Karten mit Tab-Leiste, unten honiggelbe Fächer für freies Geld, Verträge und Rückblick](docs/bilder/finanzen-vorher-nachher.webp)
+![Haushalts-App in vier Ansichten. Vorher: gleiche weiße Karten, jeder Bereich mit anderer Kopffarbe. Nachher: gelber Familienplaner mit einem Feld je Person, Suppentopf fürs Abendessen, bebildertem Einkaufszettel und Haus im Schnitt](docs/bilder/haushalt-vorher-nachher.webp)
 
-![Fahrtenbuch-App vorher und nachher: oben dunkler Kopf mit Listen, unten violette Stofffächer mit Zetteln je Fahrt](docs/bilder/fahrtenbuch-vorher-nachher.webp)
-
-Zwei Redesigns mit Version 5.9.1 (Modell Opus), ohne Vorbilder: eine Finanz-App und eine Fahrtenbuch-App. Unten stehen Konzeptbilder mit Beispieldaten, noch nichts davon ist gebaut. Deine Ergebnisse sehen anders aus.
+Eine bestehende Haushalts-App, neu gestaltet mit diesem Plugin. Dieselben Funktionen, aber man sieht sofort, worum es geht. Konzeptbilder mit Beispieldaten; gebaut wird erst nach deinem Ja.
 
 ## Warum
 
-KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Wenn deine App ein eigenes Gesicht haben soll und du die Richtung sehen willst, bevor gebaut wird, ist dieses Plugin für dich.
+KI-Entwürfe sehen oft gleich aus: Karten, Verlauf, Tab-Leiste, egal ob Finanzen oder Gartenarbeit. Auffallen um jeden Preis hilft aber auch niemandem. Wenn du mit Claude Code eine App baust und ein Design willst, das zu genau dieser App passt, ist das Plugin für dich. Es klärt zuerst, was die App tut, wer sie in welcher Situation benutzt und was ein Fehler kostet, und entwirft danach.
+
+## Handy und Desktop
+
+![Dieselbe Haushalts-App auf dem Handy als Tagesansicht und am Desktop als Wochenplan mit Spalten je Person und Einkaufszettel](docs/bilder/haushalt-handy-desktop.webp)
+
+Jedes Gerät bekommt seinen eigenen Aufbau statt einer gestreckten Handy-Ansicht: unterwegs der heutige Tag, am Rechner die ganze Woche. Farben, Bilder und Worte bleiben gleich.
+
+## Automatisch oder manuell
+
+**Automatisch** ist der Standard. Du bekommst genau einen Vorschlag, der frei aus deiner App entsteht und an keine Stilliste gebunden ist. So verschieden fällt das aus:
+
+![Vier Apps mit je zwei Ansichten: Gießplan mit Blumentöpfen zum Abhaken, Schichtübergabe einer Bar mit Bierdeckeln und Kassenfächern, Medikamentenplan mit dem Tag als Tablettenbox, Dienstplan mit dem nächsten Dienst und zwei Wochen Überblick](docs/bilder/vier-apps.webp)
+
+**Manuell** wählst du den Stil selbst. Inhalte, Gewichtung und Worte kommen weiter aus deiner App; der Stil bestimmt Aussehen, Navigation und typischen Aufbau. Dieselbe Gieß-App in neun Systemstilen:
+
+![Gieß-App in den Stilen iOS, Material, One UI, HyperOS, Nothing OS, macOS, Windows, Ubuntu und KDE](skills/unique-mobile-design/beispiele/stile.jpg)
+
+Und in 16 freien Stilen, von schlicht über Bento (Kacheln) und Glas bis Retro und Bauhaus:
+
+![Gieß-App in 16 freien Stilen](skills/unique-mobile-design/beispiele/stile-frei.jpg)
+
+Dazu kommt `system`: auf jedem Gerät der eigene Stil. Die Systemstile sind angelehnt, keine Kopien, und stehen in keiner Verbindung zu den Herstellern.
+
+→ [Alle 26 Stile und wie du sie mischst](docs/befehle.md#automatisch-oder-manuell)
 
 ## Funktionen
 
-- **Zugeschnitten auf deine App:** Aufbau, Farben, Schrift und Bewegung leiten sich aus Zweck und Zielgruppe ab.
-- **Geführtes Setup, wenn du willst:** Schritt für Schritt mit Beispielbildern zu Farbe, Formen, Material, Schrift, Aufbau und Navigation. Alles Übersprungene entscheidet das Plugin.
-- **Erst sehen, dann bauen:** Du bekommst Konzeptbilder, und gebaut wird erst nach deinem Ja.
-- **Mit Material und Licht:** Motiv, Oberfläche und Akzentfarbe kommen aus deiner App und ziehen sich bis in die Unterseiten.
-- **Passende Motivsuche:** Für den Gegenstand deiner App wird gesucht, was es dafür gibt: deine Fotos, selbst Gerendertes, frei lizenzierte Sammlungen oder Schnittstellen. Lizenz, Kosten und Datenübertragung werden vorher geprüft, ohne dein Ja wird nichts Kostenpflichtiges oder Datensendendes eingebaut.
-- **Ausbauideen:** Jeder Vorschlag endet mit drei Ideen, wie du die App erweitern oder persönlicher machen kannst, mit Aufwand und Haken. Gebaut wird nur, was du auswählst.
-- **Weniger Wiederholung:** Jeder neue Entwurf startet mit einem Zufallswurf und wird mit deinen früheren Projekten verglichen. Ähnliche Ideen können trotzdem wiederkommen.
-- **Bleibt konsistent:** Jedes Projekt merkt sich seine Design DNA, auch für neue Screens.
-- **Kritischer Zweitblick:** Ein eigener Prüfer-Agent bewertet den Entwurf, bevor du ihn siehst.
-- **Neu oder Redesign:** Bei bestehenden Apps werden die Funktionen erfasst und im neuen Entwurf wieder zugeordnet.
-- **Für alle Plattformen:** iOS, Android, Tablets, Web, Desktop und PWA.
-- **Mitnehmbar:** Export als Design Tokens, CSS-Variablen, Markdown und JSON.
-
-## Wann nicht
-
-Für kleine Änderungen innerhalb einer bereits freigegebenen Design DNA ist der vollständige Konzeptprozess nicht nötig. Das Plugin ersetzt weder Tests mit echten Nutzern noch Prüfungen auf echten Geräten.
+- **Passt zu deiner App:** Aufbau, Farben, Schrift und Bilder haben einen Grund in Aufgabe, Nutzern und Situation, und du siehst ihn zu jeder Entscheidung.
+- **Erst sehen, dann bauen:** Du bekommst Konzeptbilder. Produktcode wird erst nach deiner Freigabe geändert.
+- **Stil nach Wunsch:** 26 Stile zur Wahl, mischbar; Farbe, Form und Schrift lassen sich auch einzeln bestimmen.
+- **Nichts geht verloren:** Beim Redesign bekommt jede vorhandene Funktion einen Platz im neuen Entwurf.
+- **Unabhängiger Zweitblick:** Ein Prüfer sieht zuerst nur die Bilder und sagt, wofür er die App hält. Was unklar ist, fällt auf, bevor du es siehst.
+- **Bleibt einheitlich:** Dein Projekt merkt sich freigegebene Farben, Schriften, Abstände und Bausteine, auch für spätere Screens.
+- **Für alle Geräte:** iOS, Android, Tablets, Web, Desktop und installierbare Web-Apps.
+- **Zum Mitnehmen:** Export von Farben, Schriften und Maßen als Design Tokens, CSS-Variablen, Markdown und JSON.
 
 ## Quick Start
 
 ```text
-/unique-mobile-design:design            neue App oder neuer Screen: Konzept mit Bildern
-/unique-mobile-design:design-redesign   bestehende App: Vorher und Nachher
-/unique-mobile-design:design-setup      geführt: Schritt für Schritt mit Beispielbildern
-/unique-mobile-design:design-audit      Design prüfen, ohne etwas zu ändern
+/unique-mobile-design:design            automatisch: ein Vorschlag, passend zu deiner App
+/unique-mobile-design:design-style      manuell: Stil selbst wählen, z. B. One UI oder Bento
+/unique-mobile-design:design-redesign   bestehende App neu gestalten, mit Vorher und Nachher
+/unique-mobile-design:design-improve    gezielt verbessern, z. B. Bewegung oder Icons
+/unique-mobile-design:design-audit      prüfen, ohne etwas zu ändern
+/unique-mobile-design:design-system     gemerktes Design zeigen, exportieren oder zurücksetzen
 ```
+
+Zum Beispiel:
+
+```text
+/unique-mobile-design:design Eine App, mit der eine Bar nachts die Schicht übergibt
+```
+
+```text
+/unique-mobile-design:design-style one-ui Einkaufsliste für die Familie
+```
+
+Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entscheidung.
+
+→ [Erster Start, Schritt für Schritt](docs/erster-start.md), auch mit Angaben zu Dauer und Verbrauch
+
+## Wann nicht
+
+Für kleine Änderungen an einem freigegebenen Design brauchst du den ganzen Ablauf nicht. Das Plugin ersetzt weder Tests mit echten Nutzern noch Prüfungen auf echten Geräten.
+
+Ehrlich zum Stand: Im [Blindvergleich](vergleichstest/README.md) mit Entwürfen ganz ohne Plugin gab es an vier Aufgaben einen Gleichstand (4,2 zu 4,2 von 5). Mit Plugin passten die Entwürfe besser zur Aufgabe, ohne Plugin sahen sie besser aus. Den Vorteil bringt das Plugin also eher im Ablauf: gewählter Stil, begründete Entscheidungen, Freigabe vor dem Bauen und eine Design DNA für alle weiteren Ansichten. Bewertet hat ein KI-Modell; ein Urteil von Menschen fehlt.
 
 ## Install
 
@@ -95,67 +132,35 @@ Ein Eintrag in der `.claude/settings.json` deines Repositorys reicht in Cloud-Si
 
 ### Voraussetzungen
 
-Claude Code, für Design Memory, Zufallswurf, Stilvergleich und Export Python 3, für Konzeptbilder ein Browser (zum Beispiel über Playwright).
+Claude Code, für das gemerkte Design und den Export Python 3, für Konzeptbilder ein Bildwerkzeug oder Browser (zum Beispiel über Playwright).
 
 ## Aktualisieren
 
-Eine neue Version kommt nicht von selbst an, solange du Auto-Update nicht einschaltest. Lokale Installation und claude.ai-Konto werden getrennt aktualisiert.
+Neue Versionen kommen nur von selbst, wenn du Auto-Update einschaltest. Lokale Installation und claude.ai-Konto aktualisierst du getrennt, danach startest du eine neue Sitzung.
 
-| Wo du arbeitest | So aktualisierst du | Automatisch |
-| --- | --- | --- |
-| Terminal | die beiden Befehle unten | `/plugin` → **Marketplaces** → Marketplace wählen → Auto-Update einschalten |
-| Desktop-App, lokale Sitzung | dieselben Befehle in einem Terminal auf deinem Rechner | wie im Terminal |
-| Desktop-App oder claude.ai/code, Cloud-Sitzung | [claude.ai/customize/plugins](https://claude.ai/customize/plugins) → beim Marketplace **Check for updates** | dort **Sync automatically** einschalten |
-
-```bash
-claude plugin marketplace update unique-mobile-design-local
-```
-
-```bash
-claude plugin update unique-mobile-design@unique-mobile-design-local
-```
-
-Danach immer **eine neue Sitzung starten**. Im Terminal reicht auch `/reload-plugins`. Welche Version installiert ist, zeigt `claude plugin list`.
-
-Die Dokumentation beschreibt keinen Knopf zum Aktualisieren in der Desktop-App für lokale Sitzungen, deshalb der Weg über das Terminal.
-
-## Dauer und Verbrauch
-
-Ein Redesign bis zu den Konzeptbildern dauert **von rund 10 Minuten bis deutlich über 30 Minuten** (Opus, Cloud). Ohne Vorbilder waren es in sieben Testläufen 9 bis 15 Minuten und 57.000 bis 90.000 Ausgabe-Tokens (nach API-Listenpreis etwa 3 bis 6 US-Dollar). Mit Screenshots als Maßstab und einem räumlich gerenderten Auto dauerte ein Lauf 37 Minuten und brauchte 112.000 Ausgabe-Tokens (etwa 7,60 US-Dollar). Mit einem Abo zählt der Verbrauch gegen dein Limit. Das Bauen danach ist nicht gemessen.
-
-→ [Erster Start, Schritt für Schritt, mit allen Messwerten](docs/erster-start.md)
-
-## Beispiel
-
-```text
-/unique-mobile-design:design Eine App, mit der eine Bar nachts die Schicht übergibt
-```
-
-Claude fragt nur nach, was fehlt, zeigt Konzeptbilder und wartet auf deine Entscheidung.
+→ [Aktualisieren im Terminal, in der Desktop-App und in der Cloud](docs/aktualisieren.md)
 
 ## Mehr
 
-Der Hauptskill `/unique-mobile-design:unique-mobile-design` nimmt auch freien Text an. Daneben gibt es 20 Befehle und 8 Arbeitsmodi, vom geführten Setup bis zur Prüfung der Barrierefreiheit.
-
-→ [Alle Befehle, Modi und das geführte Setup](docs/befehle.md)
-
-Ablauf, Prioritäten, Design Memory und die technischen Grenzen sind gesondert beschrieben.
-
-→ [Wie das Plugin arbeitet](docs/wie-es-arbeitet.md)
+- [Alle Befehle, Stile und Modi](docs/befehle.md), auch für den Umstieg von den 20 alten Befehlen
+- [Wie das Plugin arbeitet](docs/wie-es-arbeitet.md): Ablauf, gemerktes Design und technische Grenzen
+- [Das Haushalts-Beispiel im Einzelnen](docs/beispiel-haushalt.md)
 
 ## Mitmachen
 
-Fehler und Ideen als Issue. Ob das Plugin Entwürfe wirklich verbessert, lässt sich mit dem [Blindvergleich](vergleichstest/README.md) selbst prüfen.
+Fehler und Ideen gern als Issue.
 
 ## Lizenz
 
-Noch keine Lizenz festgelegt. Ohne Lizenz bleiben alle Rechte beim Autor.
+Open Source unter der [MIT-Lizenz](LICENSE). Du darfst das Plugin frei nutzen, ändern und weitergeben, auch kommerziell, solange der Lizenzhinweis erhalten bleibt.
 
 ---
 
 Crafted with [Readme Craft](https://github.com/motiful/readme-craft)
 
-[version-shield]: https://img.shields.io/badge/version-5.9.2-355cff
+[version-shield]: https://img.shields.io/badge/version-6.0.0-355cff
 [version-url]: .claude-plugin/plugin.json
+[license-shield]: https://img.shields.io/badge/Lizenz-MIT-355cff
+[license-url]: LICENSE
 [plugin-shield]: https://img.shields.io/badge/Claude%20Code-Plugin-355cff
 [plugin-url]: #install

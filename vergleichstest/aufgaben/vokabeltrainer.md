@@ -1,0 +1,2 @@
+# Vokabeltrainer
+Android- und iOS-App. Ein zehnjähriges Kind übt nachmittags zu Hause fünf bis zehn Minuten englische Vokabeln für die Schule, oft ohne große Lust. Je Vokabel: deutsches Wort, englisches Wort, Beispielsatz, Bild, Aussprache zum Anhören, wie sicher sie sitzt. Heute sind zwölf Wörter aus Unit 3 dran. Ein Fehler ist nicht schlimm, soll aber erklärt werden und später wiederkommen. Selten: neue Unit auswählen, Eltern sehen den Fortschritt.

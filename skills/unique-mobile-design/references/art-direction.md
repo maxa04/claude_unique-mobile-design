@@ -1,94 +1,59 @@
-# Art Direction und Qualitätsprüfung
+# Gestalten, zeigen, nachbauen
 
-Dieses Dokument beschreibt, wie aus Produktverständnis ein umsetzbares Design wird. Es ist kein Stil-Template.
+Voraussetzung: Steckbrief und Ableitungstabelle aus `passung.md` liegen vor.
 
-## 1. Produktthese
+## 1. Hierarchie
 
-Formuliere vor dem Entwurf:
+Bestimme je Ansicht: Primärinformation, Primäraktion, Nebeninformation, seltene Funktionen, Zustände, Weg hinein und hinaus. Die häufigste Aufgabe bekommt den meisten Platz und den besten Griff. Formulare, Einstellungen und Tabellen brauchen keinen Blickfang.
 
-- **Nutzeraufgabe:** Was möchte jemand in dieser Situation erledigen?
-- **Produktversprechen:** Was macht die App dabei einfacher, sicherer oder angenehmer?
-- **Leitidee:** Welches visuelle Prinzip bringt dieses Versprechen auf den Bildschirm?
-- **Gefühl:** Was soll die App auslösen und wodurch wird es sichtbar?
+## 2. Bilder, Material und Bewegung
 
-Wenn Leitidee und Nutzung nicht zusammenpassen, ist die Idee zu verwerfen.
+- Motive zeigen Inhalt, geben Orientierung oder tragen den Ton. Fehlt ein gutes Motiv, gestalte ohne Bild; Farbe, Schrift und die Form der Inhalte tragen dann die Welt der App. Gehören Fotos der Nutzer zum Inhalt und liegen keine vor, setze Beispielbilder an ihre Stelle, groß genug für ihren Zweck (erkennen, vergleichen), und nenne sie im Begleittext. Eine leere Fläche zeigt nicht, ob die Ansicht funktioniert.
+- Text liegt auf ruhigen Flächen mit gerechnetem Kontrast (4,5:1). Woran man ein Bedienelement und seinen Zustand erkennt (Fläche, Rand oder Zeichen), hebt sich mit 3:1 ab. Bedienelemente bleiben ohne Textur.
+- Aktionen und Angaben, nach denen gehandelt wird, stehen mindestens in Fließtextgröße (iOS 17 pt, Android 16 sp); kleiner sind nur Nebenangaben, nie unter 12. Der Inhalt selbst ist keine Nebenangabe, auch nicht als kurzes Wort auf kleinen Karten. Systemkomponenten behalten ihre Maße. Passt der Text nicht, ändere die Form, nicht die Schriftgröße.
+- Bewegung erklärt einen Zustandswechsel; es gibt eine Fassung für reduzierte Bewegung.
+- Externe Assets: Lizenz, Kosten, Namensnennung und Datenübertragung prüfen, Ungeprüftes nicht einbauen. Kostenpflichtiges, Konten und Datenübertragung brauchen Zustimmung. Offline-Fallback vorsehen.
 
-## 2. Drei Richtungen vergleichen
+## 3. Konzeptbilder
 
-Entwickle drei kurze Richtungen, keine drei fertigen Designsysteme. Für jede: ein Satz zur Bildsprache, ein Satz zur Komposition und ein konkreter Vorteil/Nachteil. Eine Richtung muss die naheliegende Branchenlösung hinterfragen.
+- ohne Bildwerkzeug: HTML-Vorschau in `design-vorschlag/` liefern und die Prüfung am Bild als „ungeprüft“ nennen
+- bei iOS und Android ein Entwurf auf der Plattform, die der Steckbrief nahelegt, sonst iOS
+- echte Zielgrößen, nur die Oberfläche, ohne Geräterahmen (Desktop: ganzes Fenster, siehe `stile.md`)
+- realistische Inhalte in der Menge aus dem Steckbrief, als Beispieldaten gekennzeichnet (im Begleittext, nicht im Bild); beim Redesign dieselben wie vorher, neu erfundene nennst du
+- mindestens Startansicht und wichtigste Folgeansicht (der längste oder fehleranfälligste Schritt des häufigsten Ablaufs, auch wenn es ein Ausnahmefall ist); der heikelste Zustand aus der Zeile „Folgen“ steckt in einer davon oder bekommt ein eigenes Bild. Sind nur zwei Bilder möglich und die Folge gefährlich oder unumkehrbar, zeigt das zweite diesen Zustand
+- bei mehreren Rollen zeigt die Startansicht die Rolle aus der Zeile „Aufgabe“
+- zur eigenen Kontrolle: große Schrift (200 %) für jede Ansicht; kleinster und größter Fall und leerer Zustand, wo die Menge schwankt. Gezeigt nur, wenn sie anders aussehen als erwartet
+- gezeigte Bilder in Schriftstufe und Helligkeit aus dem Steckbrief („große Schrift“ ohne Zahl: rund 130 %); Text berührt nie den Rand seiner Fläche; Platz für Statusleiste und Systemgesten frei
+- Warn- und Sicherheitstexte (Gesundheit, Recht, Geld) als Entwurf kennzeichnen, der fachlich geprüft werden muss
+- bei Redesigns Vorher/Nachher mit demselben Aufgaben- und Datenumfang; jede alte Funktion ist zugeordnet
 
-Wähle anhand der Aufgabe, nicht anhand von Neuheit. Halte die verworfenen Richtungen knapp fest, damit die Entscheidung nachvollziehbar bleibt.
+## 4. Ausarbeiten
 
-## 3. Informationsarchitektur und Komposition
+Der erste Render ist ein Entwurf. Sieh dir jede Ansicht normal und stark verkleinert an und vergleiche mit diesen Zielen:
 
-Die häufigste Aufgabe bestimmt die visuelle Priorität. Bestimme:
-- Primärinformation und Primäraktion
-- sekundäre Informationen
-- seltene oder kontextuelle Informationen
-- Zustände und Rückmeldungen
-- Navigationsorte und Wege
+| Punkt | Ziel |
+| --- | --- |
+| Betonung | Ist eine Sache jetzt dran, hat sie die größte und kräftigste Fläche. Sind viele gleich dran, sehen sie gleich aus. Erledigtes ist leiser als Offenes, auch verkleinert erkennbar, und bleibt lesbar; nur wo Gesammeltes die Belohnung ist, darf es leuchten. |
+| Farbe | ein ruhiger Grund, höchstens zwei kräftige Flächenfarben, eine Aktionsfarbe nur für Bedienbares; alle klar voneinander abgesetzt. Farben, die Inhalt oder Status bedeuten, zählen nicht mit. Dichten Werkzeugen reichen Grund und Aktionsfarbe; sonst wirkt eine Ansicht in Abstufungen nur eines Farbtons unfertig. |
+| Schrift | drei bis vier Größen mit deutlichen Stufen; die wichtigste Angabe ist rund 2,5-mal so groß wie die kleinste, in Tabellen, Formularen und Einstellungen weniger. Bei schwacher Sehkraft wächst zuerst das Wichtigste, Nebenangaben rücken darunter. |
+| Bilder | falls vorhanden: ein Stil, ein Licht, ein Ausschnitt; das Motiv füllt den Rahmen und ist groß genug, um etwas zu erkennen. Bild und Inhalt bilden eine Fläche, statt als Briefmarke daneben zu kleben. Gezeichnetes hat Licht, Volumen und Einzelheiten. Ein dünnes Umriss-Icon ersetzt kein Bild des Gegenstands. |
+| Flächen | eine Art von Tiefe (Schatten, Stufung oder Kante), überall gleich. Reine Umrisse nur für Nachrangiges und Eingabefelder. |
+| Platz | keine Lücke ohne Grund; freier Platz geht an das Wichtigste. Unter kurzen Listen darf er bleiben. |
+| Aktionen | eine gefüllte Hauptaktion, die zweite leichter, aber gleich gut zu treffen. In Listen hat jeder gleichrangige Eintrag dieselbe kompakte Aktion. Bei Gefährlichem ist die sichere Antwort die kräftigste; gibt es keine sichere, sind alle gleich groß und gleich gestaltet. |
 
-Jeder Screen braucht eine erkennbare Hierarchie. Nicht jeder Screen braucht einen großen Blickfang. Formulare, Einstellungen, Tabellen und dichte Arbeitsoberflächen dürfen funktional und ruhig sein, wenn das die Aufgabe am besten unterstützt.
+Nenne bis zu drei schwache Stellen je Ansicht, behebe sie und rendere neu; zwei Runden. Nach jeder gilt die Gegenprobe (`passung.md`, Abschnitt 5). Nutzerwunsch, gewählter Stil, Marke, DNA, Ableitungstabelle und Plattform gehen diesen Zielen vor. Eine Farbe, die nur bunt ist, und ein Bild, das die Aufgabe verdrängt, sind keine Verbesserung.
 
-## 4. Bildwelt, Material und Licht
+## 5. Prüfung vor der Freigabe
 
-Wähle nur Motive, die Bedeutung, Orientierung oder emotionale Identität beitragen. Keine Dekoration als Ersatz für Produktverständnis. Wenn ein Gegenstand gezeigt wird, muss er hochwertig und im Zielstil ausgearbeitet sein. Wenn ein gutes Motiv nicht verfügbar ist, gestalte ohne Motiv.
+Lege Steckbrief und Ableitungstabelle als `design-vorschlag/begruendung.md` ab. Starte den Agenten `design-critic` nur mit Pfaden: zuerst die Ansichten, dann die Begründung und die Kontrollbilder (Arbeitsentwurf, kleinster und größter Fall, leer, große Schrift; in `design-vorschlag/kontrolle/`). Legt der Nutzer die Dateien genau fest, kommen Begründung und Kontrollbilder in einen temporären Ordner. Beschreibe das Design im Auftrag nicht, sonst ist sein Ersteindruck wertlos. Ohne Agenten beantworte seine Fragen selbst und kennzeichne das Ergebnis als Selbstprüfung.
 
-Material und Licht sollen die Oberfläche unterstützen, nicht die Bedienbarkeit stören:
-- Bedienelemente bleiben klar lesbar und als interaktiv erkennbar.
-- Text liegt auf ruhigen Flächen mit geprüftem Kontrast.
-- Texturen bleiben aus Navigation und kleinen Controls heraus.
-- Motion erklärt Zustände oder unterstützt Orientierung; reduzierte Bewegung wird berücksichtigt.
+Vor der Freigabe behebst du jedes „Nein“ bei den Fragen 1 bis 7 und jeden kritischen Mangel (Bedienung, Lesbarkeit, Kontrast, fehlende Funktion, Motiv verdrängt Antwort, Überblick oder Eingabe). Ändere dafür die Zeile der Ableitungstabelle, aus der der Fehler kommt, und rendere neu. Der Rest bleibt sichtbar offen.
 
-Bei externen Assets Lizenz, Kosten, Namensnennung und Datenübertragung prüfen. Nicht geprüfte Quellen nicht einbauen. Kostenpflichtige Dienste, Konten und Datenübertragung benötigen Zustimmung. Immer einen Offline-Fallback vorsehen.
+## 6. Nachbau prüfen
 
-## 5. Konzeptqualität
+1. Screenshots der laufenden App mit gleichem Viewport, Inhalt und Zustand wie im Konzept.
+2. Nebeneinander vergleichen, Abweichungen nach Wirkung sortieren: kritisch, sichtbar, kosmetisch.
+3. Kritische und sichtbare beheben, solange sie innerhalb der Freigabe liegen; höchstens zwei Runden, dann Rest dokumentieren.
+4. Außerdem prüfen: wichtigste Abläufe, schmale und breite Ansicht, große Schrift, Fokus und Screenreader, leere, Lade-, Fehler- und Erfolgszustände, reduzierte Bewegung.
 
-Konzeptbilder müssen:
-- reale Zielgrößen und Viewports zeigen,
-- realistische, als Beispieldaten erkennbare Inhalte enthalten,
-- wichtige Zustände und Interaktionen vermitteln,
-- visuell konsistent sein, ohne jede Ansicht gleich aufzubauen,
-- die Plattformkonventionen respektieren.
-
-Bei Redesigns muss das Vorher/Nachher denselben Aufgaben- und Datenumfang zeigen. Ein neuer Look darf keine vorhandene Funktion verschwinden lassen.
-
-## 6. Quality Gate vor der Freigabe
-
-Der Critic beantwortet jede Frage mit **Ja / Teilweise / Nein / Nicht prüfbar** und nennt einen Bildbeleg:
-
-1. Ist die App und ihre Hauptaufgabe ohne Erklärung erkennbar?
-2. Passt die Richtung zur Zielgruppe und Nutzungssituation?
-3. Ist die Hierarchie eindeutig und die wichtigste Aktion auffindbar?
-4. Wirkt die Bildsprache eigenständig und begründet?
-5. Sind alle gezeigten Screens auf demselben Qualitätsniveau?
-6. Sind Typografie, Kontrast, Abstände und Umbrüche sorgfältig?
-7. Sind Plattform und relevante Größen berücksichtigt?
-8. Sind Interaktionen und wichtige Zustände verständlich?
-9. Ist die Gestaltung technisch realisierbar?
-10. Gibt es generische Muster ohne nachvollziehbare Funktion?
-
-„Teilweise“ ist ein offener Befund, nicht automatisch ein Fehlschlag. Kritische UX-, Kontrast- oder Funktionsprobleme müssen vor der Freigabe behoben sein. Nicht prüfbare Punkte bleiben sichtbar offen.
-
-## 7. Umsetzung und Nachbau
-
-Nach Freigabe:
-1. Screenshots mit identischem Viewport, Inhalt und Zustand erstellen.
-2. Konzept und Umsetzung nebeneinander vergleichen.
-3. Abweichungen nach Wirkung sortieren: kritisch, sichtbar, kosmetisch.
-4. Kritische und sichtbare Abweichungen beheben, sofern sie innerhalb der Freigabe liegen.
-5. Bei notwendiger Richtungsänderung neue Konzeptfreigabe einholen.
-
-Maximal zwei visuelle Korrekturrunden. Danach offene Abweichungen und Gründe dokumentieren. Ohne echten Screenshot ist die Nachbau-Prüfung ungeprüft.
-
-## 8. Abschluss-Quality-Gate
-
-Am gebauten Produkt prüfen:
-- wichtigste Nutzeraufgaben und Regressionen,
-- visuelle Übereinstimmung mit freigegebenem Konzept,
-- schmale und breite Viewports / relevante Geräte,
-- Fokus, Screenreader-Semantik und Kontrast,
-- leere, Lade-, Fehler-, Erfolgs- und deaktivierte Zustände,
-- reduzierte Bewegung und Performance.
-
-Ergebnisse mit Status und Beleg dokumentieren. Ein grüner Code-Test beweist keine visuelle Qualität; ein schönes Bild beweist keine funktionierende App.
+Ohne echten Screenshot ist der Nachbau ungeprüft.

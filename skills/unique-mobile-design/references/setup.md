@@ -1,40 +1,22 @@
-# Projektstart und optionales Design-Setup
+# Einzelheiten selbst bestimmen
 
-Das Setup soll Entscheidungen erleichtern, nicht den Nutzer durch einen langen Fragebogen zwingen.
+Für den Weg `manuell`, wenn dem Nutzer ein fertiger Stil nicht reicht oder er Farbe, Form, Schrift oder Dichte einzeln wählen will. Jede Frage ist überspringbar, „entscheide du“ und „fertig“ gehen immer.
 
-## 1. Projekt lesen
+## Fragen
 
-Erfasse Zweck, Zielgruppe, wichtigste Aufgabe, Plattform, vorhandene Funktionen und visuelle Vorgaben aus dem Projekt. Lies vorhandene DNA. Frage nur nach wesentlichen Lücken.
+Fülle zuerst den Steckbrief aus `passung.md`, so weit Projekt und DNA reichen. Fehlen Menschen, Situation oder Folgen, frage zuerst danach: Sie bestimmen das Design stärker als der Geschmack.
 
-## 2. Optionaler Stil-Dialog
+Dann höchstens eine Frage pro Nachricht, nur soweit noch offen:
+1. Welcher Stil als Ausgangspunkt (`stile.md`), oder automatisch?
+2. Wie soll die App wirken, und wonach auf keinen Fall?
+3. Hell, dunkel oder nach System?
+4. Hauptfarbe oder Marke, ausgeschlossene Farben?
+5. Formen, Material, Schrift?
+6. Dicht oder ruhig?
+7. Gewohnte Navigation, Referenz-Apps, No-Gos?
 
-Biete den geführten Dialog an, wenn der Nutzer noch keine klare Richtung hat. Er ist freiwillig und jederzeit überspringbar.
+Nenne bei jeder Frage, was nach Steckbrief und gewähltem Stil am besten passt und warum. Tafeln in `beispiele/` zeigen Möglichkeiten, keine Vorlagen: stile, stile-frei, grund, farbe, form, tiefe, material, schrift, dichte, anordnung, navigation (je `.jpg`). Hör auf, sobald es für einen guten Entwurf reicht.
 
-Stelle höchstens eine Frage pro Nachricht. Nutze die Bildtafeln nur als Orientierung, nicht als Vorlagen. Der Nutzer darf frei antworten, mehrere Optionen kombinieren oder „entscheide du“ sagen.
+## Übergabe
 
-Verfügbare Tafeln in beispiele/: grund.jpg, farbe.jpg, form.jpg, tiefe.jpg, material.jpg, schrift.jpg, dichte.jpg, anordnung.jpg und navigation.jpg.
-
-Frage in dieser Reihenfolge, aber nur soweit relevant:
-1. Welches Gefühl soll die App vermitteln?
-2. Eher hell, dunkel oder kontextabhängig?
-3. Gibt es eine Hauptfarbe, Marke oder Farben, die ausgeschlossen sind?
-4. Welche Formensprache / Materialwirkung spricht an?
-5. Wie dicht oder ruhig soll die Oberfläche sein?
-6. Welche Navigation ist vertraut oder gewünscht?
-7. Gibt es Referenz-Apps, Screenshots oder klare No-Gos?
-
-Es ist nicht nötig, alle Fragen zu stellen. Stoppe, sobald genug Informationen für einen guten Entwurf vorliegen.
-
-## 3. Zusammenfassen
-
-Zeige eine kurze Zusammenfassung mit:
-- vom Nutzer festgelegten Entscheidungen,
-- aus dem Projekt erkannten Vorgaben,
-- Annahmen, die du selbst triffst,
-- offenen Risiken.
-
-Bitte nur dann um Bestätigung, wenn eine Entscheidung später teuer zu ändern wäre. Sonst fahre fort.
-
-## 4. Übergabe an den Designprozess
-
-Übertrage bestätigte Entscheidungen in die Konzept-DNA. Führe danach den regulären Art-Direction-Prozess durch. Ein gewählter Stilwert wird nicht durch Zufall oder Ähnlichkeitsprüfung überschrieben.
+Fasse zusammen: gewählt, aus dem Projekt erkannt, angenommen. Übertrage alles in Steckbrief und Ableitungstabelle (Grund „Nutzerwunsch“ oder „Stilwahl“) und mach mit `SKILL.md`, Schritt 3, weiter. Widerspricht ein Wunsch dem Steckbrief, etwa zarte Schrift bei schwacher Sehkraft, nenne den Konflikt und die nächstliegende passende Lösung.

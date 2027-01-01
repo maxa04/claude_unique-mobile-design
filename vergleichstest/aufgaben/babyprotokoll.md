@@ -1,0 +1,2 @@
+# Babyprotokoll
+Android- und iOS-App. Zwei Eltern eines sechs Wochen alten Babys halten fest, wann es getrunken, geschlafen und eine neue Windel bekommen hat, tags und nachts, oft mit dem Baby auf dem Arm, im Dunkeln und sehr müde. Die wichtigste Frage: Wann war die letzte Mahlzeit, und wer war dran? Je Eintrag: Art, Uhrzeit, Dauer oder Menge, Seite beim Stillen, wer eingetragen hat. Selten: Verlauf der Woche für die Hebamme zeigen.

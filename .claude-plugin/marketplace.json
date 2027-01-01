@@ -1,13 +1,14 @@
 {
   "name": "unique-mobile-design-local",
+  "description": "App-Designs, die zur App passen: automatisch abgeleitet oder im Stil deiner Wahl",
   "owner": {
-    "name": "unique-mobile-design"
+    "name": "maxa04"
   },
   "plugins": [
     {
       "name": "unique-mobile-design",
       "source": "./",
-      "description": "Auf die App zugeschnittene Mobile-Designs für iOS, Android, Tablets, Web und Desktop"
+      "description": "Designs, die zur App passen: aus Aufgabe, Menschen und Situation abgeleitet, für iOS, Android, Tablets, Web und Desktop"
     }
   ]
 }

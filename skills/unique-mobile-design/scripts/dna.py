@@ -18,8 +18,6 @@ import sys
 import uuid
 from pathlib import Path
 
-from stil import ACHSEN
-
 ANALYSE = ["zweck", "zielgruppe", "branche", "funktionen", "szenarien", "informationsarchitektur", "technik"]
 PFLICHT = ["plattformen", "charakter", "farben", "typografie", "abstaende", "geometrie", "icons", "navigation",
            "komponenten", "animationen", "interaktionen"]
@@ -51,8 +49,8 @@ def lade(projekt):
 
 def geruest(projekt):
     p = datei(projekt).resolve()
-    return {"projekt": p.parent.parent.name, "id": uuid.uuid4().hex, "modus": "professional", "analyse": {k: "" for k in ANALYSE},
-            "vision": "", "gefuehl": "", "material": "", "stil": {}, "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
+    return {"projekt": p.parent.parent.name, "id": uuid.uuid4().hex, "modus": "professional", "designstil": "automatisch", "analyse": {k: "" for k in ANALYSE},
+            "vision": "", "gefuehl": "", "material": "", "ableitung": [], "referenzen": [], "plattformen": [], "charakter": "", "farben": {"hell": {}, "dunkel": {}}, "typografie": {}, "abstaende": [],
             "radien": {}, "geometrie": "", "icons": "", "navigation": "", "komponenten": [], "animationen": [],
             "interaktionen": [], "kontraste": [], "freigaben": []}
 
@@ -97,13 +95,15 @@ def _ungeprueft(d):
     return meldungen
 
 
-def _stil(d):
-    stil = d.get("stil")
-    if not stil:
+def _ableitung(d):
+    """Jede Entscheidung braucht einen Grund. Ältere DNA ohne das Feld bleibt gültig."""
+    if "ableitung" not in d:
         return []
-    if not isinstance(stil, dict):
-        return ["stil ist kein Objekt"]
-    return [f"stil.{a} fehlt oder ist unbekannt: {stil.get(a)}" for a, werte in ACHSEN.items() if stil.get(a) not in werte]
+    zeilen = d["ableitung"]
+    if not isinstance(zeilen, list) or not zeilen:
+        return ["ableitung fehlt"]
+    return [f"ableitung {i}: {k} fehlt" for i, z in enumerate(zeilen, 1) for k in ("entscheidung", "wert", "grund")
+            if not isinstance(z, dict) or z.get(k) is None or not str(z[k]).strip()]
 
 
 def _kontraste(d):
@@ -129,7 +129,7 @@ def pruefe(d):
     meldungen += [f"{k} fehlt" for k in PFLICHT if not d.get(k)]
     for modus, farben in (d.get("farben") or {}).items():
         meldungen += [f"Farbe {modus}.{r} ist kein Hex-Wert: {w}" for r, w in farben.items() if not ist_hex(w)]
-    return meldungen + _stil(d) + _ungeprueft(d) + _kontraste(d)
+    return meldungen + _ableitung(d) + _ungeprueft(d) + _kontraste(d)
 
 
 def _dateien(wurzel):
@@ -210,9 +210,9 @@ def export(projekt):
     d = lade(projekt)
     ziel = datei(projekt).parent / "export"
     ziel.mkdir(parents=True, exist_ok=True)
-    kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n"
+    kopf = f"# Design DNA: {d.get('projekt', '')}\n\nModus: {d.get('modus', '')}\n\nDesignstil: {d.get('designstil') or 'automatisch'}\n"
     inhalte = {
-        "design-dna.md": kopf + _abschnitte(d, ["vision", "gefuehl", "material", "stil", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
+        "design-dna.md": kopf + _abschnitte(d, ["vision", "gefuehl", "material", "ableitung", "analyse", *PFLICHT, "radien", "kontraste", "referenzen", "freigaben"]),
         "design-dna.json": json.dumps(d, ensure_ascii=False, indent=2) + "\n",
         "tokens.json": json.dumps(_tokens(d), ensure_ascii=False, indent=2) + "\n",
         "tokens.css": _css(d),

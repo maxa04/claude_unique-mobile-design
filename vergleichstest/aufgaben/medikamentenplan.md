@@ -1,0 +1,2 @@
+# Medikamentenplan
+Android- und iOS-App. Eine 74-jährige Person mit sechs Medikamenten will viermal am Tag wissen, was jetzt zu nehmen ist, und die Einnahme bestätigen. Sie trägt eine Lesebrille, das Telefon steht auf großer Schrift. Je Medikament: Name, Stärke, Menge, Uhrzeit, Hinweis (zum Beispiel „nach dem Essen“), Vorrat. Verpasste und doppelte Einnahmen sind gefährlich. Selten: Plan ändern, Vorrat nachfüllen.

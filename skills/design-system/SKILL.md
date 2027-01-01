@@ -1,12 +1,17 @@
 ---
 name: design-system
 disable-model-invocation: true
-description: Designsystem erstellen
-argument-hint: "[projekt]"
+description: Design DNA und Designsystem anzeigen, erstellen, exportieren oder zurücksetzen
+argument-hint: "[zeigen|erstellen|export|reset]"
 ---
 
-Nutze den Skill `unique-mobile-design:unique-mobile-design`. Es gilt „erst Konzeptbilder, dann bauen“.
+Nutze den Skill `unique-mobile-design:unique-mobile-design`.
 
-Vollständiges System aus der DNA: Tokens, Farben, Typografie, Spacing, Komponenten, Icons, Animationen, Interaktionen, Responsive- und Accessibility-Regeln; danach `dna.py export`.
+Alles nach `memory.md`. Ohne Angabe: vorhandene DNA zeigen, sonst erstellen.
+
+- **zeigen:** DNA in lesbarer Kurzform, mit Befunden aus `dna.py pruefen`.
+- **erstellen:** DNA aus Analyse und Code als Entwurf in `design-vorschlag/dna.json`, `dna.py pruefen design-vorschlag/dna.json`, zur Freigabe zeigen. Danach das System ausarbeiten: Tokens, Typografie, Komponenten mit Zuständen, Icons, Bewegung, Regeln für Größen und Barrierefreiheit.
+- **export:** `dna.py export <projekt>`.
+- **reset:** erst nachfragen und auf ein Ja warten, dann `dna.py reset <projekt>`. Es archiviert nach `.design/archiv/`; Produktcode bleibt unberührt.
 
 Ziel und Wünsche (auch „modus: …“): $ARGUMENTS

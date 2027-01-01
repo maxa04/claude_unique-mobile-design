@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Test Design DNA and style tools
+      - name: Test Design DNA
         run: python -m unittest discover -s skills/unique-mobile-design/scripts -p "test_*.py" -v
       - name: Test blind comparison
         working-directory: vergleichstest

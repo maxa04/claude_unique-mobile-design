@@ -189,10 +189,28 @@ class Robust(Basis):
         self.assertEqual(1, len(funde), funde)
         self.assertIn("13", funde[0])
 
-    def test_stilwerte_werden_geprueft(self):
-        m = dna.pruefe({**BEISPIEL, "stil": {"form": "zackig"}})
-        self.assertTrue(any("stil.form" in x for x in m), m)
-        self.assertTrue(any("stil.grund" in x for x in m), m)
+    def test_ableitung_braucht_gruende(self):
+        zeile = {"entscheidung": "Navigation", "wert": "Tableiste", "grund": "drei gleich häufige Aufgaben"}
+        self.assertEqual([], dna.pruefe({**BEISPIEL, "ableitung": [zeile]}))
+        self.assertEqual(["ableitung fehlt"], dna.pruefe({**BEISPIEL, "ableitung": []}))
+        self.assertEqual(["ableitung 1: grund fehlt"], dna.pruefe({**BEISPIEL, "ableitung": [{**zeile, "grund": " "}]}))
+        self.assertEqual(3, len(dna.pruefe({**BEISPIEL, "ableitung": ["Tableiste"]})))
+        self.assertEqual([], dna.pruefe({**BEISPIEL, "ableitung": [{**zeile, "wert": 0}]}))
+
+    def test_dna_aus_version_5_bleibt_gueltig(self):
+        self.assertEqual([], dna.pruefe({**BEISPIEL, "stil": {"form": "kantig"}}))
+
+    def test_export_enthaelt_ableitung(self):
+        self.schreibe({**BEISPIEL, "ableitung": [{"entscheidung": "Dichte", "wert": "luftig", "grund": "große Schrift"}]})
+        self.assertEqual(0, dna.main(["export", str(self.p)]))
+        self.assertIn("große Schrift", (self.p / ".design" / "export" / "design-dna.md").read_text(encoding="utf-8"))
+
+    def test_export_nennt_designstil(self):
+        for eintrag, erwartet in (({"designstil": "one-ui"}, "one-ui"), ({}, "automatisch")):
+            with tempfile.TemporaryDirectory() as o:
+                f = Path(o) / "dna.json"
+                f.write_text(json.dumps({**BEISPIEL, **eintrag}), encoding="utf-8")
+                self.assertIn(f"Designstil: {erwartet}", (dna.export(str(f)) / "design-dna.md").read_text(encoding="utf-8"))
 
     def test_init_vergibt_id(self):
         dna.main(["init", str(self.p)])
