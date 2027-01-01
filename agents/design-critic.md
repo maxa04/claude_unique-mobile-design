@@ -28,7 +28,7 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 
 8. Sind Hierarchie und wichtigste Aktion eindeutig?
 9. Stimmen Schriftgrößen (auch in Knöpfen), Kontrast von Text und Bedienelementen (rechnen), Abstände und Umbrüche, in allen Ansichten gleich sorgfältig?
-10. Trägt eine Leitidee alle Ansichten, oder ist es eine Sammlung von Karten? Wirkt es fertig gestaltet: Aktuelles (falls vorhanden) am kräftigsten, Erledigtes leiser, klare Farb- und Größenstufen, ausgearbeitete Bilder, einheitliche Tiefe, keine Lücken ohne Grund?
+10. Steht die Antwort auf die wichtigste Frage als ganze Aussage oben, mit Überblick darunter und einem vorgeschlagenen nächsten Schritt? Ist die häufigste Eingabe auf einer Ansicht schnell fertig? Belegt ein Motiv Platz, der dafür fehlt, ist das der wichtigste Befund. Wirkt es fertig gestaltet: Aktuelles (falls vorhanden) am kräftigsten, Erledigtes leiser, klare Farb- und Größenstufen, ausgearbeitete Bilder, einheitliche Tiefe, keine Lücken ohne Grund?
 11. Sind Plattform, Größen, Zustände und Zugänglichkeit berücksichtigt?
 12. Ist es mit der vorhandenen Technik baubar, und sind alle Funktionen noch da?
 

@@ -35,7 +35,7 @@ Der Steckbrief entscheidet, nicht die Branche. Zwei Finanz-Apps können verschie
 | Inhalte | Aufbau der Ansicht | Termine → Zeitfolge; vergleichbare Zahlen → Tabelle; Fotos → groß; Orte → Karte |
 | Menschen | Begriffe, Schriftgröße, Vertrautheit der Navigation | kann noch nicht lesen → Bild und Stimme statt Text; sieht schlecht oder ist ungeübt → eine Sache dominiert, alles andere wartet darunter in ganzen Zeilen |
 | Ton | Sättigung, Form, Bewegung, Anrede | „knapp, trocken, kollegial, nie belehrend“ → kurze Sätze ohne Ausrufezeichen, schnelle Übergänge, Anrede mit Du |
-| Welt | Farbton, Schriftcharakter, erkennbare Stelle, Begriffe | siehe Abschnitt 4 |
+| Welt | Farbton, Schriftcharakter, erkennbare Stelle, Begriffe | siehe Abschnitt 5 |
 | Vorhandenes | alles, was es schon festlegt | Markenfarbe bleibt Hauptfarbe |
 
 Ergebnis ist die **Ableitungstabelle**. Weitere auffällige Entscheidungen bekommen eine eigene Zeile. Bei einem neuen Screen im bestehenden Produkt reichen die Zeilen, die neu entschieden werden.
@@ -49,39 +49,53 @@ Ergebnis ist die **Ableitungstabelle**. Weitere auffällige Entscheidungen bekom
 | Schrift | | |
 | Form, Tiefe, Material | | |
 | Bilder und Icons | | |
-| Leitidee und Stärke je Ansicht (Abschnitt 4) | | |
+| Erkennbare Stelle und Stärke je Ansicht (Abschnitt 5) | | |
 | Bewegung und Rückmeldung | | |
 | Wortwahl | | |
 
 Nenne als Wert etwas Zeichenbares (Farbwert, Schriftname, Maß). „Modern“, „clean“ oder „hebt sich ab“ ist kein Grund. Ohne Grund im Steckbrief gilt der Plattformstandard, Grund „Standard“. Farbe, Schrift und erkennbare Stelle bekommen einen Grund aus Welt, Marke oder Ton. Haben die Nutzer bei der Aufgabe nichts Greifbares vor sich (Passwörter, Verwaltung) oder ist ein Stil gewählt (`stile.md`), ist Systemoptik mit diesem Grund richtig und gilt nicht als austauschbar.
 
-## 4. Aussehen aus der Welt der App
+## 4. Arbeitsentwurf: erst die Aufgabe lösen
 
-Gut bedienbar reicht nicht: Die App soll auch aussehen, als gehöre sie in ihre Welt. Gibt es Marke, DNA oder einen gewählten Stil (`stile.md`), bestimmen sie das Aussehen; die Welt füllt nur, was sie offen lassen.
+Rendere Startansicht und wichtigste Folgeansicht zuerst schmucklos: ein heller Grund, eine Schrift, echte Inhalte, keine Bilder außer solchen, die Inhalt sind. Bessere nach, bis jeder Punkt stimmt:
 
-**Übersetzen.** Wähle aus der Zeile „Welt“ zwei oder drei Dinge, die die Nutzer wirklich vor sich haben, nicht das übliche Symbolbild der Branche. Bestimme damit:
+| Punkt | Ziel |
+| --- | --- |
+| Antwort | Oben steht die Antwort auf die wichtigste Frage als ganze Aussage in der Sprache der Nutzer: wer, was, wie viel, bis wann. Niemand muss sie aus Zeichen oder einer Grafik zusammensetzen. |
+| Überblick | Darunter, ohne Wechsel der Ansicht: was noch offen ist, wie es steht, was zuletzt war. Kompakt und der Antwort deutlich untergeordnet. |
+| Nächster Schritt | Die App nutzt, was sie schon weiß, und schlägt ihn vor: der nächste Eintrag, die andere Seite, der übliche Wert. Ein Tipp genügt, der Vorschlag bleibt änderbar. |
+| Eingabe | Die häufigste Eingabe ist auf einer Ansicht fertig. Die passende Tastatur oder Auswahl ist schon offen und mitgezeichnet, Übliches steht zum Antippen bereit, Bekanntes ist ausgefüllt. |
+| Prüfen | Was verglichen werden muss, steht direkt untereinander, Stelle für Stelle. Die App benennt, was nicht stimmt und warum, und bietet die Korrektur als Knopf an. |
+| Erklären | Nach einem Fehler steht da, was verwechselt wurde und was der Unterschied ist, nicht nur die richtige Lösung. |
+| Unterscheiden | Jeder Eintrag zeigt das Merkmal, an dem die Nutzer ihn in Wirklichkeit erkennen (Nummer, Name, Ort). |
+| Menge | Der größte Fall aus dem Steckbrief passt in denselben Aufbau, auch wenn jemand dazukommt. |
+| Überwinden | Fehlt den Menschen Lust oder Kraft, gibt es einen kleineren Einstieg und ein sichtbares Ergebnis. |
 
-- **Farbe:** Grundfläche und Hauptfarbe haben eine Herkunft. Die Situation entscheidet hell oder dunkel, die Welt den Farbton, der Ton die Sättigung. Herkunft allein reicht nicht: Große Flächen tragen Stimmung und Tageszeit der Nutzung; wirkt die Farbe dort schwerer, kälter oder lauter als der Ton, nimm sie abgeschwächt, kleiner oder gar nicht. Farben, die in der App etwas bedeuten (Warnung, Status), bleiben dafür reserviert.
-- **Schrift:** Wie sieht Schrift dort aus: Schild, Etikett, Buch, Formular? Nimm eine gut lesbare mit diesem Charakter, deren Lizenz den Einsatz in der App erlaubt; sonst die Systemschrift oder eine neutrale, mit Charakter aus Größe, Stärke und Breite.
-- **Leitidee:** Wie ordnet, zählt oder zeigt die Welt diese Inhalte selbst? Daraus entsteht ein Satz der Form „[Ding aus der Welt] zeigt [Zustand, Menge oder Ablauf]“. Die Leitidee bestimmt Aufbau und Zustände der Hauptansicht und kehrt in den Folgeansichten wieder. Sie ist die erkennbare Stelle der App.
+Nicht jeder Punkt gilt in jeder App. Was hier an Angaben, Aktionen und sichtbaren Einträgen steht, ist das **Maß für alles Weitere**.
 
-Eine Leitidee taugt, wenn sie die wichtigste Frage schneller beantwortet als eine schlichte Liste, den größten Fall aushält und jeder aus der Zeile „Menschen“ sie ohne Erklärung versteht. Das Ding zeigt dasselbe wie in der Welt: Misst oder ordnet es dort etwas anderes, führt es in die Irre. Würde ohne das Ding keine Information fehlen, ist es Zierde und keine Leitidee. Sind die Menschen müde, unter Druck oder im Dunkeln, zeigt sie nur die Antwort und wenige Einträge; der Verlauf kommt auf Abruf. Müsste man Zeichen erst deuten, steht dort Klartext. Knöpfe und Felder dürfen ihr Aussehen aufnehmen, solange sie sofort als Knopf oder Feld erkennbar, groß und lesbar bleiben.
+## 5. Aussehen aus der Welt der App
 
-Beispiel Hüttenwanderung: Wegweiser → deren Gelb und kräftige Schrift; Leitidee: „Das Höhenprofil zeigt die Etappe und wo man gerade ist.“ Nicht: Berggipfel als Hintergrund.
+Jetzt bekommt der Arbeitsentwurf sein Aussehen. Gibt es Marke, DNA oder einen gewählten Stil (`stile.md`), bestimmen sie es; die Welt füllt nur, was sie offen lassen. Wähle aus der Zeile „Welt“ zwei oder drei Dinge, die die Nutzer wirklich vor sich haben, nicht das übliche Symbolbild der Branche.
+
+- **Farbe:** Die Situation entscheidet hell oder dunkel, die Welt den Farbton, der Ton die Sättigung. Wirkt eine Farbe auf großer Fläche schwerer, kälter oder lauter als der Ton, nimm sie abgeschwächt oder kleiner. Nachts bleibt auch die größte Fläche dunkel. Farben mit Bedeutung (Warnung, Status) bleiben dafür reserviert.
+- **Schrift:** Wie sieht Schrift dort aus: Schild, Etikett, Buch, Formular? Nimm eine gut lesbare mit diesem Charakter, deren Lizenz den Einsatz erlaubt; sonst die Systemschrift, mit Charakter aus Größe und Stärke.
+- **Erkennbare Stelle:** Gib **einem Element, das im Arbeitsentwurf schon steht**, eine Form aus der Welt: dem Fortschritt, dem Zustandszeichen, der Zeile, dem Feld, dem Kopf. Es zeigt echte Daten, kehrt in den Folgeansichten wieder und wird ohne Erklärung verstanden.
+
+Die erkennbare Stelle darf fehlen; dann tragen Farbe, Schrift, Worte und Bilder der Inhalte die Welt. Ein Gegenstand, der eigenen Platz braucht, seine Angabe nur nebenbei zeigt oder die Antwort in eine Grafik verwandelt, kommt nicht hinein. Ausnahme: Gehört Freude oder Überwindung zur Aufgabe, darf eine Szene die Ansicht führen, wenn ihre Teile die Einträge selbst sind.
+
+Beispiel Hüttenwanderung: Die Liste der Etappen steht im Arbeitsentwurf. Der Strich daneben wird zum Höhenprofil und zeigt, wo man gerade ist; Gelb und kräftige Schrift kommen vom Wegweiser. Nicht: ein Berggipfel als Hintergrund.
+
+**Gegenprobe.** Lege fertiges Bild und Arbeitsentwurf nebeneinander. Fehlt eine Angabe oder Aktion, sind weniger Einträge sichtbar, ist eine Schrift kleiner oder dauert die Antwort länger, nimm die Gestaltung an dieser Stelle zurück.
 
 **Dosieren.** Lege für jede Ansicht die Stärke fest:
 
-- **Ausgewogen** ist der Normalfall, auch für die Startansicht: Farbe und Schrift aus der Welt, dazu eine erkennbare Stelle.
-- **Leise** sind einzelne Ansichten, in denen etwas Gefährliches oder Unumkehrbares bestätigt, lange gearbeitet oder gelesen oder ein Formular ausgefüllt wird: Farbe, Schrift und Worte bleiben, Bilder treten zurück, die erkennbare Stelle tritt zurück oder fehlt. Trägt sie den Inhalt der Ansicht, bleibt sie, ohne Zierde. Leise heißt nicht farblos.
+- **Ausgewogen** ist der Normalfall: Farbe und Schrift aus der Welt, dazu höchstens eine erkennbare Stelle.
+- **Leise**, wo etwas Gefährliches oder Unumkehrbares bestätigt, lange gearbeitet, gelesen oder ausgefüllt wird: Farbe, Schrift und Worte bleiben, Bilder treten zurück. Leise heißt nicht farblos.
 - **Laut**, wenn Freude oder Stimmung zur Aufgabe gehört oder die Menschen sich erst überwinden müssen: Bild, Farbe oder Bewegung führen.
 
-## 5. Zwei Arten, danebenzuliegen
+## 6. Zwei Arten, danebenzuliegen
 
-- **Austauschbar:** Name und Text abgedeckt, und es könnte jede App sein, auch wenn alles gut bedienbar ist. Typisch: passende Bilder in einem neutralen Rahmen, dessen Grundfläche und Hauptfarbe überall passen würden. Zurück zu Abschnitt 4.
-- **Verkleidet:** Das Thema steht der Aufgabe im Weg. Merkmale: Das Motiv nimmt Platz, den die häufigste Handlung braucht; Bedienelemente sind klein geworden oder nicht mehr als solche erkennbar; es geht nur mit wenigen Einträgen oder kurzen Texten auf; Nachgebautes ersetzt Lesbares. Motiv verkleinern, auf Farbe und Schrift zurückführen oder streichen.
+- **Austauschbar:** Name und Text abgedeckt, und es könnte jede App sein. Zurück zu Abschnitt 5: meist fehlt Farbe oder Schrift mit Herkunft.
+- **Verkleidet:** Das Thema steht der Aufgabe im Weg. Das Motiv nimmt Platz, den Antwort, Überblick oder Eingabe brauchen; Bedienelemente sind nicht mehr als solche erkennbar; es geht nur mit wenigen Einträgen auf. Motiv streichen oder auf Farbe und Schrift zurückführen.
 
-## 6. Leitidee wählen
-
-Bei neuer App oder Redesign schreibst du drei Leitideen auf, die sich im Aufbau unterscheiden, und skizzierst die zwei besten als schnelle Bilder der Hauptansicht mit echten Inhalten. Wähle nach dieser Reihenfolge: beantwortet die wichtigste Frage am schnellsten, passt zu Situation und Menschen, hält den größten Fall aus, trifft den Ton. Erst bei Gleichstand gewinnt die mit mehr Atmosphäre. Auffallen allein zählt nicht. Ideen und Skizzen bleiben intern; gezeigt wird ein Entwurf.
-
-Trägt keine Leitidee, nimm den vertrauten Aufbau und lass Farbe, Schrift und Bilder die Welt zeigen.
+Im Zweifel ist austauschbar der kleinere Fehler.

@@ -8,7 +8,7 @@ Ein Lauf mit Version 6, Weg automatisch. Ausgangspunkt waren vier Screenshots de
 
 | Entscheidung | Grund |
 | --- | --- |
-| Leitidee Familienplaner: ein Feld je Person | Die häufigste Frage ist, wer was macht und wer wo ist. So kennt es die Familie von der Küchenwand. |
+| Aufbau wie ein Familienplaner: ein Feld je Person | Die häufigste Frage ist, wer was macht und wer wo ist. So kennt es die Familie von der Küchenwand. |
 | überall derselbe gelbe Kopf, Blau nur für Bedienbares | Vorher hatte jeder Bereich eine andere Farbe ohne Bedeutung. |
 | gezeichnete Lebensmittel auf dem Einkaufszettel | im Laden mit einer Hand am Wagen schneller zu finden |
 | Haus im Schnitt mit Hinweisen im Raum | Man sieht, wo etwas fällig oder kaputt ist. |

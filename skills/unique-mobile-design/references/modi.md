@@ -5,7 +5,7 @@ Weg und Modus sind zweierlei: Der **Weg** (`automatisch` oder `manuell`, `stile.
 | Modus | Arbeitsweise | Bestanden, wenn |
 | --- | --- | --- |
 | `professional` | eine bebilderte Empfehlung, Komponenten mit allen Zuständen | ohne offene Zustände umsetzbar |
-| `creative` | 3 passende Richtungen, die sich in Aufbau oder Ton unterscheiden | keine ist austauschbar oder verkleidet (`passung.md`, Abschnitt 5) |
+| `creative` | 3 passende Richtungen, die sich in Aufbau oder Ton unterscheiden | keine ist austauschbar oder verkleidet (`passung.md`, Abschnitt 6) |
 | `minimal` | jedes Element muss seine Streichung überleben | nichts lässt sich ohne Verlust entfernen |
 | `experimental` | ungewohntes Muster, das der Steckbrief nahelegt, als bedienbarer Prototyp; Risiken benennen | häufigste Handlung trotzdem in höchstens 3 Schritten, mit bekanntem Ausweg |
 | `pixel-perfect` | Maße, Proportionen und Typografie je Element festlegen und nachmessen | keine Abweichung von Skala und Tokens (`dna.py abgleich`) |

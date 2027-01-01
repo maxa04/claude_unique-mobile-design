@@ -19,10 +19,10 @@ Nach der Wahl steht der Stil in der DNA unter `designstil` (Kennung aus dieser D
 
 | Der Stil bestimmt | Die App bestimmt weiterhin |
 | --- | --- |
-| Grund und Ebenen, Form und Radien, Schriftcharakter, Umgang mit Farbe, Ort von Titel und Navigation, typischer Aufbau, Tiefe, Bewegung | Inhalte, Reihenfolge und Gewicht, Leitidee, Worte, Zustände, Schriftgröße für die Menschen, Schutz vor folgenschweren Fehlern |
+| Grund und Ebenen, Form und Radien, Schriftcharakter, Umgang mit Farbe, Ort von Titel und Navigation, typischer Aufbau, Tiefe, Bewegung | Inhalte, Reihenfolge und Gewicht, erkennbare Stelle, Worte, Zustände, Schriftgröße für die Menschen, Schutz vor folgenschweren Fehlern |
 
 - In der Ableitungstabelle ist der Grund der Stilzeilen „Stilwahl“. Alles andere braucht weiter einen Grund aus dem Steckbrief.
-- Die Leitidee bleibt und wird mit den Mitteln des Stils gezeichnet. Findet sie dort keinen Platz, nimm den üblichen Aufbau des Stils. Der Stil ist gewollt; Systemoptik gilt dann nicht als austauschbar.
+- Der Arbeitsentwurf (`passung.md`, Abschnitt 4) gilt auch hier: Der Stil gestaltet ihn und nimmt nichts weg. Die erkennbare Stelle wird mit den Mitteln des Stils gezeichnet oder entfällt. Der Stil ist gewollt; Systemoptik gilt dann nicht als austauschbar.
 - Eine Marke liefert die Akzentfarbe, der Stil den Rest.
 - Passt der Stil schlecht zu Menschen oder Situation, nenne den Konflikt in einem Satz, schlage die kleinste Anpassung vor und bleib beim gewählten Stil. Kontrast, Zielgrößen und große Schrift gehen ihm vor.
 - Läuft die App auf einem anderen System als der Stil, bleiben Zurück-Geste, Systemleisten, Tastatur, Auswahl- und Teilen-Dialoge die des echten Systems.
@@ -37,7 +37,7 @@ Nach der Wahl steht der Stil in der DNA unter `designstil` (Kennung aus dieser D
 
 Stand Januar 2027. Angaben mit ~ sind Näherungen, nicht amtlich belegt. Vor dem Bauen die offizielle Seite prüfen; weicht sie ab, gilt sie.
 
-`system`: jede Plattform in ihrem eigenen Stil mit Systemakzent und Systemschrift, also iOS auf dem iPhone, Material auf Android, macOS, Windows oder Ubuntu am Rechner. Im Web der Stil des Geräts, sonst `schlicht` mit Systemschrift. Zeige je Zielplattform aus dem Steckbrief eine Startansicht. Gleich bleiben Inhalte, Worte, Reihenfolge, Leitidee und Bilder. Auf Android kommt die Palette in der App vom Gerät; im Konzeptbild nimm eine Ausgangsfarbe aus der Welt der App und nenne sie als Annahme.
+`system`: jede Plattform in ihrem eigenen Stil mit Systemakzent und Systemschrift, also iOS auf dem iPhone, Material auf Android, macOS, Windows oder Ubuntu am Rechner. Im Web der Stil des Geräts, sonst `schlicht` mit Systemschrift. Zeige je Zielplattform aus dem Steckbrief eine Startansicht. Gleich bleiben Inhalte, Worte, Reihenfolge und Bilder. Auf Android kommt die Palette in der App vom Gerät; im Konzeptbild nimm eine Ausgangsfarbe aus der Welt der App und nenne sie als Annahme.
 
 **Handy**
 
@@ -62,7 +62,7 @@ Stand Januar 2027. Angaben mit ~ sind Näherungen, nicht amtlich belegt. Vor dem
 
 - **Bauen mit** gilt nur, wenn die App diese Technik schon nutzt. Sonst baust du den Stil mit eigenen Komponenten in der vorhandenen Technik nach; für einen Stil wird die Technik nie gewechselt.
 - **Akzent:** Der genannte Farbwert ist für Flächen und Symbole. Viele erreichen mit weißem Text oder als Textfarbe keine 4,5:1; nimm dafür einen dunkleren Ton derselben Farbe oder dunkle Schrift auf heller Tönung. Auf dem Rechner gilt in der gebauten App der Akzent des Nutzers.
-- **Farbe der App:** Ohne Marke darf der Akzent aus der Welt der App kommen, wenn der Stil es vorsieht (`material`, `nothing-os`). Sonst bleibt es beim Wert des Stils, und die Welt zeigt sich in Bildern, Worten und Leitidee.
+- **Farbe der App:** Ohne Marke darf der Akzent aus der Welt der App kommen, wenn der Stil es vorsieht (`material`, `nothing-os`). Sonst bleibt es beim Wert des Stils, und die Welt zeigt sich in Bildern und Worten.
 - **Listen:** Haben viele Einträge dieselbe Aktion, trägt jeder eine kleine; nicht jede eine breite gefüllte Fläche.
 - **Fehlt eine Angabe** (Radius, Höhe, Lage der Navigation), nimm das Maß der offiziellen Bauteile, sonst ein schlüssiges eigenes, und notiere es als Annahme.
 - **Schrift im Konzeptbild:** Ist die genannte nicht vorhanden, nimm Inter.

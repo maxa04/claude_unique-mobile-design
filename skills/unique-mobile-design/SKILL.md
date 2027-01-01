@@ -30,7 +30,11 @@ Frage nur, was das Projekt nicht hergibt und das Design ändern würde, eine Fra
 
 ## 3. Ableiten
 
-Schreibe die zwei bis drei wichtigsten Abläufe Schritt für Schritt auf. Fülle dann die **Ableitungstabelle** (`passung.md`, Abschnitt 3) und übersetze die Welt der App in Farbe, Schrift und eine Leitidee, die den Aufbau trägt (Abschnitte 4 und 6). Erst danach wird gezeichnet.
+Schreibe die zwei bis drei wichtigsten Abläufe Schritt für Schritt auf und fülle die **Ableitungstabelle** (`passung.md`, Abschnitt 3). Dann in dieser Reihenfolge:
+
+1. **Arbeitsentwurf** (Abschnitt 4): die Aufgabe schmucklos und so gut wie möglich lösen.
+2. **Aussehen** (Abschnitt 5): Farbe, Schrift und höchstens eine erkennbare Stelle aus der Welt der App, oder der gewählte Stil.
+3. **Gegenprobe:** Das Aussehen darf nichts verdrängen, was der Arbeitsentwurf gezeigt hat.
 
 Erfinde keine Funktionen und ändere keine Geschäftslogik für ein Layout. Schritte, die einen vorhandenen Ablauf absichern (Bestätigung, Rückgängig, Korrektur, Fehlerhinweis), sind erlaubt; nenne sie unter Annahmen.
 
