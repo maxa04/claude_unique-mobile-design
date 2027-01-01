@@ -1,0 +1,2 @@
+# Luke
+Tablet- und Handy-App für einen Foodtruck mit zwei Leuten. Mittags kommen in einer Stunde 80 Bestellungen. Eine Person nimmt an der Luke an, die andere kocht und sieht, was als Nächstes dran ist. Je Bestellung: Nummer, Gerichte, Änderungen wie ohne Zwiebeln, bezahlt oder offen, Wartezeit. Die Hände sind fettig, es ist eng und hell. Eine übersehene Allergie ist gefährlich. Entworfen wird die Handy-Fassung. Selten: ein Gericht als ausverkauft markieren.

@@ -40,8 +40,8 @@ Erfinde keine Funktionen und ändere keine Geschäftslogik für ein Layout. Schr
 
 ## 4. Konzept zeigen
 
-1. Rendere die Ansichten nach `references/art-direction.md` und lege sie in `design-vorschlag/` ab; nennt der Nutzer Ort oder Dateinamen, gelten seine.
-2. Arbeite sie in zwei Runden aus: ansehen, die schwächsten Stellen beheben, neu rendern (`art-direction.md`, Abschnitt 4).
+1. Bei neuer App, Redesign oder neuer Richtung: `references/auswahl.md`. Drei Agenten lösen Schritt 3 getrennt, `design-critic` wählt einen Entwurf, du verbesserst ihn. Sonst gestaltest du einen Entwurf selbst nach `references/art-direction.md`, in zwei Runden (Abschnitt 4).
+2. Lege das Ergebnis in `design-vorschlag/` ab; nennt der Nutzer Ort oder Dateinamen, gelten seine, und alles andere kommt in einen temporären Ordner.
 3. Lass den Agenten `design-critic` prüfen und bessere nach (`art-direction.md`, Abschnitt 5). Seine Fragen stehen in `${CLAUDE_SKILL_DIR}/../../agents/design-critic.md`.
 4. Zeige dem Nutzer: die Bilder, den Steckbrief in drei bis fünf Sätzen, die Ableitungstabelle, Annahmen und offene Punkte.
 
@@ -70,6 +70,7 @@ Nach der Freigabe Entscheidungen mit ihren Gründen in die Design DNA schreiben 
 
 - `references/passung.md`: Steckbrief, Ableitung, Arbeitsentwurf, Aussehen, Gegenprobe. Vor jedem Entwurf lesen.
 - `references/art-direction.md`: Hierarchie, Bilder, Konzeptbilder, Ausarbeitung, Prüfung, Nachbau
+- `references/auswahl.md`: drei Entwürfe, einer wird gewählt und verbessert
 - `references/stile.md`: automatisch oder manuell, Systemstile
 - `references/stile-frei.md`: die 16 freien Stile
 - `references/setup.md`: Farbe, Form, Schrift und Dichte einzeln wählen

@@ -1,0 +1,2 @@
+# Kniewoche
+Android- und iOS-App für Menschen nach einer Knie-Operation, oft über 60, die zu Hause täglich drei bis fünf Übungen machen sollen. Sie sehen, was heute dran ist, machen die Übung mit dem Handy neben sich auf dem Boden oder Stuhl und geben danach an, wie stark es wehgetan hat. Je Übung: Name, Bild, Wiederholungen, Sätze, Hinweis. Viele haben Angst, etwas kaputt zu machen, und verlieren nach zwei Wochen die Lust. Bei starkem Schmerz sollen sie aufhören und die Praxis anrufen. Selten: Termin in der Praxis ansehen.

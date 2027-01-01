@@ -1,0 +1,2 @@
+# Völkerbuch
+Android- und iOS-App für Hobby-Imkerinnen und -Imker mit sechs Bienenvölkern im Garten. Alle ein bis zwei Wochen öffnen sie jeden Stock und halten fest, was sie sehen: Königin gesehen oder Eier da, Futtervorrat, Platz, Stimmung, Maßnahme wie Zarge aufgesetzt. Sie tragen dabei Handschuhe und Schleier, die Sonne blendet, der Stock soll nicht lange offen bleiben. Vorher wollen sie wissen, worauf sie bei diesem Volk achten müssen. Wer Schwarmzeichen vergisst, verliert ein Volk. Selten: Honigernte eintragen.

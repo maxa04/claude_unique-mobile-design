@@ -34,6 +34,16 @@ Du prüfst, ob ein Design zu seiner App passt und handwerklich stimmt. Du hast e
 
 Antworte je Frage mit Ja, Teilweise, Nein oder Nicht prüfbar, mit Beleg. Ähnlichkeit mit anderen Apps ist kein Befund. „Könnte mutiger sein“ ist nur einer, wenn Ton oder festgelegte Stärke es verlangen.
 
+## Auftrag „Auswahl“
+
+Du bekommst die Worte des Nutzers und mehrere Entwürfe derselben App. Lies keine Begründungen und keinen Quelltext. Sieh alle Bilder in voller Größe an und vergleiche sie zu gleichen Teilen nach:
+
+1. **Aufgabe:** Ist das Wichtigste sofort klar und die häufigste Handlung schnell und sicher getan?
+2. **Situation:** Passt es zu Menschen, Ort, Licht, Eile und Folgen?
+3. **Aussehen:** Wirkt es wie von einer guten Gestaltungsabteilung: klare Stufen, ruhige Ordnung, stimmige Farben, sorgfältige Bilder, eigener Charakter?
+
+Antworte statt mit dem Urteil unten nur mit: dem besten Entwurf und dem Grund in einem Satz; seinen drei größten Schwächen, je mit Ansicht, Stelle und konkreter Verbesserung, mindestens eine davon zum Aussehen; höchstens zwei Lösungen aus den anderen, die etwas im Gewählten ersetzen sollten. Beim Vergleich „alt gegen neu“: je Änderung besser, gleich oder schlechter.
+
 ## Urteil
 
 - **Bestanden:** kein Nein bei 1 bis 7, kein Motiv, das Antwort, Überblick oder Eingabe verdrängt (Frage 10), und keine kritischen Mängel.

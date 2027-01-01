@@ -1,0 +1,2 @@
+# Abholung
+Android- und iOS-App für das Team einer Kita mit 60 Kindern. Zwischen 15 und 17 Uhr stehen Eltern, Großeltern oder Freunde an der Tür. Die Fachkraft muss in Sekunden sehen, ob diese Person dieses Kind heute mitnehmen darf, und das Kind austragen, oft mit einem Kind an der Hand und in lauter Umgebung. Je Kind: Name, Gruppe, Foto, Abholberechtigte mit Foto, Hinweis für heute, Abholzeit. Ein Kind darf nie mit der falschen Person gehen. Selten: neue Abholberechtigte hinterlegen.
